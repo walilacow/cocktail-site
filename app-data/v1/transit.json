@@ -1,0 +1,1901 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "systems": [
+    {
+      "id": "taipei",
+      "name": {
+        "zh-Hant": "台北捷運"
+      },
+      "lines": [
+        {
+          "id": "taipei-BR",
+          "code": "BR",
+          "name": {
+            "zh-Hant": "文湖線"
+          },
+          "color": "#C48C31",
+          "stations": [
+            {
+              "id": "taipei-BR01",
+              "code": "BR01",
+              "name": {
+                "zh-Hant": "動物園",
+                "en": "Taipei Zoo"
+              }
+            },
+            {
+              "id": "taipei-BR02",
+              "code": "BR02",
+              "name": {
+                "zh-Hant": "木柵",
+                "en": "Muzha"
+              }
+            },
+            {
+              "id": "taipei-BR03",
+              "code": "BR03",
+              "name": {
+                "zh-Hant": "萬芳社區",
+                "en": "Wanfang Community"
+              }
+            },
+            {
+              "id": "taipei-BR04",
+              "code": "BR04",
+              "name": {
+                "zh-Hant": "萬芳醫院",
+                "en": "Wanfang Hospital"
+              }
+            },
+            {
+              "id": "taipei-BR05",
+              "code": "BR05",
+              "name": {
+                "zh-Hant": "辛亥",
+                "en": "Xinhai"
+              }
+            },
+            {
+              "id": "taipei-BR06",
+              "code": "BR06",
+              "name": {
+                "zh-Hant": "麟光",
+                "en": "Linguang"
+              }
+            },
+            {
+              "id": "taipei-BR07",
+              "code": "BR07",
+              "name": {
+                "zh-Hant": "六張犁",
+                "en": "Liuzhangli"
+              }
+            },
+            {
+              "id": "taipei-BR08",
+              "code": "BR08",
+              "name": {
+                "zh-Hant": "科技大樓",
+                "en": "Technology Building"
+              }
+            },
+            {
+              "id": "taipei-BR09",
+              "code": "BR09",
+              "name": {
+                "zh-Hant": "大安",
+                "en": "Daan"
+              },
+              "interchangeGroup": "taipei-daan"
+            },
+            {
+              "id": "taipei-BR10",
+              "code": "BR10",
+              "name": {
+                "zh-Hant": "忠孝復興",
+                "en": "Zhongxiao Fuxing"
+              },
+              "interchangeGroup": "taipei-zhongxiao-fuxing"
+            },
+            {
+              "id": "taipei-BR11",
+              "code": "BR11",
+              "name": {
+                "zh-Hant": "南京復興",
+                "en": "Nanjing Fuxing"
+              },
+              "interchangeGroup": "taipei-nanjing-fuxing"
+            },
+            {
+              "id": "taipei-BR12",
+              "code": "BR12",
+              "name": {
+                "zh-Hant": "中山國中",
+                "en": "Zhongshan Junior High School"
+              }
+            },
+            {
+              "id": "taipei-BR13",
+              "code": "BR13",
+              "name": {
+                "zh-Hant": "松山機場",
+                "en": "Songshan Airport"
+              }
+            },
+            {
+              "id": "taipei-BR14",
+              "code": "BR14",
+              "name": {
+                "zh-Hant": "大直",
+                "en": "Dazhi"
+              }
+            },
+            {
+              "id": "taipei-BR15",
+              "code": "BR15",
+              "name": {
+                "zh-Hant": "劍南路",
+                "en": "Jiannan Road"
+              }
+            },
+            {
+              "id": "taipei-BR16",
+              "code": "BR16",
+              "name": {
+                "zh-Hant": "西湖",
+                "en": "Xihu"
+              }
+            },
+            {
+              "id": "taipei-BR17",
+              "code": "BR17",
+              "name": {
+                "zh-Hant": "港墘",
+                "en": "Gangqian"
+              }
+            },
+            {
+              "id": "taipei-BR18",
+              "code": "BR18",
+              "name": {
+                "zh-Hant": "文德",
+                "en": "Wende"
+              }
+            },
+            {
+              "id": "taipei-BR19",
+              "code": "BR19",
+              "name": {
+                "zh-Hant": "內湖",
+                "en": "Neihu"
+              }
+            },
+            {
+              "id": "taipei-BR20",
+              "code": "BR20",
+              "name": {
+                "zh-Hant": "大湖公園",
+                "en": "Dahu Park"
+              }
+            },
+            {
+              "id": "taipei-BR21",
+              "code": "BR21",
+              "name": {
+                "zh-Hant": "葫洲",
+                "en": "Huzhou"
+              }
+            },
+            {
+              "id": "taipei-BR22",
+              "code": "BR22",
+              "name": {
+                "zh-Hant": "東湖",
+                "en": "Donghu"
+              }
+            },
+            {
+              "id": "taipei-BR23",
+              "code": "BR23",
+              "name": {
+                "zh-Hant": "南港軟體園區",
+                "en": "Nangang Software Park"
+              }
+            },
+            {
+              "id": "taipei-BR24",
+              "code": "BR24",
+              "name": {
+                "zh-Hant": "南港展覽館",
+                "en": "Taipei Nangang Exhibition Center"
+              },
+              "interchangeGroup": "taipei-nangang-exhibition-center"
+            }
+          ]
+        },
+        {
+          "id": "taipei-R",
+          "code": "R",
+          "name": {
+            "zh-Hant": "淡水信義線"
+          },
+          "color": "#E3002C",
+          "stations": [
+            {
+              "id": "taipei-R01",
+              "code": "R01",
+              "name": {
+                "zh-Hant": "廣慈/奉天宮",
+                "en": "Guangci/Fengtian Temple"
+              }
+            },
+            {
+              "id": "taipei-R02",
+              "code": "R02",
+              "name": {
+                "zh-Hant": "象山",
+                "en": "Xiangshan"
+              }
+            },
+            {
+              "id": "taipei-R03",
+              "code": "R03",
+              "name": {
+                "zh-Hant": "台北101/世貿",
+                "en": "Taipei 101/World Trade Center"
+              }
+            },
+            {
+              "id": "taipei-R04",
+              "code": "R04",
+              "name": {
+                "zh-Hant": "信義安和",
+                "en": "Xinyi Anhe"
+              }
+            },
+            {
+              "id": "taipei-R05",
+              "code": "R05",
+              "name": {
+                "zh-Hant": "大安",
+                "en": "Daan"
+              },
+              "interchangeGroup": "taipei-daan"
+            },
+            {
+              "id": "taipei-R06",
+              "code": "R06",
+              "name": {
+                "zh-Hant": "大安森林公園",
+                "en": "Daan Park"
+              }
+            },
+            {
+              "id": "taipei-R07",
+              "code": "R07",
+              "name": {
+                "zh-Hant": "東門",
+                "en": "Dongmen"
+              },
+              "interchangeGroup": "taipei-dongmen"
+            },
+            {
+              "id": "taipei-R08",
+              "code": "R08",
+              "name": {
+                "zh-Hant": "中正紀念堂",
+                "en": "Chiang Kai-Shek Memorial Hall"
+              },
+              "interchangeGroup": "taipei-cks-memorial-hall"
+            },
+            {
+              "id": "taipei-R09",
+              "code": "R09",
+              "name": {
+                "zh-Hant": "台大醫院",
+                "en": "NTU Hospital"
+              }
+            },
+            {
+              "id": "taipei-R10",
+              "code": "R10",
+              "name": {
+                "zh-Hant": "台北車站",
+                "en": "Taipei Main Station"
+              },
+              "interchangeGroup": "taipei-taipei-main-station"
+            },
+            {
+              "id": "taipei-R11",
+              "code": "R11",
+              "name": {
+                "zh-Hant": "中山",
+                "en": "Zhongshan"
+              },
+              "interchangeGroup": "taipei-zhongshan"
+            },
+            {
+              "id": "taipei-R12",
+              "code": "R12",
+              "name": {
+                "zh-Hant": "雙連",
+                "en": "Shuanglian"
+              }
+            },
+            {
+              "id": "taipei-R13",
+              "code": "R13",
+              "name": {
+                "zh-Hant": "民權西路",
+                "en": "Minquan W. Rd."
+              },
+              "interchangeGroup": "taipei-minquan-w-rd"
+            },
+            {
+              "id": "taipei-R14",
+              "code": "R14",
+              "name": {
+                "zh-Hant": "圓山",
+                "en": "Yuanshan"
+              }
+            },
+            {
+              "id": "taipei-R15",
+              "code": "R15",
+              "name": {
+                "zh-Hant": "劍潭",
+                "en": "Jiantan"
+              }
+            },
+            {
+              "id": "taipei-R16",
+              "code": "R16",
+              "name": {
+                "zh-Hant": "士林",
+                "en": "Shilin"
+              }
+            },
+            {
+              "id": "taipei-R17",
+              "code": "R17",
+              "name": {
+                "zh-Hant": "芝山",
+                "en": "Zhishan"
+              }
+            },
+            {
+              "id": "taipei-R18",
+              "code": "R18",
+              "name": {
+                "zh-Hant": "明德",
+                "en": "Mingde"
+              }
+            },
+            {
+              "id": "taipei-R19",
+              "code": "R19",
+              "name": {
+                "zh-Hant": "石牌",
+                "en": "Shipai"
+              }
+            },
+            {
+              "id": "taipei-R20",
+              "code": "R20",
+              "name": {
+                "zh-Hant": "唭哩岸",
+                "en": "Qilian"
+              }
+            },
+            {
+              "id": "taipei-R21",
+              "code": "R21",
+              "name": {
+                "zh-Hant": "奇岩",
+                "en": "Qiyan"
+              }
+            },
+            {
+              "id": "taipei-R22",
+              "code": "R22",
+              "name": {
+                "zh-Hant": "北投",
+                "en": "Beitou"
+              }
+            },
+            {
+              "id": "taipei-R22A",
+              "code": "R22A",
+              "name": {
+                "zh-Hant": "新北投",
+                "en": "Xinbeitou"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-R23",
+              "code": "R23",
+              "name": {
+                "zh-Hant": "復興崗",
+                "en": "Fuxinggang"
+              }
+            },
+            {
+              "id": "taipei-R24",
+              "code": "R24",
+              "name": {
+                "zh-Hant": "忠義",
+                "en": "Zhongyi"
+              }
+            },
+            {
+              "id": "taipei-R25",
+              "code": "R25",
+              "name": {
+                "zh-Hant": "關渡",
+                "en": "Guandu"
+              }
+            },
+            {
+              "id": "taipei-R26",
+              "code": "R26",
+              "name": {
+                "zh-Hant": "竹圍",
+                "en": "Zhuwei"
+              }
+            },
+            {
+              "id": "taipei-R27",
+              "code": "R27",
+              "name": {
+                "zh-Hant": "紅樹林",
+                "en": "Hongshulin"
+              }
+            },
+            {
+              "id": "taipei-R28",
+              "code": "R28",
+              "name": {
+                "zh-Hant": "淡水",
+                "en": "Tamsui"
+              }
+            }
+          ]
+        },
+        {
+          "id": "taipei-G",
+          "code": "G",
+          "name": {
+            "zh-Hant": "松山新店線"
+          },
+          "color": "#008659",
+          "stations": [
+            {
+              "id": "taipei-G01",
+              "code": "G01",
+              "name": {
+                "zh-Hant": "新店",
+                "en": "Xindian"
+              }
+            },
+            {
+              "id": "taipei-G02",
+              "code": "G02",
+              "name": {
+                "zh-Hant": "新店區公所",
+                "en": "Xindian District Office"
+              }
+            },
+            {
+              "id": "taipei-G03",
+              "code": "G03",
+              "name": {
+                "zh-Hant": "七張",
+                "en": "Qizhang"
+              }
+            },
+            {
+              "id": "taipei-G03A",
+              "code": "G03A",
+              "name": {
+                "zh-Hant": "小碧潭",
+                "en": "Xiaobitan"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-G04",
+              "code": "G04",
+              "name": {
+                "zh-Hant": "大坪林",
+                "en": "Dapinglin"
+              },
+              "interchangeGroup": "taipei-dapinglin"
+            },
+            {
+              "id": "taipei-G05",
+              "code": "G05",
+              "name": {
+                "zh-Hant": "景美",
+                "en": "Jingmei"
+              }
+            },
+            {
+              "id": "taipei-G06",
+              "code": "G06",
+              "name": {
+                "zh-Hant": "萬隆",
+                "en": "Wanlong"
+              }
+            },
+            {
+              "id": "taipei-G07",
+              "code": "G07",
+              "name": {
+                "zh-Hant": "公館",
+                "en": "Gongguan"
+              }
+            },
+            {
+              "id": "taipei-G08",
+              "code": "G08",
+              "name": {
+                "zh-Hant": "台電大樓",
+                "en": "Taipower Building"
+              }
+            },
+            {
+              "id": "taipei-G09",
+              "code": "G09",
+              "name": {
+                "zh-Hant": "古亭",
+                "en": "Guting"
+              },
+              "interchangeGroup": "taipei-guting"
+            },
+            {
+              "id": "taipei-G10",
+              "code": "G10",
+              "name": {
+                "zh-Hant": "中正紀念堂",
+                "en": "Chiang Kai-Shek Memorial Hall"
+              },
+              "interchangeGroup": "taipei-cks-memorial-hall"
+            },
+            {
+              "id": "taipei-G11",
+              "code": "G11",
+              "name": {
+                "zh-Hant": "小南門",
+                "en": "Xiaonanmen"
+              }
+            },
+            {
+              "id": "taipei-G12",
+              "code": "G12",
+              "name": {
+                "zh-Hant": "西門",
+                "en": "Ximen"
+              },
+              "interchangeGroup": "taipei-ximen"
+            },
+            {
+              "id": "taipei-G13",
+              "code": "G13",
+              "name": {
+                "zh-Hant": "北門",
+                "en": "Beimen"
+              }
+            },
+            {
+              "id": "taipei-G14",
+              "code": "G14",
+              "name": {
+                "zh-Hant": "中山",
+                "en": "Zhongshan"
+              },
+              "interchangeGroup": "taipei-zhongshan"
+            },
+            {
+              "id": "taipei-G15",
+              "code": "G15",
+              "name": {
+                "zh-Hant": "松江南京",
+                "en": "Songjiang Nanjing"
+              },
+              "interchangeGroup": "taipei-songjiang-nanjing"
+            },
+            {
+              "id": "taipei-G16",
+              "code": "G16",
+              "name": {
+                "zh-Hant": "南京復興",
+                "en": "Nanjing Fuxing"
+              },
+              "interchangeGroup": "taipei-nanjing-fuxing"
+            },
+            {
+              "id": "taipei-G17",
+              "code": "G17",
+              "name": {
+                "zh-Hant": "台北小巨蛋",
+                "en": "Taipei Arena"
+              }
+            },
+            {
+              "id": "taipei-G18",
+              "code": "G18",
+              "name": {
+                "zh-Hant": "南京三民",
+                "en": "Nanjing Sanmin"
+              }
+            },
+            {
+              "id": "taipei-G19",
+              "code": "G19",
+              "name": {
+                "zh-Hant": "松山",
+                "en": "Songshan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "taipei-O",
+          "code": "O",
+          "name": {
+            "zh-Hant": "中和新蘆線"
+          },
+          "color": "#F8B61C",
+          "stations": [
+            {
+              "id": "taipei-O01",
+              "code": "O01",
+              "name": {
+                "zh-Hant": "南勢角",
+                "en": "Nanshijiao"
+              }
+            },
+            {
+              "id": "taipei-O02",
+              "code": "O02",
+              "name": {
+                "zh-Hant": "景安",
+                "en": "Jingan"
+              },
+              "interchangeGroup": "taipei-jingan"
+            },
+            {
+              "id": "taipei-O03",
+              "code": "O03",
+              "name": {
+                "zh-Hant": "永安市場",
+                "en": "Yongan Market"
+              }
+            },
+            {
+              "id": "taipei-O04",
+              "code": "O04",
+              "name": {
+                "zh-Hant": "頂溪",
+                "en": "Dingxi"
+              }
+            },
+            {
+              "id": "taipei-O05",
+              "code": "O05",
+              "name": {
+                "zh-Hant": "古亭",
+                "en": "Guting"
+              },
+              "interchangeGroup": "taipei-guting"
+            },
+            {
+              "id": "taipei-O06",
+              "code": "O06",
+              "name": {
+                "zh-Hant": "東門",
+                "en": "Dongmen"
+              },
+              "interchangeGroup": "taipei-dongmen"
+            },
+            {
+              "id": "taipei-O07",
+              "code": "O07",
+              "name": {
+                "zh-Hant": "忠孝新生",
+                "en": "Zhongxiao Xinsheng"
+              },
+              "interchangeGroup": "taipei-zhongxiao-xinsheng"
+            },
+            {
+              "id": "taipei-O08",
+              "code": "O08",
+              "name": {
+                "zh-Hant": "松江南京",
+                "en": "Songjiang Nanjing"
+              },
+              "interchangeGroup": "taipei-songjiang-nanjing"
+            },
+            {
+              "id": "taipei-O09",
+              "code": "O09",
+              "name": {
+                "zh-Hant": "行天宮",
+                "en": "Xingtian Temple"
+              }
+            },
+            {
+              "id": "taipei-O10",
+              "code": "O10",
+              "name": {
+                "zh-Hant": "中山國小",
+                "en": "Zhongshan Elementary School"
+              }
+            },
+            {
+              "id": "taipei-O11",
+              "code": "O11",
+              "name": {
+                "zh-Hant": "民權西路",
+                "en": "Minquan W. Rd."
+              },
+              "interchangeGroup": "taipei-minquan-w-rd"
+            },
+            {
+              "id": "taipei-O12",
+              "code": "O12",
+              "name": {
+                "zh-Hant": "大橋頭",
+                "en": "Daqiaotou"
+              }
+            },
+            {
+              "id": "taipei-O50",
+              "code": "O50",
+              "name": {
+                "zh-Hant": "三重國小",
+                "en": "Sanchong Elementary School"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-O51",
+              "code": "O51",
+              "name": {
+                "zh-Hant": "三和國中",
+                "en": "Sanhe Junior High School"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-O52",
+              "code": "O52",
+              "name": {
+                "zh-Hant": "徐匯中學",
+                "en": "St. Ignatius High School"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-O53",
+              "code": "O53",
+              "name": {
+                "zh-Hant": "三民高中",
+                "en": "Sanmin Senior High School"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-O54",
+              "code": "O54",
+              "name": {
+                "zh-Hant": "蘆洲",
+                "en": "Luzhou"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-O13",
+              "code": "O13",
+              "name": {
+                "zh-Hant": "台北橋",
+                "en": "Taipei Bridge"
+              }
+            },
+            {
+              "id": "taipei-O14",
+              "code": "O14",
+              "name": {
+                "zh-Hant": "菜寮",
+                "en": "Cailiao"
+              }
+            },
+            {
+              "id": "taipei-O15",
+              "code": "O15",
+              "name": {
+                "zh-Hant": "三重",
+                "en": "Sanchong"
+              }
+            },
+            {
+              "id": "taipei-O16",
+              "code": "O16",
+              "name": {
+                "zh-Hant": "先嗇宮",
+                "en": "Xianse Temple"
+              }
+            },
+            {
+              "id": "taipei-O17",
+              "code": "O17",
+              "name": {
+                "zh-Hant": "頭前庄",
+                "en": "Touqianzhuang"
+              },
+              "interchangeGroup": "taipei-touqianzhuang"
+            },
+            {
+              "id": "taipei-O18",
+              "code": "O18",
+              "name": {
+                "zh-Hant": "新莊",
+                "en": "Xinzhuang"
+              }
+            },
+            {
+              "id": "taipei-O19",
+              "code": "O19",
+              "name": {
+                "zh-Hant": "輔大",
+                "en": "Fu Jen University"
+              }
+            },
+            {
+              "id": "taipei-O20",
+              "code": "O20",
+              "name": {
+                "zh-Hant": "丹鳳",
+                "en": "Danfeng"
+              }
+            },
+            {
+              "id": "taipei-O21",
+              "code": "O21",
+              "name": {
+                "zh-Hant": "迴龍",
+                "en": "Huilong"
+              }
+            }
+          ]
+        },
+        {
+          "id": "taipei-BL",
+          "code": "BL",
+          "name": {
+            "zh-Hant": "板南線"
+          },
+          "color": "#0070BD",
+          "stations": [
+            {
+              "id": "taipei-BL01",
+              "code": "BL01",
+              "name": {
+                "zh-Hant": "頂埔",
+                "en": "Dingpu"
+              }
+            },
+            {
+              "id": "taipei-BL02",
+              "code": "BL02",
+              "name": {
+                "zh-Hant": "永寧",
+                "en": "Yongning"
+              }
+            },
+            {
+              "id": "taipei-BL03",
+              "code": "BL03",
+              "name": {
+                "zh-Hant": "土城",
+                "en": "Tucheng"
+              }
+            },
+            {
+              "id": "taipei-BL04",
+              "code": "BL04",
+              "name": {
+                "zh-Hant": "海山",
+                "en": "Haishan"
+              }
+            },
+            {
+              "id": "taipei-BL05",
+              "code": "BL05",
+              "name": {
+                "zh-Hant": "亞東醫院",
+                "en": "Far Eastern Hospital"
+              }
+            },
+            {
+              "id": "taipei-BL06",
+              "code": "BL06",
+              "name": {
+                "zh-Hant": "府中",
+                "en": "Fuzhong"
+              }
+            },
+            {
+              "id": "taipei-BL07",
+              "code": "BL07",
+              "name": {
+                "zh-Hant": "板橋",
+                "en": "Banqiao"
+              },
+              "interchangeGroup": "taipei-banqiao"
+            },
+            {
+              "id": "taipei-BL08",
+              "code": "BL08",
+              "name": {
+                "zh-Hant": "新埔",
+                "en": "Xinpu"
+              }
+            },
+            {
+              "id": "taipei-BL09",
+              "code": "BL09",
+              "name": {
+                "zh-Hant": "江子翠",
+                "en": "Jiangzicui"
+              }
+            },
+            {
+              "id": "taipei-BL10",
+              "code": "BL10",
+              "name": {
+                "zh-Hant": "龍山寺",
+                "en": "Longshan Temple"
+              }
+            },
+            {
+              "id": "taipei-BL11",
+              "code": "BL11",
+              "name": {
+                "zh-Hant": "西門",
+                "en": "Ximen"
+              },
+              "interchangeGroup": "taipei-ximen"
+            },
+            {
+              "id": "taipei-BL12",
+              "code": "BL12",
+              "name": {
+                "zh-Hant": "台北車站",
+                "en": "Taipei Main Station"
+              },
+              "interchangeGroup": "taipei-taipei-main-station"
+            },
+            {
+              "id": "taipei-BL13",
+              "code": "BL13",
+              "name": {
+                "zh-Hant": "善導寺",
+                "en": "Shandao Temple"
+              }
+            },
+            {
+              "id": "taipei-BL14",
+              "code": "BL14",
+              "name": {
+                "zh-Hant": "忠孝新生",
+                "en": "Zhongxiao Xinsheng"
+              },
+              "interchangeGroup": "taipei-zhongxiao-xinsheng"
+            },
+            {
+              "id": "taipei-BL15",
+              "code": "BL15",
+              "name": {
+                "zh-Hant": "忠孝復興",
+                "en": "Zhongxiao Fuxing"
+              },
+              "interchangeGroup": "taipei-zhongxiao-fuxing"
+            },
+            {
+              "id": "taipei-BL16",
+              "code": "BL16",
+              "name": {
+                "zh-Hant": "忠孝敦化",
+                "en": "Zhongxiao Dunhua"
+              }
+            },
+            {
+              "id": "taipei-BL17",
+              "code": "BL17",
+              "name": {
+                "zh-Hant": "國父紀念館",
+                "en": "Sun Yat-Sen Memorial Hall"
+              }
+            },
+            {
+              "id": "taipei-BL18",
+              "code": "BL18",
+              "name": {
+                "zh-Hant": "市政府",
+                "en": "Taipei City Hall"
+              }
+            },
+            {
+              "id": "taipei-BL19",
+              "code": "BL19",
+              "name": {
+                "zh-Hant": "永春",
+                "en": "Yongchun"
+              }
+            },
+            {
+              "id": "taipei-BL20",
+              "code": "BL20",
+              "name": {
+                "zh-Hant": "後山埤",
+                "en": "Houshanpi"
+              }
+            },
+            {
+              "id": "taipei-BL21",
+              "code": "BL21",
+              "name": {
+                "zh-Hant": "昆陽",
+                "en": "Kunyang"
+              }
+            },
+            {
+              "id": "taipei-BL22",
+              "code": "BL22",
+              "name": {
+                "zh-Hant": "南港",
+                "en": "Nangang"
+              }
+            },
+            {
+              "id": "taipei-BL23",
+              "code": "BL23",
+              "name": {
+                "zh-Hant": "南港展覽館",
+                "en": "Taipei Nangang Exhibition Center"
+              },
+              "interchangeGroup": "taipei-nangang-exhibition-center"
+            }
+          ]
+        },
+        {
+          "id": "taipei-Y",
+          "code": "Y",
+          "name": {
+            "zh-Hant": "環狀線"
+          },
+          "color": "#FFDB00",
+          "stations": [
+            {
+              "id": "taipei-Y07",
+              "code": "Y07",
+              "name": {
+                "zh-Hant": "大坪林",
+                "en": "Dapinglin"
+              },
+              "interchangeGroup": "taipei-dapinglin"
+            },
+            {
+              "id": "taipei-Y08",
+              "code": "Y08",
+              "name": {
+                "zh-Hant": "十四張",
+                "en": "Shisizhang"
+              }
+            },
+            {
+              "id": "taipei-Y09",
+              "code": "Y09",
+              "name": {
+                "zh-Hant": "秀朗橋",
+                "en": "Xiulang Bridge"
+              }
+            },
+            {
+              "id": "taipei-Y10",
+              "code": "Y10",
+              "name": {
+                "zh-Hant": "景平",
+                "en": "Jingping"
+              }
+            },
+            {
+              "id": "taipei-Y11",
+              "code": "Y11",
+              "name": {
+                "zh-Hant": "景安",
+                "en": "Jingan"
+              },
+              "interchangeGroup": "taipei-jingan"
+            },
+            {
+              "id": "taipei-Y12",
+              "code": "Y12",
+              "name": {
+                "zh-Hant": "中和",
+                "en": "Zhonghe"
+              }
+            },
+            {
+              "id": "taipei-Y13",
+              "code": "Y13",
+              "name": {
+                "zh-Hant": "橋和",
+                "en": "Qiaohe"
+              }
+            },
+            {
+              "id": "taipei-Y14",
+              "code": "Y14",
+              "name": {
+                "zh-Hant": "中原",
+                "en": "Zhongyuan"
+              }
+            },
+            {
+              "id": "taipei-Y15",
+              "code": "Y15",
+              "name": {
+                "zh-Hant": "板新",
+                "en": "Banxin"
+              }
+            },
+            {
+              "id": "taipei-Y16",
+              "code": "Y16",
+              "name": {
+                "zh-Hant": "板橋",
+                "en": "Banqiao"
+              },
+              "interchangeGroup": "taipei-banqiao"
+            },
+            {
+              "id": "taipei-Y17",
+              "code": "Y17",
+              "name": {
+                "zh-Hant": "新埔民生",
+                "en": "Xinpu Minsheng"
+              }
+            },
+            {
+              "id": "taipei-Y18",
+              "code": "Y18",
+              "name": {
+                "zh-Hant": "頭前庄",
+                "en": "Touqianzhuang"
+              },
+              "interchangeGroup": "taipei-touqianzhuang"
+            },
+            {
+              "id": "taipei-Y19",
+              "code": "Y19",
+              "name": {
+                "zh-Hant": "幸福",
+                "en": "Xingfu"
+              }
+            },
+            {
+              "id": "taipei-Y20",
+              "code": "Y20",
+              "name": {
+                "zh-Hant": "新北產業園區",
+                "en": "New Taipei Industrial Park"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tymetro",
+      "name": {
+        "zh-Hant": "桃園機場捷運"
+      },
+      "lines": [
+        {
+          "id": "tymetro-A",
+          "code": "A",
+          "name": {
+            "zh-Hant": "機場線"
+          },
+          "color": "#8246AF",
+          "stations": [
+            {
+              "id": "tymetro-A1",
+              "code": "A1",
+              "name": {
+                "zh-Hant": "台北車站",
+                "en": "Taipei Main Station"
+              }
+            },
+            {
+              "id": "tymetro-A2",
+              "code": "A2",
+              "name": {
+                "zh-Hant": "三重",
+                "en": "Sanchong"
+              }
+            },
+            {
+              "id": "tymetro-A3",
+              "code": "A3",
+              "name": {
+                "zh-Hant": "新北產業園區",
+                "en": "New Taipei Industrial Park"
+              }
+            },
+            {
+              "id": "tymetro-A4",
+              "code": "A4",
+              "name": {
+                "zh-Hant": "新莊副都心",
+                "en": "Xinzhuang Fuduxin"
+              }
+            },
+            {
+              "id": "tymetro-A5",
+              "code": "A5",
+              "name": {
+                "zh-Hant": "泰山",
+                "en": "Taishan"
+              }
+            },
+            {
+              "id": "tymetro-A6",
+              "code": "A6",
+              "name": {
+                "zh-Hant": "泰山貴和",
+                "en": "Taishan Guihe"
+              }
+            },
+            {
+              "id": "tymetro-A7",
+              "code": "A7",
+              "name": {
+                "zh-Hant": "體育大學",
+                "en": "National Taiwan Sport University"
+              }
+            },
+            {
+              "id": "tymetro-A8",
+              "code": "A8",
+              "name": {
+                "zh-Hant": "長庚醫院",
+                "en": "Chang Gung Memorial Hospital"
+              }
+            },
+            {
+              "id": "tymetro-A9",
+              "code": "A9",
+              "name": {
+                "zh-Hant": "林口",
+                "en": "Linkou"
+              }
+            },
+            {
+              "id": "tymetro-A10",
+              "code": "A10",
+              "name": {
+                "zh-Hant": "山鼻",
+                "en": "Shanbi"
+              }
+            },
+            {
+              "id": "tymetro-A11",
+              "code": "A11",
+              "name": {
+                "zh-Hant": "坑口",
+                "en": "Kengkou"
+              }
+            },
+            {
+              "id": "tymetro-A12",
+              "code": "A12",
+              "name": {
+                "zh-Hant": "機場第一航廈",
+                "en": "Airport Terminal 1"
+              }
+            },
+            {
+              "id": "tymetro-A13",
+              "code": "A13",
+              "name": {
+                "zh-Hant": "機場第二航廈",
+                "en": "Airport Terminal 2"
+              }
+            },
+            {
+              "id": "tymetro-A14a",
+              "code": "A14a",
+              "name": {
+                "zh-Hant": "機場旅館",
+                "en": "Airport Hotel"
+              }
+            },
+            {
+              "id": "tymetro-A15",
+              "code": "A15",
+              "name": {
+                "zh-Hant": "大園",
+                "en": "Dayuan"
+              }
+            },
+            {
+              "id": "tymetro-A16",
+              "code": "A16",
+              "name": {
+                "zh-Hant": "橫山",
+                "en": "Hengshan"
+              }
+            },
+            {
+              "id": "tymetro-A17",
+              "code": "A17",
+              "name": {
+                "zh-Hant": "領航",
+                "en": "Linghang"
+              }
+            },
+            {
+              "id": "tymetro-A18",
+              "code": "A18",
+              "name": {
+                "zh-Hant": "高鐵桃園站",
+                "en": "Taoyuan HSR Station"
+              }
+            },
+            {
+              "id": "tymetro-A19",
+              "code": "A19",
+              "name": {
+                "zh-Hant": "桃園體育園區",
+                "en": "Taoyuan Sports Park"
+              }
+            },
+            {
+              "id": "tymetro-A20",
+              "code": "A20",
+              "name": {
+                "zh-Hant": "興南",
+                "en": "Xingnan"
+              }
+            },
+            {
+              "id": "tymetro-A21",
+              "code": "A21",
+              "name": {
+                "zh-Hant": "環北",
+                "en": "Huanbei"
+              }
+            },
+            {
+              "id": "tymetro-A22",
+              "code": "A22",
+              "name": {
+                "zh-Hant": "老街溪",
+                "en": "Laojie River"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taichung",
+      "name": {
+        "zh-Hant": "台中捷運"
+      },
+      "lines": [
+        {
+          "id": "taichung-G",
+          "code": "G",
+          "name": {
+            "zh-Hant": "綠線"
+          },
+          "color": "#8EC31F",
+          "stations": [
+            {
+              "id": "taichung-103a",
+              "code": "103a",
+              "name": {
+                "zh-Hant": "北屯總站",
+                "en": "Beitun Main Station"
+              }
+            },
+            {
+              "id": "taichung-103",
+              "code": "103",
+              "name": {
+                "zh-Hant": "舊社",
+                "en": "Jiushe"
+              }
+            },
+            {
+              "id": "taichung-104",
+              "code": "104",
+              "name": {
+                "zh-Hant": "松竹",
+                "en": "Songzhu"
+              }
+            },
+            {
+              "id": "taichung-105",
+              "code": "105",
+              "name": {
+                "zh-Hant": "四維國小",
+                "en": "Sihwei Elementary School"
+              }
+            },
+            {
+              "id": "taichung-106",
+              "code": "106",
+              "name": {
+                "zh-Hant": "文心崇德",
+                "en": "Wenxin Chongde"
+              }
+            },
+            {
+              "id": "taichung-107",
+              "code": "107",
+              "name": {
+                "zh-Hant": "文心中清",
+                "en": "Wenxin Zhongqing"
+              }
+            },
+            {
+              "id": "taichung-108",
+              "code": "108",
+              "name": {
+                "zh-Hant": "文華高中",
+                "en": "Wenhua Senior High School"
+              }
+            },
+            {
+              "id": "taichung-109",
+              "code": "109",
+              "name": {
+                "zh-Hant": "文心櫻花",
+                "en": "Wenxin Yinghua"
+              }
+            },
+            {
+              "id": "taichung-110",
+              "code": "110",
+              "name": {
+                "zh-Hant": "市政府",
+                "en": "Taichung City Hall"
+              }
+            },
+            {
+              "id": "taichung-111",
+              "code": "111",
+              "name": {
+                "zh-Hant": "水安宮",
+                "en": "Shui-an Temple"
+              }
+            },
+            {
+              "id": "taichung-112",
+              "code": "112",
+              "name": {
+                "zh-Hant": "文心森林公園",
+                "en": "Wenxin Forest Park"
+              }
+            },
+            {
+              "id": "taichung-113",
+              "code": "113",
+              "name": {
+                "zh-Hant": "南屯",
+                "en": "Nantun"
+              }
+            },
+            {
+              "id": "taichung-114",
+              "code": "114",
+              "name": {
+                "zh-Hant": "豐樂公園",
+                "en": "Feng-le Park"
+              }
+            },
+            {
+              "id": "taichung-115",
+              "code": "115",
+              "name": {
+                "zh-Hant": "大慶",
+                "en": "Daqing"
+              }
+            },
+            {
+              "id": "taichung-116",
+              "code": "116",
+              "name": {
+                "zh-Hant": "九張犁",
+                "en": "Jiuzhangli"
+              }
+            },
+            {
+              "id": "taichung-117",
+              "code": "117",
+              "name": {
+                "zh-Hant": "九德",
+                "en": "Jiude"
+              }
+            },
+            {
+              "id": "taichung-118",
+              "code": "118",
+              "name": {
+                "zh-Hant": "烏日",
+                "en": "Wuri"
+              }
+            },
+            {
+              "id": "taichung-119",
+              "code": "119",
+              "name": {
+                "zh-Hant": "高鐵臺中站",
+                "en": "HSR Taichung Station"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kaohsiung",
+      "name": {
+        "zh-Hant": "高雄捷運"
+      },
+      "lines": [
+        {
+          "id": "kaohsiung-R",
+          "code": "R",
+          "name": {
+            "zh-Hant": "紅線"
+          },
+          "color": "#E20B65",
+          "stations": [
+            {
+              "id": "kaohsiung-R3",
+              "code": "R3",
+              "name": {
+                "zh-Hant": "小港",
+                "en": "Siaogang"
+              }
+            },
+            {
+              "id": "kaohsiung-R4",
+              "code": "R4",
+              "name": {
+                "zh-Hant": "高雄國際機場",
+                "en": "Kaohsiung International Airport"
+              }
+            },
+            {
+              "id": "kaohsiung-R4A",
+              "code": "R4A",
+              "name": {
+                "zh-Hant": "草衙",
+                "en": "Caoya"
+              }
+            },
+            {
+              "id": "kaohsiung-R5",
+              "code": "R5",
+              "name": {
+                "zh-Hant": "前鎮高中",
+                "en": "Cianjhen Senior High School"
+              }
+            },
+            {
+              "id": "kaohsiung-R6",
+              "code": "R6",
+              "name": {
+                "zh-Hant": "凱旋",
+                "en": "Kaisyuan"
+              }
+            },
+            {
+              "id": "kaohsiung-R7",
+              "code": "R7",
+              "name": {
+                "zh-Hant": "獅甲",
+                "en": "Shihjia"
+              }
+            },
+            {
+              "id": "kaohsiung-R8",
+              "code": "R8",
+              "name": {
+                "zh-Hant": "三多商圈",
+                "en": "Sanduo Shopping District"
+              }
+            },
+            {
+              "id": "kaohsiung-R9",
+              "code": "R9",
+              "name": {
+                "zh-Hant": "中央公園",
+                "en": "Central Park"
+              }
+            },
+            {
+              "id": "kaohsiung-R10",
+              "code": "R10",
+              "name": {
+                "zh-Hant": "美麗島",
+                "en": "Formosa Boulevard"
+              },
+              "interchangeGroup": "kaohsiung-formosa-boulevard"
+            },
+            {
+              "id": "kaohsiung-R11",
+              "code": "R11",
+              "name": {
+                "zh-Hant": "高雄車站",
+                "en": "Kaohsiung Main Station"
+              }
+            },
+            {
+              "id": "kaohsiung-R12",
+              "code": "R12",
+              "name": {
+                "zh-Hant": "後驛",
+                "en": "Houyi"
+              }
+            },
+            {
+              "id": "kaohsiung-R13",
+              "code": "R13",
+              "name": {
+                "zh-Hant": "凹子底",
+                "en": "Aozihdi"
+              }
+            },
+            {
+              "id": "kaohsiung-R14",
+              "code": "R14",
+              "name": {
+                "zh-Hant": "巨蛋",
+                "en": "Kaohsiung Arena"
+              }
+            },
+            {
+              "id": "kaohsiung-R15",
+              "code": "R15",
+              "name": {
+                "zh-Hant": "生態園區",
+                "en": "Ecological District"
+              }
+            },
+            {
+              "id": "kaohsiung-R16",
+              "code": "R16",
+              "name": {
+                "zh-Hant": "左營",
+                "en": "Zuoying"
+              }
+            },
+            {
+              "id": "kaohsiung-R17",
+              "code": "R17",
+              "name": {
+                "zh-Hant": "世運",
+                "en": "World Games"
+              }
+            },
+            {
+              "id": "kaohsiung-R18",
+              "code": "R18",
+              "name": {
+                "zh-Hant": "油廠國小",
+                "en": "Oil Refinery Elementary School"
+              }
+            },
+            {
+              "id": "kaohsiung-R19",
+              "code": "R19",
+              "name": {
+                "zh-Hant": "楠梓科技園區",
+                "en": "Nanzih Technology Industrial Park"
+              }
+            },
+            {
+              "id": "kaohsiung-R20",
+              "code": "R20",
+              "name": {
+                "zh-Hant": "後勁",
+                "en": "Houjing"
+              }
+            },
+            {
+              "id": "kaohsiung-R21",
+              "code": "R21",
+              "name": {
+                "zh-Hant": "都會公園",
+                "en": "Metropolitan Park"
+              }
+            },
+            {
+              "id": "kaohsiung-R22",
+              "code": "R22",
+              "name": {
+                "zh-Hant": "青埔",
+                "en": "Cingpu"
+              }
+            },
+            {
+              "id": "kaohsiung-R22A",
+              "code": "R22A",
+              "name": {
+                "zh-Hant": "橋頭糖廠",
+                "en": "Ciaotou Sugar Refinery"
+              }
+            },
+            {
+              "id": "kaohsiung-R23",
+              "code": "R23",
+              "name": {
+                "zh-Hant": "橋頭火車站",
+                "en": "Ciaotou Station"
+              }
+            },
+            {
+              "id": "kaohsiung-R24",
+              "code": "R24",
+              "name": {
+                "zh-Hant": "岡山高醫",
+                "en": "Kaohsiung Medical University Gangshan Hospital"
+              }
+            },
+            {
+              "id": "kaohsiung-RK1",
+              "code": "RK1",
+              "name": {
+                "zh-Hant": "岡山車站",
+                "en": "Gangshan Station"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-O",
+          "code": "O",
+          "name": {
+            "zh-Hant": "橘線"
+          },
+          "color": "#FAA73F",
+          "stations": [
+            {
+              "id": "kaohsiung-O1",
+              "code": "O1",
+              "name": {
+                "zh-Hant": "哈瑪星",
+                "en": "Hamasen"
+              }
+            },
+            {
+              "id": "kaohsiung-O2",
+              "code": "O2",
+              "name": {
+                "zh-Hant": "鹽埕埔",
+                "en": "Yanchengpu"
+              }
+            },
+            {
+              "id": "kaohsiung-O4",
+              "code": "O4",
+              "name": {
+                "zh-Hant": "前金",
+                "en": "Cianjin"
+              }
+            },
+            {
+              "id": "kaohsiung-O5",
+              "code": "O5",
+              "name": {
+                "zh-Hant": "美麗島",
+                "en": "Formosa Boulevard"
+              },
+              "interchangeGroup": "kaohsiung-formosa-boulevard"
+            },
+            {
+              "id": "kaohsiung-O6",
+              "code": "O6",
+              "name": {
+                "zh-Hant": "信義國小",
+                "en": "Sinyi Elementary School"
+              }
+            },
+            {
+              "id": "kaohsiung-O7",
+              "code": "O7",
+              "name": {
+                "zh-Hant": "文化中心",
+                "en": "Cultural Center"
+              }
+            },
+            {
+              "id": "kaohsiung-O8",
+              "code": "O8",
+              "name": {
+                "zh-Hant": "五塊厝",
+                "en": "Wukuaicuo"
+              }
+            },
+            {
+              "id": "kaohsiung-O9",
+              "code": "O9",
+              "name": {
+                "zh-Hant": "苓雅運動園區",
+                "en": "Lingya Sports Park"
+              }
+            },
+            {
+              "id": "kaohsiung-O10",
+              "code": "O10",
+              "name": {
+                "zh-Hant": "衛武營",
+                "en": "Weiwuying"
+              }
+            },
+            {
+              "id": "kaohsiung-O11",
+              "code": "O11",
+              "name": {
+                "zh-Hant": "鳳山西站",
+                "en": "Fongshan West"
+              }
+            },
+            {
+              "id": "kaohsiung-O12",
+              "code": "O12",
+              "name": {
+                "zh-Hant": "鳳山",
+                "en": "Fongshan"
+              }
+            },
+            {
+              "id": "kaohsiung-O13",
+              "code": "O13",
+              "name": {
+                "zh-Hant": "大東",
+                "en": "Dadong"
+              }
+            },
+            {
+              "id": "kaohsiung-O14",
+              "code": "O14",
+              "name": {
+                "zh-Hant": "鳳山國中",
+                "en": "Fongshan Junior High School"
+              }
+            },
+            {
+              "id": "kaohsiung-OT1",
+              "code": "OT1",
+              "name": {
+                "zh-Hant": "大寮",
+                "en": "Daliao"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

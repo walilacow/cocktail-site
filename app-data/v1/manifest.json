@@ -1,0 +1,49 @@
+{
+  "contentVersion" : 21,
+  "files" : [
+    {
+      "bytes" : 693719,
+      "contentVersion" : 4,
+      "name" : "recipes.json",
+      "sha256" : "5759e9ed2e8b29c01c63b7d8ad8c7e2a7f91e34db4e5dd04793e4943f85bf9bf"
+    },
+    {
+      "bytes" : 113108,
+      "contentVersion" : 2,
+      "name" : "glossary.json",
+      "sha256" : "0af63ad04b3c896d963e369484c7d246e58d683adc774aedba4dc205e8e8f362"
+    },
+    {
+      "bytes" : 22533,
+      "contentVersion" : 2,
+      "name" : "techniques.json",
+      "sha256" : "9b403ef7c3f248fcd1b545a011c6af43b5ec67aa8698c95f7b8467212cc792ae"
+    },
+    {
+      "bytes" : 17347,
+      "contentVersion" : 2,
+      "name" : "equipment.json",
+      "sha256" : "c56fbfae85c49569525e43fcad322e9df881dbcd45622fdc5565717eb78ed4aa"
+    },
+    {
+      "bytes" : 67037,
+      "contentVersion" : 2,
+      "name" : "articles.json",
+      "sha256" : "6dada82bb5ba75d49267d4fc22325820b598ca8412645d10761394e15308d8a2"
+    },
+    {
+      "bytes" : 391998,
+      "contentVersion" : 21,
+      "name" : "venues.json",
+      "sha256" : "0375f179f787c389904eb7e97916f08ef569a5c27a592bdd56ee9de9b0df0e82"
+    },
+    {
+      "bytes" : 50250,
+      "contentVersion" : 1,
+      "name" : "transit.json",
+      "sha256" : "41e3c54dd359cfae5fd156754baf54a9c0766c0c17cddccfd33d3a01cbc078a4"
+    }
+  ],
+  "minSchemaVersion" : 1,
+  "schemaVersion" : 1
+}

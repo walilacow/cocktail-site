@@ -1,0 +1,4519 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 2,
+  "terms": [
+    {
+      "id": "gin",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "琴酒",
+        "en": "Gin"
+      },
+      "aliases": [
+        "杜松子酒",
+        "金酒"
+      ],
+      "definition": {
+        "zh-Hant": "以杜松子為主要香氣來源的蒸餾酒，帶有松針與柑橘般的清涼感，是 Martini、Negroni 等經典調酒的基底。"
+      },
+      "related": [
+        "dry-vermouth",
+        "tonic-water"
+      ]
+    },
+    {
+      "id": "white-rum",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "白蘭姆酒",
+        "en": "White rum"
+      },
+      "aliases": [
+        "白朗姆酒",
+        "淡蘭姆酒",
+        "Light rum"
+      ],
+      "definition": {
+        "zh-Hant": "以甘蔗汁或糖蜜發酵蒸餾而成、沒有經過長時間木桶陳年的蘭姆酒，口感清爽，適合搭配柑橘類的酸味。"
+      }
+    },
+    {
+      "id": "bourbon",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "波本威士忌",
+        "en": "Bourbon whiskey"
+      },
+      "aliases": [
+        "波本",
+        "Bourbon"
+      ],
+      "definition": {
+        "zh-Hant": "美國威士忌的一種，原料穀物中玉米要占一半以上，並在全新的燒烤橡木桶中陳年，通常帶有香草與焦糖的甜香。"
+      },
+      "related": [
+        "rye-whiskey"
+      ]
+    },
+    {
+      "id": "rye-whiskey",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "裸麥威士忌",
+        "en": "Rye whiskey"
+      },
+      "aliases": [
+        "裸麥",
+        "黑麥威士忌",
+        "Rye"
+      ],
+      "definition": {
+        "zh-Hant": "以裸麥（黑麥）為主要原料的威士忌，比波本更乾、帶有辛香與胡椒般的尖銳感，是早期 Manhattan 的標準基酒。"
+      },
+      "related": [
+        "bourbon"
+      ]
+    },
+    {
+      "id": "vodka",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "伏特加",
+        "en": "Vodka"
+      },
+      "aliases": [
+        "俄得克",
+        "伏特佳"
+      ],
+      "definition": {
+        "zh-Hant": "蒸餾後經過大量過濾、味道與香氣都很中性的烈酒，適合用來襯托咖啡、果汁等其他材料。"
+      }
+    },
+    {
+      "id": "tequila",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "龍舌蘭酒",
+        "en": "Tequila"
+      },
+      "aliases": [
+        "特吉拉",
+        "Tequila 100% Agave"
+      ],
+      "definition": {
+        "zh-Hant": "以藍色龍舌蘭心蒸餾而成的墨西哥烈酒。標示「100% agave」的是只用龍舌蘭為原料，沒有混入其他糖類，風味較純。"
+      },
+      "related": [
+        "triple-sec"
+      ]
+    },
+    {
+      "id": "campari",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "金巴利",
+        "en": "Campari"
+      },
+      "aliases": [
+        "Campari Bitter"
+      ],
+      "definition": {
+        "zh-Hant": "義大利的紅色苦味開胃酒，帶有柑橘皮與草本的苦甜味，是 Negroni 與 Americano 的靈魂材料。"
+      },
+      "related": [
+        "sweet-vermouth",
+        "aperitif"
+      ]
+    },
+    {
+      "id": "triple-sec",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "橙皮香甜酒",
+        "en": "Triple sec"
+      },
+      "aliases": [
+        "三重橙酒",
+        "橙酒",
+        "柑橘香甜酒",
+        "君度橙酒",
+        "Cointreau",
+        "Orange liqueur",
+        "橙皮利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "以柑橘（常見是苦橙與甜橙）果皮浸泡蒸餾製成的無色橙香香甜酒，酒精度與甜度因品牌而異。Margarita 用它來補上甜味與橙皮香氣。"
+      },
+      "related": [
+        "tequila"
+      ]
+    },
+    {
+      "id": "coffee-liqueur",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "咖啡香甜酒",
+        "en": "Coffee liqueur"
+      },
+      "aliases": [
+        "卡魯哇",
+        "Kahlúa",
+        "Kahlua",
+        "咖啡利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "以咖啡風味為主的甜味香甜酒，常見品牌如 Kahlúa。Espresso Martini 用它補上咖啡的甜感與厚度。"
+      },
+      "related": [
+        "espresso",
+        "vodka"
+      ]
+    },
+    {
+      "id": "sweet-vermouth",
+      "category": "fortified",
+      "name": {
+        "zh-Hant": "甜香艾酒",
+        "en": "Sweet vermouth"
+      },
+      "aliases": [
+        "紅香艾酒",
+        "甜苦艾酒",
+        "Red vermouth",
+        "Rosso vermouth",
+        "Sweet red vermouth"
+      ],
+      "definition": {
+        "zh-Hant": "加入多種香料與草本浸泡的加烈葡萄酒，帶有甜味與淡淡的苦味，是 Manhattan、Negroni 的常客。開封後要冷藏保存。"
+      },
+      "related": [
+        "dry-vermouth"
+      ]
+    },
+    {
+      "id": "dry-vermouth",
+      "category": "fortified",
+      "name": {
+        "zh-Hant": "不甜香艾酒",
+        "en": "Dry vermouth"
+      },
+      "aliases": [
+        "乾香艾酒",
+        "白香艾酒",
+        "乾苦艾酒",
+        "French vermouth"
+      ],
+      "definition": {
+        "zh-Hant": "偏乾、帶有草本與花香的白色香艾酒，是 Martini 的第二主角。開封後要冷藏保存，放久會氧化變味。"
+      },
+      "related": [
+        "sweet-vermouth",
+        "gin"
+      ]
+    },
+    {
+      "id": "angostura-bitters",
+      "category": "bitters",
+      "name": {
+        "zh-Hant": "安格仕苦精",
+        "en": "Angostura bitters"
+      },
+      "aliases": [
+        "安格式苦精",
+        "安格斯圖拉苦精",
+        "Angostura aromatic bitters"
+      ],
+      "definition": {
+        "zh-Hant": "調酒最常用的芳香苦精，只用幾滴就能讓酒的風味更有層次，像是調酒裡的香料。"
+      },
+      "related": [
+        "dash"
+      ]
+    },
+    {
+      "id": "simple-syrup",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "糖漿",
+        "en": "Sugar syrup"
+      },
+      "aliases": [
+        "簡易糖漿",
+        "單糖漿",
+        "糖水",
+        "Simple syrup"
+      ],
+      "definition": {
+        "zh-Hant": "把砂糖溶在水裡做成的甜味材料，比直接加砂糖容易混勻。常見是糖與水 1:1 的簡易糖漿；有些酒吧用 2:1 的濃糖漿，甜度更高，用量就要減少。"
+      }
+    },
+    {
+      "id": "soda-water",
+      "category": "mixer",
+      "name": {
+        "zh-Hant": "蘇打水",
+        "en": "Soda water"
+      },
+      "aliases": [
+        "氣泡水",
+        "Club soda",
+        "Sparkling water"
+      ],
+      "definition": {
+        "zh-Hant": "含二氧化碳的無糖氣泡水，用來增加清爽的氣泡感，Mojito 靠它補滿杯子。"
+      }
+    },
+    {
+      "id": "tonic-water",
+      "category": "mixer",
+      "name": {
+        "zh-Hant": "通寧水",
+        "en": "Tonic water"
+      },
+      "aliases": [
+        "奎寧水",
+        "湯力水",
+        "Tonic"
+      ],
+      "definition": {
+        "zh-Hant": "加了奎寧、帶有微苦與甜味的氣泡水，是 Gin & Tonic 裡和琴酒搭配的關鍵。不同品牌的甜度與苦味差很多。"
+      },
+      "related": [
+        "quinine",
+        "gin"
+      ]
+    },
+    {
+      "id": "lime-juice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "萊姆汁",
+        "en": "Lime juice"
+      },
+      "aliases": [
+        "青檸汁",
+        "Fresh lime juice"
+      ],
+      "definition": {
+        "zh-Hant": "新鮮萊姆榨出的汁，是調酒裡最常見的酸味來源。現榨的風味遠比瓶裝的明亮，建議當天榨當天用。"
+      }
+    },
+    {
+      "id": "lemon-juice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "檸檬汁",
+        "en": "Lemon juice"
+      },
+      "aliases": [
+        "Fresh lemon juice"
+      ],
+      "definition": {
+        "zh-Hant": "新鮮檸檬榨出的汁，酸味比萊姆圓潤一些，是 Whiskey Sour 的酸味來源。同樣建議現榨，榨完盡快用。"
+      }
+    },
+    {
+      "id": "egg-white",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "蛋白",
+        "en": "Egg white"
+      },
+      "aliases": [
+        "蛋清",
+        "雞蛋白"
+      ],
+      "definition": {
+        "zh-Hant": "搖盪時能打出綿密泡沫，讓口感變得滑順，酸酒類常用。使用生蛋白有食品衛生考量，免疫力較弱的人與孕婦不建議飲用。"
+      }
+    },
+    {
+      "id": "mint",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "薄荷",
+        "en": "Mint"
+      },
+      "aliases": [
+        "薄荷葉",
+        "Mint sprig",
+        "Spearmint"
+      ],
+      "definition": {
+        "zh-Hant": "調酒常用的香草，Mojito 用的是綠薄荷（spearmint）一類。要用手掌輕拍或輕壓釋出香氣，用力搗爛會出現苦澀味。"
+      }
+    },
+    {
+      "id": "orange-slice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "橙片",
+        "en": "Orange slice"
+      },
+      "definition": {
+        "zh-Hant": "橫切的柳橙薄片，用來裝飾，也能在喝的時候帶出一點柑橘香。"
+      },
+      "related": [
+        "orange-peel"
+      ]
+    },
+    {
+      "id": "orange-peel",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "橙皮",
+        "en": "Orange peel"
+      },
+      "aliases": [
+        "橙皮條",
+        "Orange zest",
+        "Orange twist"
+      ],
+      "definition": {
+        "zh-Hant": "柳橙的外皮，用削皮刀削下薄薄一長條，只帶一點點白色內層。用來噴皮油和裝飾。"
+      },
+      "related": [
+        "expressing-peel"
+      ]
+    },
+    {
+      "id": "lemon-peel",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "檸檬皮",
+        "en": "Lemon peel"
+      },
+      "aliases": [
+        "檸檬皮條",
+        "Lemon twist",
+        "Lemon zest"
+      ],
+      "definition": {
+        "zh-Hant": "檸檬的外皮，削成薄薄一長條，噴皮油後放在酒面或杯緣，Dry Martini 常用。"
+      },
+      "related": [
+        "expressing-peel"
+      ]
+    },
+    {
+      "id": "lime-wedge",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "萊姆角",
+        "en": "Lime wedge"
+      },
+      "aliases": [
+        "萊姆瓣"
+      ],
+      "definition": {
+        "zh-Hant": "把萊姆縱切成約八分之一的月牙形角塊，可以擠汁也可以掛在杯緣。"
+      }
+    },
+    {
+      "id": "lime-slice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "萊姆片",
+        "en": "Lime slice"
+      },
+      "aliases": [
+        "青檸片"
+      ],
+      "definition": {
+        "zh-Hant": "把萊姆橫切成圓薄片，用來裝飾。"
+      }
+    },
+    {
+      "id": "superfine-sugar",
+      "category": "other",
+      "name": {
+        "zh-Hant": "細砂糖",
+        "en": "Superfine sugar"
+      },
+      "aliases": [
+        "極細砂糖",
+        "Caster sugar",
+        "吧台糖",
+        "White cane sugar",
+        "白砂糖"
+      ],
+      "definition": {
+        "zh-Hant": "顆粒很細、在冷的液體裡也容易溶解的砂糖。沒有的話可以改用一般砂糖多攪一下，或換成糖漿。"
+      }
+    },
+    {
+      "id": "sugar-cube",
+      "category": "other",
+      "name": {
+        "zh-Hant": "方糖",
+        "en": "Sugar cube"
+      },
+      "definition": {
+        "zh-Hant": "壓成小方塊的砂糖，一顆約 3 到 5 公克。Old Fashioned 用它搭配苦精搗碎溶解，做出比糖漿更有顆粒感的甜味。"
+      }
+    },
+    {
+      "id": "water",
+      "category": "other",
+      "name": {
+        "zh-Hant": "水",
+        "en": "Water"
+      },
+      "aliases": [
+        "飲用水",
+        "Plain water"
+      ],
+      "definition": {
+        "zh-Hant": "調酒裡的水不只是配角：少量的水能幫助糖溶解，也讓烈酒喝起來更柔順。"
+      }
+    },
+    {
+      "id": "cocktail-cherry",
+      "category": "other",
+      "name": {
+        "zh-Hant": "雞尾酒櫻桃",
+        "en": "Cocktail cherry"
+      },
+      "aliases": [
+        "馬拉斯奇諾櫻桃",
+        "Maraschino cherry",
+        "Luxardo cherry"
+      ],
+      "definition": {
+        "zh-Hant": "用糖漿或酒浸漬的櫻桃，常見是 Maraschino 櫻桃或義大利黑櫻桃，用來裝飾，味道偏甜。"
+      }
+    },
+    {
+      "id": "salt",
+      "category": "other",
+      "name": {
+        "zh-Hant": "鹽",
+        "en": "Salt"
+      },
+      "aliases": [
+        "海鹽",
+        "Sea salt"
+      ],
+      "definition": {
+        "zh-Hant": "Margarita 杯口常抹的鹽。用細一點的海鹽，比粗鹽容易附著，入口也比較不扎。"
+      },
+      "related": [
+        "salt-rim"
+      ]
+    },
+    {
+      "id": "green-olive",
+      "category": "other",
+      "name": {
+        "zh-Hant": "綠橄欖",
+        "en": "Green olive"
+      },
+      "aliases": [
+        "橄欖",
+        "Olive"
+      ],
+      "definition": {
+        "zh-Hant": "Dry Martini 常見的鹹味裝飾，用調酒籤穿起來放入杯中。要用泡在鹽水裡的，不要用已經調味過的。"
+      }
+    },
+    {
+      "id": "coffee-beans",
+      "category": "other",
+      "name": {
+        "zh-Hant": "咖啡豆",
+        "en": "Coffee beans"
+      },
+      "aliases": [
+        "咖啡豆粒"
+      ],
+      "definition": {
+        "zh-Hant": "Espresso Martini 常見的裝飾，通常放 3 顆，浮在表面的泡沫上，聞起來有焙香。"
+      }
+    },
+    {
+      "id": "espresso",
+      "category": "other",
+      "name": {
+        "zh-Hant": "濃縮咖啡",
+        "en": "Espresso"
+      },
+      "aliases": [
+        "義式濃縮",
+        "Espresso shot",
+        "Strong espresso"
+      ],
+      "definition": {
+        "zh-Hant": "用咖啡機以高壓快速萃取的濃縮咖啡，一份單份約 30 毫升，表面有一層金黃色的油脂泡沫（crema）。"
+      },
+      "related": [
+        "crema"
+      ]
+    },
+    {
+      "id": "rocks-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "古典杯",
+        "en": "Rocks glass"
+      },
+      "aliases": [
+        "威士忌杯",
+        "老式杯",
+        "Old fashioned glass",
+        "Lowball glass"
+      ],
+      "definition": {
+        "zh-Hant": "矮而寬、杯壁厚的平底杯，容量約 200 到 350 毫升，適合裝大冰塊，用來喝直調的烈酒型調酒。"
+      }
+    },
+    {
+      "id": "coupe-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "淺碟香檳杯",
+        "en": "Coupe glass"
+      },
+      "aliases": [
+        "寬口香檳杯",
+        "碟型香檳杯",
+        "碟型杯",
+        "碟形杯",
+        "Coupe"
+      ],
+      "definition": {
+        "zh-Hant": "杯口寬、杯身淺而圓的高腳杯，原本是香檳杯，現在多用來裝不加冰的調酒。杯口大，搖晃時比較容易灑。"
+      },
+      "related": [
+        "cocktail-glass"
+      ]
+    },
+    {
+      "id": "cocktail-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "雞尾酒杯",
+        "en": "Cocktail glass"
+      },
+      "aliases": [
+        "馬丁尼杯",
+        "Martini glass"
+      ],
+      "definition": {
+        "zh-Hant": "倒三角（V 字）形的高腳杯，又叫馬丁尼杯。不加冰的短飲調酒用它，杯腳讓手不會碰到杯身，酒才不容易變溫。"
+      },
+      "related": [
+        "coupe-glass"
+      ]
+    },
+    {
+      "id": "highball-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "高球杯",
+        "en": "Highball glass"
+      },
+      "aliases": [
+        "高杯",
+        "直筒杯"
+      ],
+      "definition": {
+        "zh-Hant": "直筒形的高杯，容量約 240 到 350 毫升，適合裝大量冰塊與氣泡類材料的長飲調酒。"
+      }
+    },
+    {
+      "id": "jigger",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "量酒器",
+        "en": "Jigger"
+      },
+      "aliases": [
+        "量杯",
+        "盎司杯"
+      ],
+      "definition": {
+        "zh-Hant": "兩頭容量不同的金屬量杯，用來精準量出酒與果汁。調酒要穩，先從會量開始。"
+      }
+    },
+    {
+      "id": "boston-shaker",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "波士頓雪克杯",
+        "en": "Boston shaker"
+      },
+      "aliases": [
+        "波士頓搖酒器",
+        "兩件式雪克杯",
+        "Boston tin"
+      ],
+      "definition": {
+        "zh-Hant": "兩個杯子對扣而成的搖酒器，是專業吧台最常見的款式，容量大、冷卻快。"
+      },
+      "related": [
+        "hawthorne-strainer"
+      ]
+    },
+    {
+      "id": "mixing-glass",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "攪拌杯",
+        "en": "Mixing glass"
+      },
+      "aliases": [
+        "調酒杯",
+        "Yarai glass"
+      ],
+      "definition": {
+        "zh-Hant": "厚玻璃或金屬的大杯，專門用來盛放冰塊與酒液進行攪拌，杯口有倒酒嘴。"
+      },
+      "related": [
+        "bar-spoon"
+      ]
+    },
+    {
+      "id": "bar-spoon",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "吧匙",
+        "en": "Bar spoon"
+      },
+      "aliases": [
+        "長柄吧匙",
+        "調酒匙",
+        "Barspoon"
+      ],
+      "definition": {
+        "zh-Hant": "柄很長、常有螺旋紋路的小匙，用來攪拌、疊層，一匙約 5 毫升。"
+      },
+      "related": [
+        "mixing-glass"
+      ]
+    },
+    {
+      "id": "muddler",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "搗棒",
+        "en": "Muddler"
+      },
+      "aliases": [
+        "壓棒",
+        "搗碎棒"
+      ],
+      "definition": {
+        "zh-Hant": "一端扁平或帶齒的棒子，用來把糖、薄荷、水果壓出味道與汁液。"
+      }
+    },
+    {
+      "id": "hawthorne-strainer",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "霍桑隔冰匙",
+        "en": "Hawthorne strainer"
+      },
+      "aliases": [
+        "霍桑濾冰器",
+        "彈簧隔冰匙",
+        "Strainer"
+      ],
+      "definition": {
+        "zh-Hant": "邊緣有彈簧圈的扁平隔冰匙，卡在雪克杯或攪拌杯口，擋住冰塊再倒出酒。"
+      },
+      "related": [
+        "fine-strainer"
+      ]
+    },
+    {
+      "id": "fine-strainer",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "細濾網",
+        "en": "Fine strainer"
+      },
+      "aliases": [
+        "茶濾",
+        "細網濾網",
+        "Tea strainer"
+      ],
+      "definition": {
+        "zh-Hant": "網眼細密的小濾網，搭配隔冰匙使用，把細碎冰屑與果肉濾掉，讓酒更清澈滑順。"
+      }
+    },
+    {
+      "id": "shaking",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "搖盪",
+        "en": "Shaking"
+      },
+      "aliases": [
+        "搖酒",
+        "Shake"
+      ],
+      "definition": {
+        "zh-Hant": "把材料和冰塊一起放進雪克杯用力搖，同時完成混合、降溫與稀釋。"
+      },
+      "related": [
+        "stirring",
+        "dry-shake"
+      ]
+    },
+    {
+      "id": "stirring",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "攪拌",
+        "en": "Stirring"
+      },
+      "aliases": [
+        "Stir"
+      ],
+      "definition": {
+        "zh-Hant": "用吧匙在加冰的杯子裡轉動，慢慢降溫並稍微稀釋，讓酒保持清澈、口感滑順。"
+      },
+      "related": [
+        "shaking"
+      ]
+    },
+    {
+      "id": "building",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "直調",
+        "en": "Building"
+      },
+      "aliases": [
+        "直接注入",
+        "Build"
+      ],
+      "definition": {
+        "zh-Hant": "不用雪克杯，直接在要喝的杯子裡倒入材料完成。"
+      },
+      "related": [
+        "stirring"
+      ]
+    },
+    {
+      "id": "muddling",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "搗壓",
+        "en": "Muddling"
+      },
+      "aliases": [
+        "搗碎",
+        "Muddle"
+      ],
+      "definition": {
+        "zh-Hant": "用搗棒壓碎或壓出糖、香草、水果的味道。力道要夠讓味道出來，但不要把香草壓爛。"
+      },
+      "related": [
+        "muddler"
+      ]
+    },
+    {
+      "id": "straining",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "過濾",
+        "en": "Straining"
+      },
+      "aliases": [
+        "隔冰",
+        "濾冰",
+        "Strain"
+      ],
+      "definition": {
+        "zh-Hant": "用隔冰匙或濾網擋住冰塊與雜質，只把酒倒進杯子。"
+      },
+      "related": [
+        "hawthorne-strainer",
+        "fine-strainer"
+      ]
+    },
+    {
+      "id": "expressing-peel",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "噴皮油",
+        "en": "Expressing citrus oils"
+      },
+      "aliases": [
+        "擠皮油",
+        "噴附皮油"
+      ],
+      "definition": {
+        "zh-Hant": "把柑橘皮的外皮朝下對著酒面，用手指擠壓，讓皮裡的香油噴在酒的表面，喝之前先聞到柑橘香。"
+      },
+      "related": [
+        "orange-peel",
+        "lemon-peel"
+      ]
+    },
+    {
+      "id": "chilling-glass",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "冰杯",
+        "en": "Chilling a glass"
+      },
+      "aliases": [
+        "冰鎮酒杯",
+        "Chill the glass"
+      ],
+      "definition": {
+        "zh-Hant": "喝之前先把杯子冰過，酒才不會倒進杯子就變溫。放冷凍庫約 10 分鐘，或裝滿冰塊加一點水轉動後倒掉。"
+      }
+    },
+    {
+      "id": "dry-shake",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "乾搖",
+        "en": "Dry shake"
+      },
+      "aliases": [
+        "先搖後冰搖",
+        "Dry shaking"
+      ],
+      "definition": {
+        "zh-Hant": "不放冰塊先搖一次，讓蛋白打出泡沫；再加冰塊搖第二次降溫。含蛋白的酒常用，搖兩次泡沫會更細緻。"
+      },
+      "related": [
+        "shaking",
+        "egg-white"
+      ]
+    },
+    {
+      "id": "salt-rim",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "杯口抹鹽",
+        "en": "Salt rim"
+      },
+      "aliases": [
+        "鹽口杯",
+        "Salt rimming",
+        "Half salt rim"
+      ],
+      "definition": {
+        "zh-Hant": "用萊姆角抹濕杯口外緣，再把杯口輕輕壓進鹽裡，只沾半邊或外側，避免鹽掉進酒裡。"
+      },
+      "related": [
+        "salt"
+      ]
+    },
+    {
+      "id": "dash",
+      "category": "term",
+      "name": {
+        "zh-Hant": "抖振",
+        "en": "Dash"
+      },
+      "aliases": [
+        "抖"
+      ],
+      "definition": {
+        "zh-Hant": "苦精瓶用力甩一下倒出來的量，約 0.5 到 1 毫升，沒有精準標準，所以配方通常只寫幾抖振。"
+      },
+      "related": [
+        "angostura-bitters"
+      ]
+    },
+    {
+      "id": "iba",
+      "category": "term",
+      "name": {
+        "zh-Hant": "國際調酒師協會",
+        "en": "International Bartenders Association (IBA)"
+      },
+      "aliases": [
+        "IBA"
+      ],
+      "definition": {
+        "zh-Hant": "成立於 1951 年、代表各國調酒師的國際組織，每年舉辦世界調酒大賽，並維護一份「IBA 官方調酒」配方清單。"
+      },
+      "related": [
+        "unforgettables",
+        "contemporary-classics",
+        "new-era"
+      ]
+    },
+    {
+      "id": "unforgettables",
+      "category": "term",
+      "name": {
+        "zh-Hant": "The Unforgettables",
+        "en": "The Unforgettables"
+      },
+      "aliases": [
+        "不朽經典"
+      ],
+      "definition": {
+        "zh-Hant": "IBA 官方調酒清單的三個分類之一，官網標示 34 款，Negroni、Old Fashioned、Dry Martini 都在這一類。"
+      },
+      "related": [
+        "contemporary-classics",
+        "new-era",
+        "iba"
+      ]
+    },
+    {
+      "id": "contemporary-classics",
+      "category": "term",
+      "name": {
+        "zh-Hant": "Contemporary Classics",
+        "en": "Contemporary Classics"
+      },
+      "aliases": [
+        "現代經典"
+      ],
+      "definition": {
+        "zh-Hant": "IBA 官方調酒清單的三個分類之一，官網標示 34 款，Margarita、Mojito 屬於這一類。"
+      },
+      "related": [
+        "unforgettables",
+        "new-era",
+        "iba"
+      ]
+    },
+    {
+      "id": "new-era",
+      "category": "term",
+      "name": {
+        "zh-Hant": "New Era",
+        "en": "New Era"
+      },
+      "aliases": [
+        "新世代",
+        "New Era Drinks"
+      ],
+      "definition": {
+        "zh-Hant": "IBA 官方調酒清單的三個分類之一，官網標示 34 款，Espresso Martini 屬於這一類。"
+      },
+      "related": [
+        "unforgettables",
+        "contemporary-classics",
+        "iba"
+      ]
+    },
+    {
+      "id": "sour-family",
+      "category": "term",
+      "name": {
+        "zh-Hant": "酸酒",
+        "en": "Sour"
+      },
+      "aliases": [
+        "酸味調酒",
+        "沙瓦"
+      ],
+      "definition": {
+        "zh-Hant": "由烈酒、柑橘酸味與甜味三樣材料組成的調酒家族，Daiquiri、Whiskey Sour、Margarita 的骨架都是它。"
+      },
+      "related": [
+        "shaking"
+      ]
+    },
+    {
+      "id": "aperitif",
+      "category": "term",
+      "name": {
+        "zh-Hant": "開胃酒",
+        "en": "Aperitif"
+      },
+      "aliases": [
+        "Aperitivo",
+        "餐前酒"
+      ],
+      "definition": {
+        "zh-Hant": "飯前喝、用來打開胃口的酒，通常帶有苦味、草本味，酒精度不高。義大利有飯前小酌的 aperitivo 傳統。"
+      },
+      "related": [
+        "campari"
+      ]
+    },
+    {
+      "id": "crema",
+      "category": "term",
+      "name": {
+        "zh-Hant": "克立瑪",
+        "en": "Crema"
+      },
+      "aliases": [
+        "咖啡油脂"
+      ],
+      "definition": {
+        "zh-Hant": "濃縮咖啡表面那層金黃色的細密油脂泡沫。Espresso Martini 用剛萃好的咖啡搖，才能搖出表面那層泡沫。"
+      },
+      "related": [
+        "espresso"
+      ]
+    },
+    {
+      "id": "quinine",
+      "category": "term",
+      "name": {
+        "zh-Hant": "奎寧",
+        "en": "Quinine"
+      },
+      "definition": {
+        "zh-Hant": "從金雞納樹皮取得的苦味物質，原本是預防與治療瘧疾的藥，今天通寧水裡只含很少量，用來提供微苦的味道。"
+      },
+      "related": [
+        "tonic-water"
+      ]
+    },
+    {
+      "id": "brandy",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "白蘭地",
+        "en": "Brandy"
+      },
+      "aliases": [
+        "葡萄白蘭地"
+      ],
+      "definition": {
+        "zh-Hant": "以葡萄酒或其他水果發酵液蒸餾、通常經橡木桶陳年的烈酒。干邑、卡爾瓦多斯都屬於白蘭地家族。"
+      },
+      "related": [
+        "cognac",
+        "calvados"
+      ]
+    },
+    {
+      "id": "cognac",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "干邑",
+        "en": "Cognac"
+      },
+      "aliases": [
+        "干邑白蘭地",
+        "Cognac brandy",
+        "康涅克"
+      ],
+      "definition": {
+        "zh-Hant": "法國干邑地區以白葡萄酒蒸餾、再經橡木桶陳年的白蘭地，法規規定產區與做法，味道圓潤，帶果乾、花香與木質氣。Sidecar、Champagne Cocktail 等經典都用它。酒譜寫 Cognac 時指這一類。"
+      },
+      "related": [
+        "brandy",
+        "champagne"
+      ]
+    },
+    {
+      "id": "calvados",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "卡爾瓦多斯",
+        "en": "Calvados"
+      },
+      "aliases": [
+        "蘋果白蘭地",
+        "Apple brandy"
+      ],
+      "definition": {
+        "zh-Hant": "法國諾曼第的蘋果（部分含梨）白蘭地，帶有明顯的蘋果與橡木香氣。"
+      },
+      "related": [
+        "brandy"
+      ]
+    },
+    {
+      "id": "old-tom-gin",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "老湯姆琴酒",
+        "en": "Old Tom gin"
+      },
+      "aliases": [
+        "Old Tom",
+        "老湯姆金酒"
+      ],
+      "definition": {
+        "zh-Hant": "帶一點甜味的琴酒，比 London Dry 圓潤，是 19 世紀調酒書常見的琴酒風格。Martinez、Casino、Tuxedo 等老酒譜常指定它。"
+      },
+      "related": [
+        "gin"
+      ]
+    },
+    {
+      "id": "jamaican-rum",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "牙買加蘭姆酒",
+        "en": "Jamaican rum"
+      },
+      "aliases": [
+        "Jamaica rum",
+        "牙買加蘭姆"
+      ],
+      "definition": {
+        "zh-Hant": "牙買加產的蘭姆酒，多以糖蜜發酵、壺式蒸餾，酯類高，風味濃重、帶熟果與發酵香。"
+      },
+      "related": [
+        "white-rum"
+      ]
+    },
+    {
+      "id": "scotch-whisky",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "蘇格蘭威士忌",
+        "en": "Scotch whisky"
+      },
+      "aliases": [
+        "Scotch",
+        "Blended Scotch whisky"
+      ],
+      "definition": {
+        "zh-Hant": "在蘇格蘭蒸餾與陳年至少三年的威士忌。調酒常用調和式（blended）蘇格蘭威士忌。"
+      },
+      "related": [
+        "bourbon",
+        "rye-whiskey"
+      ]
+    },
+    {
+      "id": "absinthe",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "艾碧斯",
+        "en": "Absinthe"
+      },
+      "aliases": [
+        "苦艾酒",
+        "Absinth",
+        "艾碧斯酒"
+      ],
+      "definition": {
+        "zh-Hant": "以苦艾、茴香等草本浸泡蒸餾的高酒精度烈酒，茴香味重。調酒中用量很少，常用來潤杯（例如 Sazerac）或只加一抖振，留下淡淡的香氣。"
+      },
+      "related": [
+        "rinsing-glass",
+        "pastis"
+      ]
+    },
+    {
+      "id": "creme-de-cacao-brown",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "可可香甜酒（棕）",
+        "en": "Crème de cacao (brown)"
+      },
+      "aliases": [
+        "棕可可香甜酒",
+        "Creme de cacao",
+        "Crème de cacao",
+        "可可利口酒",
+        "可可利口酒（棕）"
+      ],
+      "definition": {
+        "zh-Hant": "以可可豆與香草調味的甜香甜酒，棕色版顏色較深、巧克力味較明顯。"
+      },
+      "related": [
+        "cream"
+      ]
+    },
+    {
+      "id": "apricot-brandy",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "杏桃白蘭地",
+        "en": "Apricot brandy"
+      },
+      "aliases": [
+        "杏桃利口酒",
+        "Apricot liqueur",
+        "Apricot brandy liqueur"
+      ],
+      "definition": {
+        "zh-Hant": "以杏桃風味調製的香甜酒（不是純蒸餾的杏桃白蘭地），甜中帶酸。酒譜寫 Apricot brandy 時通常指這一類。"
+      },
+      "related": [
+        "brandy"
+      ]
+    },
+    {
+      "id": "maraschino-liqueur",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "瑪拉斯奇諾香甜酒",
+        "en": "Maraschino liqueur"
+      },
+      "aliases": [
+        "瑪拉斯奇諾",
+        "黑櫻桃酒",
+        "馬拉斯奇諾櫻桃酒",
+        "馬拉斯奇諾",
+        "櫻桃酒",
+        "Maraschino",
+        "Luxardo Maraschino",
+        "瑪拉斯奇諾利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "以瑪拉斯卡酸櫻桃連核蒸餾、加糖製成的無色香甜酒，帶櫻桃核的杏仁與花香，不是甜的紅櫻桃味，也不是雞尾酒櫻桃的糖漿。Hemingway Special 用它代替糖。"
+      },
+      "related": [
+        "cocktail-cherry",
+        "cherry-liqueur"
+      ]
+    },
+    {
+      "id": "creme-de-violette",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "紫羅蘭香甜酒",
+        "en": "Crème de violette"
+      },
+      "aliases": [
+        "紫羅蘭利口酒",
+        "Creme de violette"
+      ],
+      "definition": {
+        "zh-Hant": "以紫羅蘭花調香的香甜酒，帶花香與淡紫色，Aviation 靠它帶出一點天空藍。"
+      },
+      "related": [
+        "maraschino-liqueur"
+      ]
+    },
+    {
+      "id": "curacao",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "庫拉索橙酒",
+        "en": "Curaçao"
+      },
+      "aliases": [
+        "Orange curacao",
+        "Orange curaçao",
+        "Curacao",
+        "Dry curaçao",
+        "庫拉索"
+      ],
+      "definition": {
+        "zh-Hant": "以苦橙皮調味的橙味香甜酒，有無色與橙、藍等顏色。比一般 Triple sec 更帶橙皮的苦與厚度，常用在提基酒。IBA 的 Mai Tai 寫 Orange Curaçao。"
+      },
+      "related": [
+        "triple-sec"
+      ]
+    },
+    {
+      "id": "green-chartreuse",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "綠色夏特勒茲",
+        "en": "Green Chartreuse"
+      },
+      "aliases": [
+        "綠色查特酒",
+        "綠查特",
+        "Chartreuse",
+        "夏特勒茲",
+        "Green Chartreuse"
+      ],
+      "definition": {
+        "zh-Hant": "法國修道院出產的草本香甜酒，以上百種草本配成，酒精度約 55%，顏色翠綠、草本味強烈。"
+      },
+      "related": [
+        "maraschino-liqueur",
+        "yellow-chartreuse"
+      ]
+    },
+    {
+      "id": "fernet",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "Fernet",
+        "en": "Fernet"
+      },
+      "aliases": [
+        "Fernet-Branca",
+        "Fernet Branca",
+        "菲奈特布蘭卡",
+        "菲奈特苦酒",
+        "菲奈特"
+      ],
+      "definition": {
+        "zh-Hant": "義大利的苦味草本香甜酒（amaro）一類，苦、藥草味重，帶薄荷與沒藥氣息，常當餐後酒。酒譜用量通常很少。"
+      },
+      "related": [
+        "sweet-vermouth"
+      ]
+    },
+    {
+      "id": "white-creme-de-menthe",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "白薄荷香甜酒",
+        "en": "White crème de menthe"
+      },
+      "aliases": [
+        "白薄荷酒",
+        "薄荷利口酒",
+        "Creme de menthe",
+        "Crème de menthe (white)",
+        "白薄荷利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "以薄荷調味的無色甜香甜酒，清涼的薄荷味明顯。"
+      },
+      "related": [
+        "mint"
+      ]
+    },
+    {
+      "id": "benedictine",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "班尼迪克汀",
+        "en": "Bénédictine"
+      },
+      "aliases": [
+        "班尼迪克丁",
+        "班尼狄克丁",
+        "班尼狄克汀",
+        "班尼迪克丁香甜酒",
+        "廊酒",
+        "本篤酒",
+        "DOM Bénédictine",
+        "Bénédictine D.O.M."
+      ],
+      "definition": {
+        "zh-Hant": "法國的草本香甜酒，用二十七種花、漿果、香草、根與香料製成，味道甜，帶草本與香料氣。"
+      },
+      "related": [
+        "green-chartreuse"
+      ]
+    },
+    {
+      "id": "honey-whisky-liqueur",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "蜂蜜威士忌香甜酒",
+        "en": "Honey whisky liqueur"
+      },
+      "aliases": [
+        "Drambuie",
+        "蜂蜜利口酒",
+        "蜂蜜蘇格蘭威士忌利口酒",
+        "蜂蜜威士忌利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "以蘇格蘭威士忌為底，加蜂蜜、草本與香料調製的香甜酒。Rusty Nail 用的 Drambuie 即屬此類。"
+      },
+      "related": [
+        "scotch-whisky"
+      ]
+    },
+    {
+      "id": "tawny-port",
+      "category": "fortified",
+      "name": {
+        "zh-Hant": "茶色波特酒",
+        "en": "Tawny port"
+      },
+      "aliases": [
+        "Tawny",
+        "Red tawny port"
+      ],
+      "definition": {
+        "zh-Hant": "葡萄牙杜羅河產區的加烈葡萄酒，經長期桶陳，顏色偏琥珀、帶堅果與乾果香。Porto Flip 用的是這一類。"
+      },
+      "related": [
+        "sweet-vermouth"
+      ]
+    },
+    {
+      "id": "orange-bitters",
+      "category": "bitters",
+      "name": {
+        "zh-Hant": "柑橘苦精",
+        "en": "Orange bitters"
+      },
+      "aliases": [
+        "橙味苦精",
+        "橙皮苦精",
+        "柳橙苦精"
+      ],
+      "definition": {
+        "zh-Hant": "以苦橙皮與香料浸泡的苦精，帶橙皮的苦香，比 Angostura 淡。老酒譜常用它收尾。"
+      },
+      "related": [
+        "angostura-bitters",
+        "dash"
+      ]
+    },
+    {
+      "id": "peychauds-bitters",
+      "category": "bitters",
+      "name": {
+        "zh-Hant": "裴喬氏苦精",
+        "en": "Peychaud's bitters"
+      },
+      "aliases": [
+        "裴喬苦精",
+        "派喬苦精",
+        "Peychaud's",
+        "Peychaud",
+        "佩肖苦精"
+      ],
+      "definition": {
+        "zh-Hant": "新奧爾良的苦精，紅色，帶茴香、櫻桃與花香，比 Angostura 輕。Sazerac 與 Vieux Carré 的標準材料。"
+      },
+      "related": [
+        "angostura-bitters",
+        "dash"
+      ]
+    },
+    {
+      "id": "grenadine",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "紅石榴糖漿",
+        "en": "Grenadine"
+      },
+      "aliases": [
+        "石榴糖漿",
+        "Grenadine syrup",
+        "Pomegranate syrup"
+      ],
+      "definition": {
+        "zh-Hant": "以石榴汁加糖製成的紅色糖漿，酸甜帶果香，也能替酒染上紅色，Tequila Sunrise 的漸層就來自它。真正的石榴糖漿與只負責調色調味的人工款，味道差很多。"
+      },
+      "related": [
+        "simple-syrup"
+      ]
+    },
+    {
+      "id": "raspberry-syrup",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "覆盆子糖漿",
+        "en": "Raspberry syrup"
+      },
+      "aliases": [
+        "覆盆莓糖漿",
+        "Framboise syrup"
+      ],
+      "definition": {
+        "zh-Hant": "以覆盆子與糖熬製或浸泡成的紅色糖漿，酸甜果香明顯。Clover Club 的粉紅色來自它。"
+      },
+      "related": [
+        "simple-syrup"
+      ]
+    },
+    {
+      "id": "orange-juice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "柳橙汁",
+        "en": "Orange juice"
+      },
+      "aliases": [
+        "橙汁",
+        "Fresh orange juice"
+      ],
+      "definition": {
+        "zh-Hant": "柳橙榨的果汁。IBA 多半要求現榨，酒譜寫 Fresh orange juice 時指現榨，不用盒裝濃縮還原汁；盒裝的甜度與酸度較不穩定。"
+      },
+      "related": [
+        "orange-slice"
+      ]
+    },
+    {
+      "id": "pineapple-juice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "鳳梨汁",
+        "en": "Pineapple juice"
+      },
+      "aliases": [
+        "Fresh pineapple juice",
+        "鳳梨果汁"
+      ],
+      "definition": {
+        "zh-Hant": "鳳梨榨的果汁，帶酸甜與熱帶果香；現榨搖盪後表面會出現細緻的泡沫，是熱帶調酒的常見材料。"
+      }
+    },
+    {
+      "id": "cream",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "鮮奶油",
+        "en": "Cream"
+      },
+      "aliases": [
+        "動物性鮮奶油",
+        "Fresh cream",
+        "Heavy cream",
+        "Whipping cream"
+      ],
+      "definition": {
+        "zh-Hant": "液態的動物性鮮奶油，乳脂肪約 35%，用來增加綿密口感；酒譜寫 Cream 或 Fresh cream 時都指它，調酒用冰過、新鮮的。不是牛奶，也不是已打發的鮮奶油。"
+      },
+      "related": [
+        "egg-white"
+      ]
+    },
+    {
+      "id": "egg-yolk",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "蛋黃",
+        "en": "Egg yolk"
+      },
+      "aliases": [
+        "Yolk"
+      ],
+      "definition": {
+        "zh-Hant": "雞蛋的蛋黃，濃稠、帶油脂，會讓酒更滑順、色偏黃。生蛋黃有食品衛生考量，家用請選經過殺菌的蛋。"
+      },
+      "related": [
+        "egg-white"
+      ]
+    },
+    {
+      "id": "sugar-cane-juice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "甘蔗汁",
+        "en": "Sugar cane juice"
+      },
+      "aliases": [
+        "蔗汁"
+      ],
+      "definition": {
+        "zh-Hant": "現榨的甘蔗汁，甜中帶青草氣息。Planter's Punch 的 IBA 版本用它取代糖漿；買不到時可用糖漿加水代替。"
+      },
+      "related": [
+        "simple-syrup"
+      ]
+    },
+    {
+      "id": "lemon-slice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "檸檬片",
+        "en": "Lemon slice"
+      },
+      "aliases": [
+        "檸檬圓片",
+        "Lemon wheel",
+        "檸檬輪"
+      ],
+      "definition": {
+        "zh-Hant": "橫切的檸檬圓片，裝飾用，可以放在杯緣，也可以半片使用。"
+      },
+      "related": [
+        "lemon-juice",
+        "lime-slice"
+      ]
+    },
+    {
+      "id": "raspberry",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "覆盆子",
+        "en": "Raspberry"
+      },
+      "aliases": [
+        "覆盆莓",
+        "Raspberries"
+      ],
+      "definition": {
+        "zh-Hant": "新鮮的覆盆子，酸甜帶果香，這裡當裝飾。"
+      },
+      "related": [
+        "raspberry-syrup"
+      ]
+    },
+    {
+      "id": "orange-flower-water",
+      "category": "other",
+      "name": {
+        "zh-Hant": "橙花水",
+        "en": "Orange flower water"
+      },
+      "aliases": [
+        "橙花純露",
+        "Orange blossom water"
+      ],
+      "definition": {
+        "zh-Hant": "以苦橙花蒸餾出的香水，無色，只用幾抖振就有明顯花香。Ramos Fizz 的關鍵材料之一。"
+      },
+      "related": [
+        "vanilla-extract"
+      ]
+    },
+    {
+      "id": "vanilla-extract",
+      "category": "other",
+      "name": {
+        "zh-Hant": "香草精",
+        "en": "Vanilla extract"
+      },
+      "aliases": [
+        "香草萃取液",
+        "Vanilla essence"
+      ],
+      "definition": {
+        "zh-Hant": "以酒精萃取香草莢的液體，帶甜香。酒譜裡通常只用幾滴。"
+      },
+      "related": [
+        "orange-flower-water"
+      ]
+    },
+    {
+      "id": "nutmeg",
+      "category": "other",
+      "name": {
+        "zh-Hant": "肉豆蔻",
+        "en": "Nutmeg"
+      },
+      "aliases": [
+        "肉豆蔻粉",
+        "Fresh ground nutmeg",
+        "豆蔻"
+      ],
+      "definition": {
+        "zh-Hant": "肉豆蔻的種仁，磨成粉後帶溫暖的香料氣息。要整顆現磨，不用預先磨好的粉。"
+      }
+    },
+    {
+      "id": "rinsing-glass",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "潤杯",
+        "en": "Rinse"
+      },
+      "aliases": [
+        "洗杯",
+        "Absinthe rinse"
+      ],
+      "definition": {
+        "zh-Hant": "倒入少量高香氣的酒（如艾碧斯）在杯中，轉動讓酒液沾滿杯壁，再把多餘的倒掉，只留下香氣。"
+      },
+      "related": [
+        "chilling-glass",
+        "absinthe"
+      ]
+    },
+    {
+      "id": "sugar-rim",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "杯口沾糖",
+        "en": "Sugar rim"
+      },
+      "aliases": [
+        "糖邊",
+        "沾糖杯口",
+        "Sugar crust"
+      ],
+      "definition": {
+        "zh-Hant": "用檸檬或柳橙的切面抹濕杯口，倒扣沾上細砂糖，讓杯口形成一圈糖邊。做法與杯口抹鹽相同，只是換成糖。"
+      },
+      "related": [
+        "salt-rim",
+        "superfine-sugar"
+      ]
+    },
+    {
+      "id": "fizz-family",
+      "category": "term",
+      "name": {
+        "zh-Hant": "費士",
+        "en": "Fizz"
+      },
+      "aliases": [
+        "費茲",
+        "氣泡酸酒"
+      ],
+      "definition": {
+        "zh-Hant": "酸酒家族的分支：烈酒、柑橘汁與糖搖勻後，加蘇打水補滿，通常不加冰喝。Gin Fizz 是代表。"
+      },
+      "related": [
+        "sour-family",
+        "soda-water"
+      ]
+    },
+    {
+      "id": "flip-family",
+      "category": "term",
+      "name": {
+        "zh-Hant": "Flip",
+        "en": "Flip"
+      },
+      "aliases": [
+        "蛋酒"
+      ],
+      "definition": {
+        "zh-Hant": "把整顆蛋或蛋黃搖進酒裡、做成濃稠滑順口感的老式酒類，常搭配加烈酒或烈酒與糖，撒上肉豆蔻。沒有通用中文名，保留英文。"
+      },
+      "related": [
+        "egg-yolk",
+        "nutmeg"
+      ]
+    },
+    {
+      "id": "crusta",
+      "category": "term",
+      "name": {
+        "zh-Hant": "Crusta",
+        "en": "Crusta"
+      },
+      "aliases": [
+        "克魯斯塔"
+      ],
+      "definition": {
+        "zh-Hant": "19 世紀中期的酒類：烈酒、柑橘、香甜酒與苦精，杯口沾一圈糖、杯內貼一圈檸檬皮。沒有通用中文名，保留英文。"
+      },
+      "related": [
+        "sugar-rim"
+      ]
+    },
+    {
+      "id": "cachaca",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "卡沙夏",
+        "en": "Cachaça"
+      },
+      "aliases": [
+        "Cachaca",
+        "卡莎夏",
+        "甘蔗酒",
+        "巴西甘蔗酒"
+      ],
+      "definition": {
+        "zh-Hant": "巴西用新鮮甘蔗汁發酵蒸餾的烈酒，帶有青草與甘蔗的香氣，是 Caipirinha 的基酒。與用糖蜜做的蘭姆酒不同。"
+      },
+      "related": [
+        "lime"
+      ]
+    },
+    {
+      "id": "irish-whiskey",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "愛爾蘭威士忌",
+        "en": "Irish whiskey"
+      },
+      "aliases": [
+        "Irish whisky"
+      ],
+      "definition": {
+        "zh-Hant": "愛爾蘭出產的威士忌，通常三次蒸餾，口感柔順，帶穀物、麥香與果香，是 Irish Coffee 的基酒。"
+      },
+      "related": [
+        "scotch-whisky"
+      ]
+    },
+    {
+      "id": "pisco",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "皮斯可",
+        "en": "Pisco"
+      },
+      "aliases": [
+        "皮斯科",
+        "Pisco"
+      ],
+      "definition": {
+        "zh-Hant": "南美洲以葡萄蒸餾的烈酒，帶葡萄與花香，秘魯與智利都有生產，是 Pisco Sour 的基酒。IBA 的 Pisco Punch 沒有指定產地。"
+      },
+      "related": [
+        "brandy",
+        "egg-white"
+      ]
+    },
+    {
+      "id": "citron-vodka",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "檸檬伏特加",
+        "en": "Citron vodka"
+      },
+      "aliases": [
+        "Vodka Citron",
+        "Lemon vodka"
+      ],
+      "definition": {
+        "zh-Hant": "加入檸檬風味的伏特加，帶有檸檬皮的香氣，常用在 Cosmopolitan。"
+      },
+      "related": [
+        "vodka"
+      ]
+    },
+    {
+      "id": "dark-rum",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "深色蘭姆酒",
+        "en": "Dark rum"
+      },
+      "aliases": [
+        "Jamaican dark rum",
+        "黑蘭姆酒",
+        "Blackstrap rum",
+        "Black rum"
+      ],
+      "definition": {
+        "zh-Hant": "在橡木桶陳放過、顏色深、味道濃厚的蘭姆酒，帶糖蜜、焦糖與香料氣。IBA 的 Zombie 指定用牙買加的深色蘭姆酒，Jungle Bird 與 Dark ‘N’ Stormy 也用這一類。"
+      },
+      "related": [
+        "white-rum",
+        "aged-rum"
+      ]
+    },
+    {
+      "id": "gold-rum",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "金色蘭姆酒",
+        "en": "Gold rum"
+      },
+      "aliases": [
+        "Gold Puerto Rican rum"
+      ],
+      "definition": {
+        "zh-Hant": "短期陳放的金黃色蘭姆酒，味道比白蘭姆酒圓潤，比深色蘭姆酒清爽。IBA 的 Zombie 指定波多黎各的金色蘭姆酒。"
+      },
+      "related": [
+        "white-rum"
+      ]
+    },
+    {
+      "id": "demerara-rum",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "Demerara rum",
+        "en": "Demerara rum"
+      },
+      "aliases": [
+        "Demerara",
+        "蓋亞那蘭姆酒",
+        "德梅拉拉蘭姆酒",
+        "德麥拉拉蘭姆酒",
+        "德莫拉拉蘭姆酒"
+      ],
+      "definition": {
+        "zh-Hant": "來自蓋亞那 Demerara 地區的蘭姆酒，味道濃厚，帶有焦糖與黑糖氣息。"
+      },
+      "related": [
+        "dark-rum"
+      ]
+    },
+    {
+      "id": "aged-rum",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "陳年蘭姆酒",
+        "en": "Aged rum"
+      },
+      "aliases": [
+        "Amber rum",
+        "Amber Jamaican rum",
+        "琥珀蘭姆酒",
+        "Añejo",
+        "Blended aged rum"
+      ],
+      "definition": {
+        "zh-Hant": "在橡木桶中熟成過的蘭姆酒，色澤偏琥珀，口感比白蘭姆酒圓潤。IBA 的 Mai Tai 指定用琥珀色的牙買加蘭姆酒。"
+      },
+      "related": [
+        "white-rum",
+        "dark-rum",
+        "martinique-rhum"
+      ]
+    },
+    {
+      "id": "martinique-rhum",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "馬丁尼克蘭姆酒",
+        "en": "Martinique rhum"
+      },
+      "aliases": [
+        "Martinique rum",
+        "Martinique molasses rhum"
+      ],
+      "definition": {
+        "zh-Hant": "法屬馬丁尼克島產的蘭姆酒。IBA 的 Mai Tai 備註說，Trader Vic 當年用的是以糖蜜釀的馬丁尼克蘭姆，不是用甘蔗汁釀的農業蘭姆（Rhum Agricole）。"
+      },
+      "related": [
+        "aged-rum",
+        "rhum-agricole"
+      ]
+    },
+    {
+      "id": "creme-de-cassis",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "黑醋栗香甜酒",
+        "en": "Crème de cassis"
+      },
+      "aliases": [
+        "Cassis",
+        "黑加侖香甜酒",
+        "黑醋栗酒",
+        "Creme de Cassis",
+        "黑醋栗利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "用黑醋栗浸泡製成的深紅色香甜酒，味道甜而濃，果香明顯，是 Kir 的材料。"
+      },
+      "related": [
+        "creme-de-mure"
+      ]
+    },
+    {
+      "id": "creme-de-cacao-white",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "白可可香甜酒",
+        "en": "Crème de cacao (white)"
+      },
+      "aliases": [
+        "White crème de cacao",
+        "白色可可酒",
+        "白可可酒",
+        "白可可利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "用可可豆與香草製成的無色香甜酒，帶巧克力與香草的香氣，是 Grasshopper 的材料。"
+      }
+    },
+    {
+      "id": "creme-de-menthe-green",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "綠薄荷香甜酒",
+        "en": "Crème de menthe (green)"
+      },
+      "aliases": [
+        "Green crème de menthe",
+        "綠色薄荷酒",
+        "薄荷香甜酒",
+        "綠薄荷利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "以薄荷製成的綠色香甜酒，味道清涼、偏甜，是 Grasshopper 的材料。"
+      }
+    },
+    {
+      "id": "amaretto",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "杏仁香甜酒",
+        "en": "Amaretto"
+      },
+      "aliases": [
+        "Amaretto liqueur",
+        "杏仁酒",
+        "Licor Amaretto",
+        "杏仁利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "義大利的杏仁風味香甜酒，帶苦杏仁與杏核般的香氣，味道甜。"
+      },
+      "related": [
+        "hazelnut-liqueur"
+      ]
+    },
+    {
+      "id": "peach-schnapps",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "蜜桃香甜酒",
+        "en": "Peach schnapps"
+      },
+      "aliases": [
+        "Peach liqueur",
+        "桃子香甜酒",
+        "蜜桃利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "帶蜜桃香味的甜味香甜酒，酒精濃度不高，是 Sex on the Beach 的材料。"
+      },
+      "related": [
+        "peach-brandy"
+      ]
+    },
+    {
+      "id": "cherry-liqueur",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "櫻桃香甜酒",
+        "en": "Cherry liqueur"
+      },
+      "aliases": [
+        "Cherry brandy",
+        "Cherry Heering",
+        "櫻桃白蘭地",
+        "櫻桃利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "以櫻桃浸泡或調香製成的紅色香甜酒，甜而帶果味，比 Maraschino 甜而濃。老酒譜寫 Cherry brandy 時通常指這一類，不是純蒸餾的櫻桃白蘭地；IBA 的 Singapore Sling 寫的是 Cherry Sangue Morlacco。"
+      },
+      "related": [
+        "maraschino-liqueur"
+      ]
+    },
+    {
+      "id": "grand-marnier",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "柑曼怡",
+        "en": "Grand Marnier"
+      },
+      "aliases": [
+        "Cognac orange liqueur",
+        "干邑橙皮香甜酒",
+        "Grand Marnier Cordon Rouge",
+        "柑曼怡橙酒"
+      ],
+      "definition": {
+        "zh-Hant": "以干邑為底、浸漬苦橙皮的法國橙味香甜酒，比一般 Triple sec 更圓潤厚實。Grand Marnier 是這一類最常見的品牌。"
+      },
+      "related": [
+        "cognac",
+        "triple-sec"
+      ]
+    },
+    {
+      "id": "cynar",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "Cynar",
+        "en": "Cynar"
+      },
+      "aliases": [
+        "朝鮮薊利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "義大利以朝鮮薊與草本製成的苦味香甜酒，顏色深褐，味道苦中帶甜，是 Rabo de Galo 的材料。"
+      },
+      "related": [
+        "campari"
+      ]
+    },
+    {
+      "id": "pastis",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "茴香酒",
+        "en": "Pastis"
+      },
+      "aliases": [
+        "Pernod",
+        "Ricard",
+        "茴香利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "法國的茴香風味酒，用甘草與茴香製成，味道比艾碧斯甜，Pernod 是常見品牌。IBA 的 Zombie 用 Pernod 數滴。"
+      },
+      "related": [
+        "absinthe"
+      ]
+    },
+    {
+      "id": "falernum",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "Falernum",
+        "en": "Falernum"
+      },
+      "aliases": [
+        "Velvet Falernum",
+        "Falernum liqueur"
+      ],
+      "definition": {
+        "zh-Hant": "加勒比海地區的調酒材料，有調味糖漿與低酒精香甜酒兩種形式，帶有萊姆、杏仁、丁香與薑的味道，是提基酒的常見材料。"
+      },
+      "related": [
+        "orgeat"
+      ]
+    },
+    {
+      "id": "lillet-blanc",
+      "category": "fortified",
+      "name": {
+        "zh-Hant": "Lillet Blanc",
+        "en": "Lillet Blanc"
+      },
+      "aliases": [
+        "Lillet",
+        "麗葉白",
+        "白色開胃酒"
+      ],
+      "definition": {
+        "zh-Hant": "法國的白色加味葡萄酒，帶有柑橘與花果的香氣、一點奎寧的苦味，用在 Corpse Reviver #2 與 Vesper。舊名 Kina Lillet 是奎寧味較重的舊配方，1985 年前後重新配方後改稱 Lillet Blanc。"
+      },
+      "related": [
+        "quinine",
+        "aperitif"
+      ]
+    },
+    {
+      "id": "champagne",
+      "category": "other",
+      "name": {
+        "zh-Hant": "香檳",
+        "en": "Champagne"
+      },
+      "aliases": [
+        "Brut champagne"
+      ],
+      "definition": {
+        "zh-Hant": "法國香檳區產的氣泡酒。調酒中通常選不甜（Brut）的，要冰過再倒。"
+      },
+      "related": [
+        "prosecco",
+        "sparkling-wine"
+      ]
+    },
+    {
+      "id": "prosecco",
+      "category": "other",
+      "name": {
+        "zh-Hant": "Prosecco",
+        "en": "Prosecco"
+      },
+      "aliases": [
+        "普羅賽克",
+        "普羅塞克",
+        "義大利氣泡酒"
+      ],
+      "definition": {
+        "zh-Hant": "義大利北部威尼托一帶產的氣泡白酒，味道清爽，酸度明顯，帶青蘋果與花香，是 Bellini、Mimosa 的材料，也是 Spritz 的標準用酒。"
+      },
+      "related": [
+        "champagne",
+        "sparkling-wine"
+      ]
+    },
+    {
+      "id": "dry-white-wine",
+      "category": "other",
+      "name": {
+        "zh-Hant": "不甜白酒",
+        "en": "Dry white wine"
+      },
+      "aliases": [
+        "White wine",
+        "白酒"
+      ],
+      "definition": {
+        "zh-Hant": "含糖量低的白葡萄酒，酸度明顯。Kir 傳統上用勃艮第的 Bourgogne Aligoté。"
+      },
+      "related": [
+        "creme-de-cassis",
+        "sparkling-wine"
+      ]
+    },
+    {
+      "id": "orgeat",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "Orgeat",
+        "en": "Orgeat"
+      },
+      "aliases": [
+        "杏仁糖漿",
+        "Orgeat syrup",
+        "Almond syrup",
+        "杏仁漿",
+        "杏仁糖水"
+      ],
+      "definition": {
+        "zh-Hant": "以杏仁、糖與水製成的乳白色糖漿，常加少量橙花水，是 Mai Tai 的材料；提基酒與 Trinidad Sour 也會用。"
+      },
+      "related": [
+        "orange-flower-water"
+      ]
+    },
+    {
+      "id": "cinnamon-syrup",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "肉桂糖漿",
+        "en": "Cinnamon syrup"
+      },
+      "aliases": [
+        "Cinnamon sugar syrup"
+      ],
+      "definition": {
+        "zh-Hant": "用肉桂棒與糖水熬成的糖漿，帶溫暖的香料氣，是 Donn’s Mix 的材料。"
+      },
+      "related": [
+        "donns-mix"
+      ]
+    },
+    {
+      "id": "donns-mix",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "Donn’s Mix",
+        "en": "Donn’s Mix"
+      },
+      "aliases": [
+        "Don’s Mix"
+      ],
+      "definition": {
+        "zh-Hant": "提基調酒大師 Don the Beachcomber 的混合糖漿，IBA 備註的做法是黃色葡萄柚汁 2 份、肉桂糖漿 1 份。"
+      },
+      "related": [
+        "cinnamon-syrup",
+        "grapefruit-juice"
+      ]
+    },
+    {
+      "id": "cola",
+      "category": "mixer",
+      "name": {
+        "zh-Hant": "可樂",
+        "en": "Cola"
+      },
+      "aliases": [
+        "Coke",
+        "Coca-Cola"
+      ],
+      "definition": {
+        "zh-Hant": "焦糖色、帶焦糖、香料與柑橘氣的碳酸飲料，用來兌烈酒，是 Cuba Libre 與 Long Island Iced Tea 的材料。"
+      },
+      "related": [
+        "fernet"
+      ]
+    },
+    {
+      "id": "ginger-ale",
+      "category": "mixer",
+      "name": {
+        "zh-Hant": "薑汁汽水",
+        "en": "Ginger ale"
+      },
+      "aliases": [
+        "Ginger soda",
+        "薑汁"
+      ],
+      "definition": {
+        "zh-Hant": "帶薑味的甜口汽水，辣味比薑汁啤酒淡。是 Horse’s Neck 的材料。"
+      },
+      "related": [
+        "ginger-beer"
+      ]
+    },
+    {
+      "id": "ginger-beer",
+      "category": "mixer",
+      "name": {
+        "zh-Hant": "薑汁啤酒",
+        "en": "Ginger beer"
+      },
+      "aliases": [
+        "薑啤"
+      ],
+      "definition": {
+        "zh-Hant": "薑味重、辛辣的氣泡飲料，一般不含酒精（也有低酒精的），薑味比薑汁汽水（ginger ale）更重，是 Moscow Mule 與 Dark ’N’ Stormy 的材料。"
+      },
+      "related": [
+        "ginger-ale",
+        "highball-glass"
+      ]
+    },
+    {
+      "id": "tomato-juice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "番茄汁",
+        "en": "Tomato juice"
+      },
+      "aliases": [
+        "蕃茄汁"
+      ],
+      "definition": {
+        "zh-Hant": "番茄榨成的汁，是 Bloody Mary 的主體。無鹽的比較好調整。"
+      }
+    },
+    {
+      "id": "cranberry-juice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "蔓越莓汁",
+        "en": "Cranberry juice"
+      },
+      "aliases": [
+        "Cranberry",
+        "小紅莓汁",
+        "蔓越梅汁"
+      ],
+      "definition": {
+        "zh-Hant": "蔓越莓榨成的汁，酸澀偏紅，調酒常用加糖的版本，是 Cosmopolitan、Sea Breeze 的材料。"
+      }
+    },
+    {
+      "id": "grapefruit-juice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "葡萄柚汁",
+        "en": "Grapefruit juice"
+      },
+      "aliases": [
+        "Fresh grapefruit juice",
+        "葡萄柚果汁"
+      ],
+      "definition": {
+        "zh-Hant": "葡萄柚榨成的汁，帶苦與酸。粉紅或紅色的比較甜。"
+      }
+    },
+    {
+      "id": "peach-puree",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "白桃泥",
+        "en": "White peach puree"
+      },
+      "aliases": [
+        "Peach puree",
+        "白桃汁",
+        "桃子泥"
+      ],
+      "definition": {
+        "zh-Hant": "白桃去皮打成的泥，色淡、有花香，是 Bellini 的材料。"
+      }
+    },
+    {
+      "id": "lime",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "萊姆",
+        "en": "Lime"
+      },
+      "definition": {
+        "zh-Hant": "整顆的萊姆。Caipirinha 用整顆萊姆切塊搗壓。"
+      },
+      "related": [
+        "lime-juice"
+      ]
+    },
+    {
+      "id": "celery-stalk",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "芹菜",
+        "en": "Celery stalk"
+      },
+      "aliases": [
+        "Celery",
+        "西洋芹"
+      ],
+      "definition": {
+        "zh-Hant": "芹菜的莖，Bloody Mary 常用整支當裝飾與攪拌棒。"
+      }
+    },
+    {
+      "id": "lemon-wedge",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "檸檬角",
+        "en": "Lemon wedge"
+      },
+      "definition": {
+        "zh-Hant": "把檸檬縱切成角的一塊，用來擠汁或裝飾。"
+      },
+      "related": [
+        "lime-wedge"
+      ]
+    },
+    {
+      "id": "orange-wedge",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "柳橙角",
+        "en": "Orange wedge"
+      },
+      "aliases": [
+        "橙角"
+      ],
+      "definition": {
+        "zh-Hant": "把柳橙縱切成角的一塊，用來裝飾或擠汁。"
+      },
+      "related": [
+        "orange-slice"
+      ]
+    },
+    {
+      "id": "pineapple-wedge",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "鳳梨角",
+        "en": "Pineapple wedge"
+      },
+      "aliases": [
+        "Pineapple spear",
+        "鳳梨條"
+      ],
+      "definition": {
+        "zh-Hant": "把鳳梨切成帶皮或去皮的角或條，用來裝飾杯緣，也常稱鳳梨塊。"
+      },
+      "related": [
+        "pineapple-slice"
+      ]
+    },
+    {
+      "id": "pineapple-slice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "鳳梨片",
+        "en": "Pineapple slice"
+      },
+      "aliases": [
+        "鳳梨圈"
+      ],
+      "definition": {
+        "zh-Hant": "鳳梨橫切的圓片，用來裝飾杯緣。"
+      },
+      "related": [
+        "pineapple-wedge"
+      ]
+    },
+    {
+      "id": "lime-peel",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "萊姆皮",
+        "en": "Lime peel"
+      },
+      "aliases": [
+        "Lime zest",
+        "Lime twist",
+        "萊姆皮屑"
+      ],
+      "definition": {
+        "zh-Hant": "萊姆削下來的皮，用來擠皮油或裝飾。"
+      },
+      "related": [
+        "lemon-peel"
+      ]
+    },
+    {
+      "id": "hot-coffee",
+      "category": "other",
+      "name": {
+        "zh-Hant": "熱咖啡",
+        "en": "Hot coffee"
+      },
+      "aliases": [
+        "Hot black coffee",
+        "Coffee",
+        "黑咖啡"
+      ],
+      "definition": {
+        "zh-Hant": "沖煮好的黑咖啡，Irish Coffee 要用夠熱、不加糖奶的。"
+      },
+      "related": [
+        "espresso"
+      ]
+    },
+    {
+      "id": "coconut-cream",
+      "category": "other",
+      "name": {
+        "zh-Hant": "加糖椰漿",
+        "en": "Cream of coconut"
+      },
+      "aliases": [
+        "Coco López",
+        "Coco Lopez",
+        "椰漿",
+        "椰子霜"
+      ],
+      "definition": {
+        "zh-Hant": "把椰子肉榨出的濃稠乳狀液加糖做成的調酒用材料（例如 Coco López），是 Piña Colada 的材料。不同於無糖的椰漿（coconut cream），也不同於椰奶與椰子水；用無糖椰漿時要另外加糖。"
+      }
+    },
+    {
+      "id": "worcestershire-sauce",
+      "category": "other",
+      "name": {
+        "zh-Hant": "伍斯特醬",
+        "en": "Worcestershire sauce"
+      },
+      "aliases": [
+        "Worcester sauce",
+        "Worcestershire",
+        "烏斯特醬",
+        "辣醬油"
+      ],
+      "definition": {
+        "zh-Hant": "英國的發酵調味醬，帶鹹、酸與一點甜，Bloody Mary 常用。"
+      }
+    },
+    {
+      "id": "hot-sauce",
+      "category": "other",
+      "name": {
+        "zh-Hant": "辣醬",
+        "en": "Hot sauce"
+      },
+      "aliases": [
+        "Tabasco",
+        "塔巴斯科",
+        "辣椒醬"
+      ],
+      "definition": {
+        "zh-Hant": "以辣椒與醋做成的液狀辣醬，Tabasco 是常見品牌。"
+      }
+    },
+    {
+      "id": "celery-salt",
+      "category": "other",
+      "name": {
+        "zh-Hant": "芹菜鹽",
+        "en": "Celery salt"
+      },
+      "definition": {
+        "zh-Hant": "芹菜籽與鹽混合的調味料，Bloody Mary 常用。"
+      },
+      "related": [
+        "salt"
+      ]
+    },
+    {
+      "id": "black-pepper",
+      "category": "other",
+      "name": {
+        "zh-Hant": "黑胡椒",
+        "en": "Black pepper"
+      },
+      "aliases": [
+        "Pepper",
+        "胡椒"
+      ],
+      "definition": {
+        "zh-Hant": "磨碎的黑胡椒，Bloody Mary 常用。"
+      }
+    },
+    {
+      "id": "champagne-flute",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "香檳杯",
+        "en": "Champagne flute"
+      },
+      "aliases": [
+        "Flute glass",
+        "Flute",
+        "笛形杯",
+        "細長香檳杯"
+      ],
+      "definition": {
+        "zh-Hant": "細長的高腳杯，容量約 150 到 180 毫升，窄口可以留住氣泡。"
+      },
+      "related": [
+        "coupe-glass"
+      ]
+    },
+    {
+      "id": "goblet",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "高腳杯",
+        "en": "Goblet"
+      },
+      "aliases": [
+        "Goblet glass",
+        "Wine goblet",
+        "高腳酒杯"
+      ],
+      "definition": {
+        "zh-Hant": "有杯腳、杯身較大的杯子，容量比雞尾酒杯大。IBA 的 Pisco Sour 與 Pisco Punch 用它。"
+      },
+      "related": [
+        "coupe-glass",
+        "wine-glass"
+      ]
+    },
+    {
+      "id": "hurricane-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "颶風杯",
+        "en": "Hurricane glass"
+      },
+      "aliases": [
+        "Hurricane"
+      ],
+      "definition": {
+        "zh-Hant": "形狀像老式汽燈的高腳杯，腰部鼓、口部微收，容量約 350 到 450 毫升，用來裝熱帶調酒與冰沙類。"
+      },
+      "related": [
+        "highball-glass"
+      ]
+    },
+    {
+      "id": "irish-coffee-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "愛爾蘭咖啡杯",
+        "en": "Irish coffee glass"
+      },
+      "aliases": [
+        "Irish coffee mug",
+        "耐熱杯"
+      ],
+      "definition": {
+        "zh-Hant": "耐熱的有腳玻璃杯，容量約 200 到 250 毫升，用來裝熱的咖啡調酒，使用前要預熱。"
+      },
+      "related": [
+        "hot-coffee"
+      ]
+    },
+    {
+      "id": "copper-mug",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "銅杯",
+        "en": "Copper mug"
+      },
+      "aliases": [
+        "Mule mug",
+        "Mule cup",
+        "Moscow mule mug",
+        "銅馬克杯"
+      ],
+      "definition": {
+        "zh-Hant": "銅製的圓筒形杯子，導熱快，容易讓杯壁凝結水珠，是 Moscow Mule 的傳統杯子。"
+      },
+      "related": [
+        "ginger-beer"
+      ]
+    },
+    {
+      "id": "julep-cup",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "朱利普杯",
+        "en": "Julep cup"
+      },
+      "aliases": [
+        "Julep tin",
+        "Julep stainless steel cup",
+        "朱利普銀杯",
+        "茱莉普杯",
+        "Julep 杯",
+        "Julep cocktail cup"
+      ],
+      "definition": {
+        "zh-Hant": "銀製或不鏽鋼的小圓杯，杯身常有金屬光澤，裝碎冰時外壁會結霜，是 Mint Julep 的傳統杯子；Sherry Cobbler 也用它。"
+      },
+      "related": [
+        "crushed-ice"
+      ]
+    },
+    {
+      "id": "wine-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "葡萄酒杯",
+        "en": "Wine glass"
+      },
+      "definition": {
+        "zh-Hant": "有杯腳、杯身圓潤的葡萄酒杯，容量約 150 到 250 毫升。Kir 用它，Spritz 也用它加滿冰塊。"
+      },
+      "related": [
+        "champagne-flute",
+        "goblet"
+      ],
+      "aliases": [
+        "White wine glass",
+        "白酒杯"
+      ]
+    },
+    {
+      "id": "blender",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "果汁機",
+        "en": "Blender"
+      },
+      "aliases": [
+        "Electric blender",
+        "調理機",
+        "冰沙機"
+      ],
+      "definition": {
+        "zh-Hant": "高速旋轉的刀片把酒液、果汁與冰塊打碎打勻成冰沙質地的電動機器，用在 Piña Colada、Zombie 等冰沙感的提基酒。"
+      },
+      "related": [
+        "blending"
+      ]
+    },
+    {
+      "id": "blending",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "電動混合",
+        "en": "Blending"
+      },
+      "aliases": [
+        "電動攪拌",
+        "電動混合法",
+        "攪打",
+        "打勻",
+        "Blend",
+        "Flash blend",
+        "打冰沙",
+        "果汁機攪打",
+        "冰沙法"
+      ],
+      "definition": {
+        "zh-Hant": "把酒液、果汁與碎冰放進果汁機，打成細滑冰沙或半冰沙質地的做法。時間要短（IBA 寫幾秒），打太久冰會全部融掉。"
+      },
+      "related": [
+        "blender",
+        "crushed-ice"
+      ]
+    },
+    {
+      "id": "floating",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "漂浮",
+        "en": "Floating"
+      },
+      "aliases": [
+        "Float",
+        "漂浮法"
+      ],
+      "definition": {
+        "zh-Hant": "沿著吧匙背面或杯壁，把較輕的液體慢慢倒在另一種液體上，讓它浮成一層，不立刻混開。Irish Coffee 的鮮奶油靠這個做法浮在咖啡上。"
+      },
+      "related": [
+        "bar-spoon"
+      ]
+    },
+    {
+      "id": "honey-syrup",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "蜂蜜糖漿",
+        "en": "Honey syrup"
+      },
+      "aliases": [
+        "Honey mix",
+        "蜂蜜水",
+        "Honey syrup 3:1",
+        "Honey syrup 2:1"
+      ],
+      "definition": {
+        "zh-Hant": "把蜂蜜與水拌勻做成的糖漿，比純蜂蜜容易溶進冰冷的酒液。比例常見是蜂蜜與水 3:1 或 2:1，各家配方不同；比例越高越濃，用量要跟著減。放涼再用，冰箱保存約一週（Imbibe 的做法）。"
+      },
+      "related": [
+        "simple-syrup",
+        "honey"
+      ]
+    },
+    {
+      "id": "honey",
+      "category": "other",
+      "name": {
+        "zh-Hant": "蜂蜜",
+        "en": "Honey"
+      },
+      "aliases": [
+        "Raw honey",
+        "Runny honey"
+      ],
+      "definition": {
+        "zh-Hant": "蜜蜂採集花蜜釀成的天然甜味劑，質地濃稠，遇冷會變硬，直接加進冷飲不易溶，所以常先調成蜂蜜糖漿；熱飲（例如 Hot Toddy）可以直接加進熱水裡拌開。"
+      },
+      "related": [
+        "honey-syrup"
+      ]
+    },
+    {
+      "id": "cracked-ice",
+      "category": "term",
+      "name": {
+        "zh-Hant": "粗碎冰",
+        "en": "Cracked ice"
+      },
+      "aliases": [
+        "Cracked ice",
+        "敲碎冰"
+      ],
+      "definition": {
+        "zh-Hant": "把冰塊敲成小塊或顆粒的冰，顆粒比 crushed ice 粗，比整塊冰冷得快，也融得快。IBA 的 Caipirinha、Mint Julep 寫的是 Cracked ice。"
+      },
+      "related": [
+        "chilling-glass",
+        "crushed-ice"
+      ]
+    },
+    {
+      "id": "crushed-ice",
+      "category": "other",
+      "name": {
+        "zh-Hant": "碎冰",
+        "en": "Crushed ice"
+      },
+      "aliases": [
+        "Pebble ice",
+        "細碎冰"
+      ],
+      "definition": {
+        "zh-Hant": "敲碎或用機器打碎、碎到接近雪泥的冰，顆粒小、融得快。常用在 Julep、Swizzle、Cobbler 這類要快速降溫的酒。顆粒比 cracked ice 細。"
+      },
+      "related": [
+        "swizzling",
+        "cracked-ice"
+      ]
+    },
+    {
+      "id": "creme-de-mure",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "黑莓香甜酒",
+        "en": "Crème de mûre"
+      },
+      "aliases": [
+        "Blackberry liqueur",
+        "黑莓利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "黑莓風味的甜味香甜酒，色深、味甜帶果香。"
+      },
+      "related": [
+        "creme-de-cassis",
+        "blackberry"
+      ]
+    },
+    {
+      "id": "blackberry",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "黑莓",
+        "en": "Blackberry"
+      },
+      "definition": {
+        "zh-Hant": "深紫色的小型漿果，酸甜帶果香，用於裝飾或搗壓。"
+      },
+      "related": [
+        "creme-de-mure"
+      ]
+    },
+    {
+      "id": "cuban-aguardiente",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "古巴甘蔗烈酒",
+        "en": "Cuban aguardiente"
+      },
+      "aliases": [
+        "Aguardiente de caña",
+        "Aguardiente"
+      ],
+      "definition": {
+        "zh-Hant": "古巴以甘蔗蒸餾的烈酒。Canchanchara 最早用的是這種烈酒，而不是今天的蘭姆酒。"
+      }
+    },
+    {
+      "id": "swizzling",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "Swizzle",
+        "en": "Swizzling"
+      },
+      "aliases": [
+        "搓攪"
+      ],
+      "definition": {
+        "zh-Hant": "把酒與碎冰放進高杯，用攪棒或吧匙在杯中快速來回搓轉，讓杯外結霜、酒液快速冷卻。"
+      },
+      "related": [
+        "crushed-ice",
+        "building"
+      ]
+    },
+    {
+      "id": "overproof-rum",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "高酒精度蘭姆酒",
+        "en": "Overproof rum"
+      },
+      "aliases": [
+        "Jamaican overproof rum",
+        "Overproof white rum"
+      ],
+      "definition": {
+        "zh-Hant": "酒精濃度明顯高於一般蘭姆酒的蘭姆酒，常見超過 50%。IBA 的 Illegal 指定牙買加產的白色高濃度款。"
+      },
+      "related": [
+        "jamaican-rum"
+      ]
+    },
+    {
+      "id": "rhum-agricole",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "Rhum agricole",
+        "en": "Rhum agricole"
+      },
+      "aliases": [
+        "農業蘭姆酒",
+        "Agricole rum",
+        "Rhum Martinique Agricole"
+      ],
+      "definition": {
+        "zh-Hant": "直接用新鮮甘蔗汁發酵蒸餾（不是用糖蜜）的蘭姆酒，風味偏草本與蔗香；馬丁尼克島的產品最具代表性。"
+      },
+      "related": [
+        "white-rum",
+        "sugar-cane-juice",
+        "martinique-rhum"
+      ]
+    },
+    {
+      "id": "allspice-dram",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "多香果香甜酒",
+        "en": "Allspice dram"
+      },
+      "aliases": [
+        "Pimento dram",
+        "Allspice Saint Elizabeth",
+        "St. Elizabeth Allspice Dram",
+        "多香果利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "以牙買加多香果（allspice）浸漬的香甜酒，帶丁香、肉桂與胡椒般的香料味，Tiki 酒常用。"
+      },
+      "related": [
+        "falernum"
+      ]
+    },
+    {
+      "id": "passion-fruit-syrup",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "百香果糖漿",
+        "en": "Passion fruit syrup"
+      },
+      "definition": {
+        "zh-Hant": "百香果風味的糖漿，用在 Tiki 風格的酒裡。"
+      },
+      "related": [
+        "passion-fruit-puree"
+      ]
+    },
+    {
+      "id": "passion-fruit-puree",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "百香果果泥",
+        "en": "Passion fruit purée"
+      },
+      "aliases": [
+        "Passion fruit puree"
+      ],
+      "definition": {
+        "zh-Hant": "百香果的果肉與籽打成的泥，酸度高、香氣濃。"
+      },
+      "related": [
+        "passion-fruit",
+        "passion-fruit-syrup"
+      ]
+    },
+    {
+      "id": "passion-fruit",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "百香果",
+        "en": "Passion fruit"
+      },
+      "definition": {
+        "zh-Hant": "酸香濃郁的熱帶水果。剖半後可當裝飾，也可挖出果肉使用。"
+      },
+      "related": [
+        "passion-fruit-puree"
+      ]
+    },
+    {
+      "id": "passion-fruit-liqueur",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "百香果香甜酒",
+        "en": "Passion fruit liqueur"
+      },
+      "aliases": [
+        "Passoã",
+        "百香果利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "百香果風味的甜味香甜酒。"
+      },
+      "related": [
+        "passion-fruit-puree"
+      ]
+    },
+    {
+      "id": "raspberry-liqueur",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "覆盆子香甜酒",
+        "en": "Raspberry liqueur"
+      },
+      "aliases": [
+        "Chambord",
+        "Black raspberry liqueur",
+        "覆盆子利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "覆盆子風味的甜味香甜酒。IBA 的 French Martini 用這一類，品牌 Chambord 是常見款。"
+      },
+      "related": [
+        "raspberry"
+      ]
+    },
+    {
+      "id": "basil",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "羅勒",
+        "en": "Basil"
+      },
+      "aliases": [
+        "Italian basil",
+        "義大利羅勒",
+        "Basil leaves"
+      ],
+      "definition": {
+        "zh-Hant": "帶甜香與微辛的香草。Gin Basil Smash 用整批葉子，香氣是這杯酒的主角。"
+      },
+      "related": [
+        "mint"
+      ]
+    },
+    {
+      "id": "hazelnut-liqueur",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "榛果香甜酒",
+        "en": "Hazelnut liqueur"
+      },
+      "aliases": [
+        "Frangelico",
+        "Licor Frangelico",
+        "榛果利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "榛果風味的香甜酒。Frangelico 是常見品牌。"
+      },
+      "related": [
+        "amaretto"
+      ]
+    },
+    {
+      "id": "ginger",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "薑",
+        "en": "Ginger"
+      },
+      "aliases": [
+        "薑片"
+      ],
+      "definition": {
+        "zh-Hant": "帶辛辣與清香的根莖。調酒時常切片搗壓或做成糖漿。"
+      },
+      "related": [
+        "candied-ginger",
+        "ginger-beer"
+      ]
+    },
+    {
+      "id": "candied-ginger",
+      "category": "other",
+      "name": {
+        "zh-Hant": "糖漬薑",
+        "en": "Candied ginger"
+      },
+      "aliases": [
+        "Crystallized ginger"
+      ],
+      "definition": {
+        "zh-Hant": "用糖煮過再裹糖的薑片，有甜味與微辣，常拿來當裝飾。"
+      },
+      "related": [
+        "ginger"
+      ]
+    },
+    {
+      "id": "tiki-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "提基杯",
+        "en": "Tiki glass"
+      },
+      "aliases": [
+        "Tiki mug"
+      ],
+      "definition": {
+        "zh-Hant": "提基風格的酒杯或陶杯，通常容量大、造型誇張，用來裝加了碎冰的熱帶風味酒。"
+      },
+      "related": [
+        "crushed-ice"
+      ]
+    },
+    {
+      "id": "copo-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "Copo 杯",
+        "en": "Copo glass"
+      },
+      "aliases": [
+        "Footed copo glass",
+        "Coppa grande"
+      ],
+      "definition": {
+        "zh-Hant": "IBA 在 Don’s Special Daiquiri、Three Dots and a Dash、Missionary’s Downfall 等提基酒款指定的有腳大杯。"
+      },
+      "related": [
+        "tiki-glass"
+      ]
+    },
+    {
+      "id": "mezcal",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "梅茲卡爾",
+        "en": "Mezcal"
+      },
+      "aliases": [
+        "梅斯卡爾"
+      ],
+      "definition": {
+        "zh-Hant": "墨西哥以龍舌蘭心烘烤後蒸餾的烈酒，常帶煙燻味。IBA 的 Illegal 與 Naked and Famous 用的是這一類。"
+      },
+      "related": [
+        "tequila"
+      ]
+    },
+    {
+      "id": "demerara-syrup",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "Demerara syrup",
+        "en": "Demerara sugar syrup"
+      },
+      "aliases": [
+        "黑糖漿",
+        "德梅拉拉糖漿",
+        "德麥拉拉糖漿",
+        "德莫拉拉糖漿"
+      ],
+      "definition": {
+        "zh-Hant": "用金黃色粗糖（demerara）熬的糖漿，帶焦糖與糖蜜味，比白糖漿濃厚。"
+      },
+      "related": [
+        "simple-syrup"
+      ]
+    },
+    {
+      "id": "pineapple",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "鳳梨",
+        "en": "Pineapple"
+      },
+      "aliases": [
+        "Pineapple chunk"
+      ],
+      "definition": {
+        "zh-Hant": "熱帶水果，酸甜多汁。調酒時切角、切塊當裝飾或打碎入酒。"
+      },
+      "related": [
+        "pineapple-juice"
+      ]
+    },
+    {
+      "id": "peach-brandy",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "桃子白蘭地",
+        "en": "Peach brandy"
+      },
+      "definition": {
+        "zh-Hant": "IBA 的 Missionary’s Downfall 用的名稱。市面上多半是桃子風味的香甜酒。"
+      },
+      "related": [
+        "apricot-brandy",
+        "peach-schnapps"
+      ]
+    },
+    {
+      "id": "yellow-chartreuse",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "黃色夏特勒茲",
+        "en": "Yellow Chartreuse"
+      },
+      "aliases": [
+        "Yellow Chartreuse"
+      ],
+      "definition": {
+        "zh-Hant": "法國夏特勒茲（Chartreuse）修道院出品的香草香甜酒，黃色款，與綠色款是不同風味的酒。"
+      },
+      "related": [
+        "green-chartreuse"
+      ]
+    },
+    {
+      "id": "aperol",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "Aperol",
+        "en": "Aperol"
+      },
+      "aliases": [
+        "艾普羅",
+        "阿佩羅"
+      ],
+      "definition": {
+        "zh-Hant": "義大利的橙色開胃酒，帶柑橘與微苦草本味，苦味比 Campari 輕。"
+      },
+      "related": [
+        "campari",
+        "aperitif"
+      ]
+    },
+    {
+      "id": "amaro",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "Amaro",
+        "en": "Amaro"
+      },
+      "aliases": [
+        "阿馬羅",
+        "Amaro Nonino",
+        "Amaro Nonino Quintessentia",
+        "Nonino"
+      ],
+      "definition": {
+        "zh-Hant": "義大利的苦味草本香甜酒，種類很多。IBA 的 Paper Plane 指定 Amaro Nonino（帶柑橘與焦糖感）。"
+      },
+      "related": [
+        "fernet",
+        "aperol"
+      ]
+    },
+    {
+      "id": "red-wine",
+      "category": "other",
+      "name": {
+        "zh-Hant": "紅酒",
+        "en": "Red wine"
+      },
+      "definition": {
+        "zh-Hant": "紅葡萄釀的酒。New York Sour 用它在酒面浮一層。"
+      },
+      "related": [
+        "floating"
+      ]
+    },
+    {
+      "id": "sparkling-wine",
+      "category": "other",
+      "name": {
+        "zh-Hant": "氣泡酒",
+        "en": "Sparkling wine"
+      },
+      "definition": {
+        "zh-Hant": "含二氧化碳的葡萄酒，包含香檳與各地的氣泡酒。IBA 寫 Brut Champagne 時，不甜的氣泡酒都能代替。"
+      },
+      "related": [
+        "prosecco",
+        "champagne"
+      ]
+    },
+    {
+      "id": "grapefruit-soda",
+      "category": "mixer",
+      "name": {
+        "zh-Hant": "葡萄柚汽水",
+        "en": "Pink grapefruit soda"
+      },
+      "aliases": [
+        "Grapefruit soda",
+        "粉紅葡萄柚汽水"
+      ],
+      "definition": {
+        "zh-Hant": "葡萄柚風味的碳酸飲料。IBA 的 Paloma 指定粉紅葡萄柚款。"
+      },
+      "related": [
+        "tequila"
+      ]
+    },
+    {
+      "id": "islay-single-malt",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "艾雷島單一麥芽威士忌",
+        "en": "Islay single malt whisky"
+      },
+      "aliases": [
+        "Islay whisky",
+        "艾雷島威士忌"
+      ],
+      "definition": {
+        "zh-Hant": "蘇格蘭艾雷島產的單一麥芽威士忌，常有泥煤的煙燻味。IBA 的 Penicillin 指定用 Lagavulin 16 年，只用一點點浮在表面。"
+      },
+      "related": [
+        "scotch-whisky"
+      ]
+    },
+    {
+      "id": "clove",
+      "category": "other",
+      "name": {
+        "zh-Hant": "丁香",
+        "en": "Cloves"
+      },
+      "aliases": [
+        "Clove",
+        "Whole clove"
+      ],
+      "definition": {
+        "zh-Hant": "乾燥的花苞香料，味道很強，帶辛香與微麻感，常放進熱飲，例如 Hot Toddy。"
+      },
+      "related": [
+        "nutmeg"
+      ]
+    },
+    {
+      "id": "collins-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "柯林杯",
+        "en": "Collins glass"
+      },
+      "aliases": [
+        "可林杯"
+      ],
+      "definition": {
+        "zh-Hant": "比一般高球杯再高一點、杯身較細的直筒杯。"
+      },
+      "related": [
+        "highball-glass"
+      ]
+    },
+    {
+      "id": "vanilla-vodka",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "香草伏特加",
+        "en": "Vanilla vodka"
+      },
+      "aliases": [
+        "Vodka Vanilla",
+        "Absolut Vanilia"
+      ],
+      "definition": {
+        "zh-Hant": "加入香草風味的伏特加。"
+      },
+      "related": [
+        "vodka"
+      ]
+    },
+    {
+      "id": "vanilla-sugar",
+      "category": "other",
+      "name": {
+        "zh-Hant": "香草糖",
+        "en": "Vanilla sugar"
+      },
+      "definition": {
+        "zh-Hant": "帶香草香氣的糖，可用香草莢與砂糖放在一起存放自製。"
+      },
+      "related": [
+        "superfine-sugar"
+      ]
+    },
+    {
+      "id": "amontillado-sherry",
+      "category": "fortified",
+      "name": {
+        "zh-Hant": "Amontillado 雪莉酒",
+        "en": "Amontillado sherry"
+      },
+      "aliases": [
+        "Amontillado"
+      ],
+      "definition": {
+        "zh-Hant": "雪莉酒的一種，先經過酵母層熟成再接觸空氣氧化，風味偏堅果與乾果。"
+      },
+      "related": [
+        "palo-cortado-sherry"
+      ]
+    },
+    {
+      "id": "palo-cortado-sherry",
+      "category": "fortified",
+      "name": {
+        "zh-Hant": "Palo Cortado 雪莉酒",
+        "en": "Palo Cortado sherry"
+      },
+      "aliases": [
+        "Palo Cortado"
+      ],
+      "definition": {
+        "zh-Hant": "雪莉酒的一種，風味介於 Amontillado 與 Oloroso 之間，偏堅果與乾燥果乾。"
+      },
+      "related": [
+        "amontillado-sherry"
+      ]
+    },
+    {
+      "id": "elderflower-cordial",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "Elderflower cordial",
+        "en": "Elderflower cordial"
+      },
+      "aliases": [
+        "接骨木花糖漿"
+      ],
+      "definition": {
+        "zh-Hant": "用接骨木花浸泡出的甜糖漿，帶花香。"
+      },
+      "related": [
+        "simple-syrup"
+      ]
+    },
+    {
+      "id": "red-chili",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "紅辣椒",
+        "en": "Red chili pepper"
+      },
+      "aliases": [
+        "Red chili",
+        "Chili pepper"
+      ],
+      "definition": {
+        "zh-Hant": "成熟的紅色辣椒，切薄片搗壓或當裝飾；辣度因品種而異。"
+      },
+      "related": [
+        "muddling"
+      ]
+    },
+    {
+      "id": "agave-syrup",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "龍舌蘭糖漿",
+        "en": "Agave syrup"
+      },
+      "aliases": [
+        "Agave nectar",
+        "龍舌蘭蜜"
+      ],
+      "definition": {
+        "zh-Hant": "從龍舌蘭萃取的天然甜味劑，質地黏稠，風味清淡。"
+      },
+      "related": [
+        "tequila",
+        "simple-syrup"
+      ]
+    },
+    {
+      "id": "grappa",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "Grappa",
+        "en": "Grappa"
+      },
+      "aliases": [
+        "果渣白蘭地"
+      ],
+      "definition": {
+        "zh-Hant": "義大利以葡萄榨汁後剩下的葡萄渣蒸餾的烈酒。"
+      },
+      "related": [
+        "brandy"
+      ]
+    },
+    {
+      "id": "chamomile-cordial",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "洋甘菊糖漿",
+        "en": "Chamomile cordial"
+      },
+      "aliases": [
+        "Chamomile liqueur",
+        "Camomile liqueur"
+      ],
+      "definition": {
+        "zh-Hant": "洋甘菊風味的甜漿，IBA 的 Ve.N.To 用它；也有配方用洋甘菊香甜酒代替。"
+      },
+      "related": [
+        "honey-syrup"
+      ]
+    },
+    {
+      "id": "applejack",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "蘋果傑克",
+        "en": "Applejack"
+      },
+      "aliases": [
+        "Applejack brandy",
+        "蘋果白蘭地",
+        "Apple brandy"
+      ],
+      "definition": {
+        "zh-Hant": "美國的蘋果烈酒。調酒書常寫 applejack 或 apple brandy；Punch 的配方用 bonded applejack，沒有時可用卡爾瓦多斯代替。"
+      },
+      "related": [
+        "calvados"
+      ]
+    },
+    {
+      "id": "suze",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "Suze",
+        "en": "Suze"
+      },
+      "aliases": [
+        "龍膽酒",
+        "Gentian liqueur"
+      ],
+      "definition": {
+        "zh-Hant": "法國的黃色開胃酒，用龍膽根調味，味道苦、偏乾、帶草根與花香，White Negroni 用它取代金巴利。"
+      },
+      "related": [
+        "campari",
+        "aperitif"
+      ]
+    },
+    {
+      "id": "amer-picon",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "Amer Picon",
+        "en": "Amer Picon"
+      },
+      "aliases": [
+        "Picon",
+        "Amer Picon Bitter"
+      ],
+      "definition": {
+        "zh-Hant": "法國的苦橙皮開胃酒，帶橙皮與龍膽的苦味，是 Brooklyn 的材料。不同年代與地區的配方酒精度與口味差很多，有些地區不易買到，Punch 說可用 Amaro CioCiaro 代替。"
+      },
+      "related": [
+        "aperitif"
+      ]
+    },
+    {
+      "id": "cocktail-onion",
+      "category": "other",
+      "name": {
+        "zh-Hant": "雞尾酒洋蔥",
+        "en": "Cocktail onion"
+      },
+      "aliases": [
+        "醃洋蔥",
+        "珍珠洋蔥",
+        "Pickled onion",
+        "Pearl onion"
+      ],
+      "definition": {
+        "zh-Hant": "醃漬過的小顆珍珠洋蔥，用調酒籤穿起，是 Gibson 的裝飾。"
+      }
+    },
+    {
+      "id": "lime-cordial",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "萊姆糖漿",
+        "en": "Lime cordial"
+      },
+      "aliases": [
+        "Rose's Lime",
+        "萊姆汁糖漿",
+        "Lime juice cordial"
+      ],
+      "definition": {
+        "zh-Hant": "把萊姆汁與糖煮成的甜味糖漿，傳統 Gimlet 用的就是它，常見品牌是 Rose's。比新鮮萊姆汁加糖漿更甜、酸度較低。"
+      },
+      "related": [
+        "lime-juice",
+        "simple-syrup"
+      ]
+    },
+    {
+      "id": "cinnamon-stick",
+      "category": "other",
+      "name": {
+        "zh-Hant": "肉桂棒",
+        "en": "Cinnamon stick"
+      },
+      "aliases": [
+        "肉桂條",
+        "肉桂枝"
+      ],
+      "definition": {
+        "zh-Hant": "捲起來的肉桂樹皮，可以當攪拌棒與裝飾，也會慢慢釋放香氣，常用在熱飲。"
+      }
+    },
+    {
+      "id": "grapefruit-peel",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "葡萄柚皮",
+        "en": "Grapefruit peel"
+      },
+      "aliases": [
+        "葡萄柚皮條",
+        "Grapefruit twist",
+        "Grapefruit zest"
+      ],
+      "definition": {
+        "zh-Hant": "用削皮刀削下的葡萄柚外皮，只帶一點點白色內層，用來噴皮油與裝飾。"
+      },
+      "related": [
+        "expressing-peel"
+      ]
+    },
+    {
+      "id": "grapefruit-slice",
+      "category": "fresh",
+      "name": {
+        "zh-Hant": "葡萄柚片",
+        "en": "Grapefruit slice"
+      },
+      "aliases": [
+        "葡萄柚輪片",
+        "Grapefruit wheel"
+      ],
+      "definition": {
+        "zh-Hant": "把葡萄柚橫切成圓片，用來裝飾；也可以用切面抹杯口，幫助鹽或糖附著。"
+      }
+    },
+    {
+      "id": "mug",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "馬克杯",
+        "en": "Mug"
+      },
+      "aliases": [
+        "熱飲杯",
+        "耐熱杯",
+        "Toddy glass",
+        "Heatproof glass"
+      ],
+      "definition": {
+        "zh-Hant": "有把手、可裝熱飲的杯子，Hot Toddy 這類熱調酒用它。先用熱水預熱，酒才不會很快變涼。"
+      }
+    },
+    {
+      "id": "galliano",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "Galliano",
+        "en": "Galliano"
+      },
+      "aliases": [
+        "加利安諾",
+        "Galliano L'Autentico",
+        "香草茴香利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "義大利的黃色草本香甜酒，帶香草與茴香的香氣，味道偏甜。Harvey Wallbanger 把它浮在柳橙汁上。"
+      },
+      "related": [
+        "vodka"
+      ]
+    },
+    {
+      "id": "irish-cream",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "愛爾蘭奶油酒",
+        "en": "Irish cream liqueur"
+      },
+      "aliases": [
+        "Irish cream",
+        "Baileys",
+        "愛爾蘭奶酒",
+        "貝禮詩"
+      ],
+      "definition": {
+        "zh-Hant": "以愛爾蘭威士忌、奶油與可可等調製的甜味香甜酒，質地濃稠、有奶油與可可香。B-52 的中間層用它。"
+      },
+      "related": [
+        "irish-whiskey",
+        "coffee-liqueur"
+      ]
+    },
+    {
+      "id": "elderflower-liqueur",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "接骨木花香甜酒",
+        "en": "Elderflower liqueur"
+      },
+      "aliases": [
+        "Elderflower",
+        "St-Germain",
+        "聖杰曼",
+        "接骨木花利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "以接骨木花（elderflower）調味的甜味香甜酒，帶淡雅的花香與水果香。Hugo 的主要材料；與接骨木花糖漿不同，酒精度與甜度都不一樣。"
+      },
+      "related": [
+        "prosecco"
+      ]
+    },
+    {
+      "id": "blue-curacao",
+      "category": "liqueur",
+      "name": {
+        "zh-Hant": "藍色庫拉索橙酒",
+        "en": "Blue curaçao"
+      },
+      "aliases": [
+        "藍柑橘香甜酒",
+        "藍橙酒",
+        "藍色庫拉索"
+      ],
+      "definition": {
+        "zh-Hant": "加了藍色色素的橙味香甜酒，味道與一般庫拉索橙酒相近，只是顏色是藍的。Blue Hawaii 的藍色就來自它。"
+      },
+      "related": [
+        "curacao",
+        "triple-sec"
+      ]
+    },
+    {
+      "id": "fino-sherry",
+      "category": "fortified",
+      "name": {
+        "zh-Hant": "Fino 雪莉酒",
+        "en": "Fino sherry"
+      },
+      "aliases": [
+        "Fino",
+        "菲諾雪莉酒",
+        "Dry sherry",
+        "不甜雪莉酒"
+      ],
+      "definition": {
+        "zh-Hant": "西班牙的加烈葡萄酒，顏色淡、味道乾，帶鹹香、杏仁與酵母的氣味，沒有經過氧化陳年。開封後要冷藏、盡快喝完。"
+      },
+      "related": [
+        "dry-vermouth",
+        "sweet-vermouth"
+      ]
+    },
+    {
+      "id": "beer",
+      "category": "other",
+      "name": {
+        "zh-Hant": "啤酒",
+        "en": "Beer"
+      },
+      "aliases": [
+        "Lager",
+        "拉格啤酒",
+        "麥酒"
+      ],
+      "definition": {
+        "zh-Hant": "以麥芽發酵的低酒精飲料。Michelada 用冰過的拉格啤酒當主體，其他材料只是調味。"
+      }
+    },
+    {
+      "id": "shot-glass",
+      "category": "glass",
+      "name": {
+        "zh-Hant": "烈酒杯",
+        "en": "Shot glass"
+      },
+      "aliases": [
+        "Shot 杯",
+        "一口杯",
+        "小酒杯"
+      ],
+      "definition": {
+        "zh-Hant": "容量約 30 到 60 毫升的小杯子，一口喝完。B-52 這類疊層的一口杯用它。"
+      }
+    },
+    {
+      "id": "rolling",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "滾動",
+        "en": "Rolling"
+      },
+      "aliases": [
+        "翻滾",
+        "Tumbling"
+      ],
+      "definition": {
+        "zh-Hant": "把酒與冰放進雪克杯，雙手翻轉讓酒在杯中流動，溫和混合與降溫，不像搖盪那麼劇烈。常用在含番茄汁的酒。"
+      },
+      "related": [
+        "shaking",
+        "stirring"
+      ]
+    },
+    {
+      "id": "layering",
+      "category": "technique",
+      "name": {
+        "zh-Hant": "分層",
+        "en": "Layering"
+      },
+      "aliases": [
+        "疊層",
+        "Layer"
+      ],
+      "definition": {
+        "zh-Hant": "依比重從重到輕，用吧匙讓每一層慢慢流到上一層上，做出界線分明的分層。"
+      },
+      "related": [
+        "floating",
+        "bar-spoon"
+      ]
+    },
+    {
+      "id": "cobbler-shaker",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "三件式雪克杯",
+        "en": "Cobbler shaker"
+      },
+      "aliases": [
+        "三節式雪克杯",
+        "Three-piece shaker"
+      ],
+      "definition": {
+        "zh-Hant": "由杯身、濾蓋與小蓋三件組成的雪克杯，內建濾孔，倒酒時不需另備隔冰匙。"
+      },
+      "related": [
+        "boston-shaker",
+        "french-shaker"
+      ]
+    },
+    {
+      "id": "french-shaker",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "French shaker",
+        "en": "French shaker"
+      },
+      "definition": {
+        "zh-Hant": "由兩個金屬杯對扣而成的雪克杯，小杯套進大杯，沒有內建濾網。"
+      },
+      "related": [
+        "boston-shaker",
+        "cobbler-shaker"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "julep-strainer",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "朱利普隔冰匙",
+        "en": "Julep strainer"
+      },
+      "aliases": [
+        "茱莉普濾冰器",
+        "圓孔隔冰匙",
+        "茱莉普隔冰匙"
+      ],
+      "definition": {
+        "zh-Hant": "勺形、帶孔的隔冰匙，凹面朝下貼在攪拌杯內側擋冰。"
+      },
+      "related": [
+        "hawthorne-strainer",
+        "mixing-glass"
+      ]
+    },
+    {
+      "id": "peeler",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "削皮刀",
+        "en": "Peeler"
+      },
+      "aliases": [
+        "Y 型削皮刀",
+        "果皮刀"
+      ],
+      "definition": {
+        "zh-Hant": "用來削下柑橘皮的小刀，削出的皮條可以擠皮油或當裝飾。"
+      }
+    },
+    {
+      "id": "zester",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "刨刀",
+        "en": "Zester"
+      },
+      "aliases": [
+        "刨皮刀",
+        "Channel knife"
+      ],
+      "definition": {
+        "zh-Hant": "把柑橘皮刨成細絲或細屑的小工具；Channel knife 款可以刨出長條皮條。"
+      },
+      "related": [
+        "peeler"
+      ]
+    },
+    {
+      "id": "citrus-juicer",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "榨汁器",
+        "en": "Citrus juicer"
+      },
+      "aliases": [
+        "榨汁夾",
+        "手壓榨汁器",
+        "檸檬夾"
+      ],
+      "definition": {
+        "zh-Hant": "把檸檬、萊姆等柑橘壓出汁的手持工具。"
+      }
+    },
+    {
+      "id": "ice-tongs",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "冰夾",
+        "en": "Ice tongs"
+      },
+      "aliases": [
+        "夾冰器"
+      ],
+      "definition": {
+        "zh-Hant": "用來夾取冰塊的夾子，避免用手碰冰。"
+      },
+      "related": [
+        "ice-pick"
+      ]
+    },
+    {
+      "id": "ice-pick",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "冰鑿",
+        "en": "Ice pick"
+      },
+      "aliases": [
+        "鑿冰錐"
+      ],
+      "definition": {
+        "zh-Hant": "尖頭的鑿冰工具，用來把大冰塊鑿成小塊。"
+      },
+      "related": [
+        "ice-mold"
+      ]
+    },
+    {
+      "id": "ice-mold",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "大冰塊模具",
+        "en": "Ice mold"
+      },
+      "aliases": [
+        "製冰模具",
+        "冰塊模具"
+      ],
+      "definition": {
+        "zh-Hant": "把水凍成大冰塊的模具；大冰塊融得較慢。"
+      },
+      "related": [
+        "ice-pick"
+      ]
+    },
+    {
+      "id": "cutting-board",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "砧板",
+        "en": "Cutting board"
+      },
+      "aliases": [
+        "切菜板"
+      ],
+      "definition": {
+        "zh-Hant": "切柑橘、水果與裝飾時墊在下面的板子。"
+      },
+      "related": [
+        "bar-knife"
+      ]
+    },
+    {
+      "id": "bar-knife",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "吧刀",
+        "en": "Bar knife"
+      },
+      "aliases": [
+        "水果刀",
+        "Paring knife"
+      ],
+      "definition": {
+        "zh-Hant": "吧台用的小刀，用來切柑橘角、柑橘片與去蒂。"
+      },
+      "related": [
+        "cutting-board"
+      ]
+    },
+    {
+      "id": "bottle-opener",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "開瓶器",
+        "en": "Bottle opener"
+      },
+      "aliases": [
+        "開瓶蓋器",
+        "服務生開瓶器"
+      ],
+      "definition": {
+        "zh-Hant": "開瓶蓋與軟木塞的工具；吧台常見扁平款式，葡萄酒用服務生開瓶器。"
+      }
+    },
+    {
+      "id": "pour-spout",
+      "category": "equipment",
+      "name": {
+        "zh-Hant": "注酒嘴",
+        "en": "Pour spout"
+      },
+      "aliases": [
+        "倒酒嘴",
+        "Pourer"
+      ],
+      "definition": {
+        "zh-Hant": "插在酒瓶口的細嘴，讓酒穩定流出。"
+      },
+      "related": [
+        "jigger"
+      ]
+    },
+    {
+      "id": "rum",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "蘭姆酒",
+        "en": "Rum"
+      },
+      "aliases": [
+        "朗姆酒"
+      ],
+      "definition": {
+        "zh-Hant": "以甘蔗汁或糖蜜發酵、蒸餾而成的酒，產區集中在加勒比海。依顏色與熟成分為白、金、深色與陳年等。"
+      },
+      "related": [
+        "white-rum",
+        "dark-rum",
+        "aged-rum"
+      ]
+    },
+    {
+      "id": "whisky",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "威士忌",
+        "en": "Whisky"
+      },
+      "aliases": [
+        "Whiskey",
+        "威士忌酒"
+      ],
+      "definition": {
+        "zh-Hant": "以發酵的穀物醪液蒸餾、通常在橡木桶熟成的酒。蘇格蘭、日本、加拿大多拼 whisky，愛爾蘭與美國多拼 whiskey。"
+      },
+      "related": [
+        "scotch-whisky",
+        "bourbon",
+        "rye-whiskey",
+        "irish-whiskey"
+      ]
+    },
+    {
+      "id": "armagnac",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "Armagnac",
+        "en": "Armagnac"
+      },
+      "aliases": [
+        "雅馬邑",
+        "雅文邑",
+        "亞馬邑"
+      ],
+      "definition": {
+        "zh-Hant": "產自法國西南部的葡萄白蘭地，傳統上用連續式的銅製蒸餾器蒸餾，再以橡木桶熟成。"
+      },
+      "related": [
+        "brandy",
+        "cognac"
+      ]
+    },
+    {
+      "id": "genever",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "Genever",
+        "en": "Genever"
+      },
+      "aliases": [
+        "荷式琴酒",
+        "Jenever",
+        "Dutch gin"
+      ],
+      "definition": {
+        "zh-Hant": "以穀物為底、帶有杜松子風味的低地國家烈酒，是琴酒的前身。"
+      },
+      "related": [
+        "gin",
+        "old-tom-gin"
+      ]
+    },
+    {
+      "id": "london-dry-gin",
+      "category": "spirit",
+      "name": {
+        "zh-Hant": "London Dry Gin",
+        "en": "London Dry Gin"
+      },
+      "aliases": [
+        "London Dry",
+        "倫敦干型琴酒"
+      ],
+      "definition": {
+        "zh-Hant": "琴酒的一種分類：加入香料植物重新蒸餾，不添加色素，糖分極低。名稱說的是作法，與產地不一定有關。"
+      },
+      "related": [
+        "gin"
+      ]
+    },
+    {
+      "id": "juniper",
+      "category": "other",
+      "name": {
+        "zh-Hant": "杜松子",
+        "en": "Juniper berry"
+      },
+      "aliases": [
+        "Juniper"
+      ],
+      "definition": {
+        "zh-Hant": "杜松的球果，是琴酒最主要的香氣來源，帶有松針般的清涼感。"
+      },
+      "related": [
+        "gin"
+      ]
+    },
+    {
+      "id": "molasses",
+      "category": "other",
+      "name": {
+        "zh-Hant": "糖蜜",
+        "en": "Molasses"
+      },
+      "definition": {
+        "zh-Hant": "製糖過程剩下的深色黏稠糖漿，是多數蘭姆酒的原料。"
+      },
+      "related": [
+        "rum"
+      ]
+    },
+    {
+      "id": "agave",
+      "category": "other",
+      "name": {
+        "zh-Hant": "龍舌蘭（植物）",
+        "en": "Agave"
+      },
+      "aliases": [
+        "龍舌蘭草"
+      ],
+      "definition": {
+        "zh-Hant": "原產於美洲的多肉植物，其莖心經烘烤、發酵、蒸餾後，製成龍舌蘭酒與梅茲卡爾。"
+      },
+      "related": [
+        "tequila",
+        "mezcal"
+      ]
+    },
+    {
+      "id": "liqueur",
+      "category": "term",
+      "name": {
+        "zh-Hant": "香甜酒",
+        "en": "Liqueur"
+      },
+      "aliases": [
+        "利口酒"
+      ],
+      "definition": {
+        "zh-Hant": "在烈酒中加入糖與水果、草藥、香料等風味材料製成的酒，甜度與酒精度比基酒低。"
+      },
+      "related": [
+        "campari",
+        "triple-sec",
+        "coffee-liqueur"
+      ]
+    },
+    {
+      "id": "bitters",
+      "category": "term",
+      "name": {
+        "zh-Hant": "苦精",
+        "en": "Bitters"
+      },
+      "aliases": [
+        "苦味酒"
+      ],
+      "definition": {
+        "zh-Hant": "用香料植物萃取的苦味液體，調酒用量很小，以抖振計。"
+      },
+      "related": [
+        "angostura-bitters",
+        "orange-bitters",
+        "dash"
+      ]
+    },
+    {
+      "id": "fortified-wine",
+      "category": "term",
+      "name": {
+        "zh-Hant": "加烈酒",
+        "en": "Fortified wine"
+      },
+      "aliases": [
+        "加烈葡萄酒"
+      ],
+      "definition": {
+        "zh-Hant": "在葡萄酒中加入蒸餾酒（通常是白蘭地）製成的酒，酒精度比一般葡萄酒高。雪莉、波特與香艾酒都屬於這一類。"
+      },
+      "related": [
+        "vermouth",
+        "tawny-port",
+        "amontillado-sherry"
+      ]
+    },
+    {
+      "id": "vermouth",
+      "category": "fortified",
+      "name": {
+        "zh-Hant": "香艾酒",
+        "en": "Vermouth"
+      },
+      "aliases": [
+        "威末酒"
+      ],
+      "definition": {
+        "zh-Hant": "加入香料植物調味的加烈葡萄酒，有甜、不甜、白等類型，是 Martini、Manhattan 的重要材料。"
+      },
+      "related": [
+        "sweet-vermouth",
+        "dry-vermouth",
+        "fortified-wine"
+      ]
+    },
+    {
+      "id": "tiki",
+      "category": "term",
+      "name": {
+        "zh-Hant": "Tiki",
+        "en": "Tiki"
+      },
+      "aliases": [
+        "提基",
+        "Tiki 酒"
+      ],
+      "definition": {
+        "zh-Hant": "1930 年代起在美國加州發展出的南洋風酒吧與飲料風格，以蘭姆酒為主，搭配果汁、糖漿與香料。"
+      },
+      "related": [
+        "tiki-glass",
+        "orgeat",
+        "falernum"
+      ]
+    },
+    {
+      "id": "prohibition",
+      "category": "term",
+      "name": {
+        "zh-Hant": "禁酒令",
+        "en": "Prohibition"
+      },
+      "aliases": [
+        "美國禁酒時期"
+      ],
+      "definition": {
+        "zh-Hant": "美國在 1920 年 1 月到 1933 年 12 月之間限制酒類製造、販賣與運送的時期。"
+      },
+      "related": [
+        "speakeasy"
+      ]
+    },
+    {
+      "id": "speakeasy",
+      "category": "term",
+      "name": {
+        "zh-Hant": "Speakeasy",
+        "en": "Speakeasy"
+      },
+      "aliases": [
+        "地下酒吧",
+        "私酒吧"
+      ],
+      "definition": {
+        "zh-Hant": "禁酒令期間轉入地下、秘密營業的酒吧。"
+      },
+      "related": [
+        "prohibition"
+      ]
+    },
+    {
+      "id": "highball-family",
+      "category": "term",
+      "name": {
+        "zh-Hant": "Highball",
+        "en": "Highball"
+      },
+      "aliases": [
+        "高球",
+        "長飲"
+      ],
+      "definition": {
+        "zh-Hant": "少量烈酒加上較多氣泡飲料、放在高杯中的長飲，最常見的是威士忌加蘇打水。"
+      },
+      "related": [
+        "highball-glass",
+        "soda-water"
+      ]
+    },
+    {
+      "id": "collins-family",
+      "category": "term",
+      "name": {
+        "zh-Hant": "Collins",
+        "en": "Collins"
+      },
+      "aliases": [
+        "柯林斯",
+        "Collins 系列"
+      ],
+      "definition": {
+        "zh-Hant": "烈酒、檸檬汁、糖與蘇打水，放在高杯中的長飲；Tom Collins 用琴酒，John Collins 另有不同說法。"
+      },
+      "related": [
+        "collins-glass",
+        "fizz-family",
+        "sour-family"
+      ]
+    },
+    {
+      "id": "dilution",
+      "category": "term",
+      "name": {
+        "zh-Hant": "稀釋",
+        "en": "Dilution"
+      },
+      "aliases": [
+        "加水稀釋"
+      ],
+      "definition": {
+        "zh-Hant": "冰融化的水留在酒裡，使酒變淡、變順。搖盪、攪拌與冰塊大小都會影響稀釋的量。"
+      },
+      "related": [
+        "shaking",
+        "stirring",
+        "crushed-ice"
+      ]
+    },
+    {
+      "id": "garnish",
+      "category": "term",
+      "name": {
+        "zh-Hant": "裝飾",
+        "en": "Garnish"
+      },
+      "aliases": [
+        "裝飾物"
+      ],
+      "definition": {
+        "zh-Hant": "放在杯中或杯緣的最後一個元素，例如柑橘皮、橄欖、櫻桃。有些是配方的一部分，有些只為外觀。"
+      },
+      "related": [
+        "expressing-peel",
+        "green-olive",
+        "cocktail-cherry"
+      ]
+    },
+    {
+      "id": "pot-still",
+      "category": "term",
+      "name": {
+        "zh-Hant": "壺式蒸餾器",
+        "en": "Pot still"
+      },
+      "definition": {
+        "zh-Hant": "一次蒸餾一批的銅製蒸餾器，保留較多香氣成分，酒體較厚重。"
+      },
+      "related": [
+        "rum",
+        "cognac"
+      ]
+    },
+    {
+      "id": "rich-syrup",
+      "category": "syrup",
+      "name": {
+        "zh-Hant": "濃糖漿",
+        "en": "Rich syrup"
+      },
+      "aliases": [
+        "Rich simple syrup",
+        "2:1 糖漿"
+      ],
+      "definition": {
+        "zh-Hant": "2 份糖對 1 份水做成的糖漿，比 1:1 的糖漿更濃，用量可以較少。"
+      },
+      "related": [
+        "simple-syrup"
+      ]
+    }
+  ]
+}

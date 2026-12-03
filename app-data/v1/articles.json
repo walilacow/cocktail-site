@@ -1,0 +1,1691 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 2,
+  "articles": [
+    {
+      "id": "what-is-classic-cocktail",
+      "title": {
+        "zh-Hant": "什麼是經典調酒：IBA 與三個分類"
+      },
+      "category": "standards",
+      "summary": {
+        "zh-Hant": "經典調酒沒有法律定義；最常被拿來當標準的，是 IBA 的官方調酒清單與它的三個分類。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "「經典調酒」這個詞，沒有任何法律或組織替它下過嚴格的定義。一般的用法是指流傳了很久、各地酒吧都會做、配方相對固定的老酒款，例如 Negroni、Old Fashioned、Manhattan。因為沒有嚴格定義，不同的書與不同的酒吧，對哪些酒算經典，會有不同的答案。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "IBA 與官方調酒清單"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[國際調酒師協會](term:iba)（IBA）成立於 1951 年，是代表各國調酒師的國際組織。它維護一份「IBA 官方調酒」清單，替每一款酒訂出材料、份量和做法，讓不同國家的調酒師講到同一個名字時，端出來的是差不多的一杯酒。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "依 IBA 官網（2026 年 11 月查詢），這份清單共 102 款，分成三類，每類 34 款。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "三個分類"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "[The Unforgettables](term:unforgettables)：Negroni、Daiquiri、Old Fashioned、Dry Martini、Manhattan、Whiskey Sour 屬於這一類。"
+            },
+            {
+              "zh-Hant": "[Contemporary Classics](term:contemporary-classics)：Margarita、Mojito 屬於這一類。"
+            },
+            {
+              "zh-Hant": "[New Era](term:new-era)：Espresso Martini 屬於這一類。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "當成起點，不是標準答案"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "IBA 配方是一份「大家都能照著做」的共同基準，很適合第一次做某款酒時使用。"
+            },
+            {
+              "zh-Hant": "不同來源的比例常對不上，不一定是誰錯。例如同一杯 Daiquiri，IBA 是 60 毫升蘭姆酒、20 毫升萊姆汁、2 吧匙細砂糖，另一個專業來源（Difford's Guide）的版本則是 50、15、10 毫升的 2:1 濃糖漿，兩者都是合理的酒。"
+            },
+            {
+              "zh-Hant": "沒有被收進清單的酒不代表不經典。Gin & Tonic 就不在 IBA 的清單裡，但它是很常見的長飲。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "拿到一個新配方，先照 IBA 或原書做一次，嚐過再調整；一次只調一個數字，才知道是哪個變化讓味道不同。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "negroni",
+        "daiquiri",
+        "old-fashioned",
+        "dry-martini",
+        "margarita",
+        "whiskey-sour",
+        "mojito",
+        "manhattan",
+        "espresso-martini",
+        "gin-and-tonic"
+      ],
+      "relatedTerms": [
+        "iba",
+        "unforgettables",
+        "contemporary-classics",
+        "new-era"
+      ],
+      "sources": [
+        {
+          "title": "IBA 官網：All Cocktails（三個分類與各 34 款）",
+          "url": "https://iba-world.com/cocktails/all-cocktails/",
+          "note": "依 QA 2026-11-16 對全 6 頁的逐頁統計（worklog/qa-iba-check.md）；本篇作者另用 curl 抓 9 款配方頁確認各自的分類標籤"
+        },
+        {
+          "title": "Wikipedia：International Bartenders Association",
+          "url": "https://en.wikipedia.org/wiki/International_Bartenders_Association",
+          "note": "核對成立日期 1951 年 2 月 24 日、三個分類名稱；文字未使用"
+        },
+        {
+          "title": "Difford's Guide：Daiquiri (Difford's recipe)",
+          "url": "https://www.diffordsguide.com/cocktails/recipe/611/daiquiri-diffords-recipe",
+          "note": "核對 50/15/10 ml 的對照比例"
+        }
+      ]
+    },
+    {
+      "id": "history-to-prohibition",
+      "title": {
+        "zh-Hant": "調酒簡史：從 cocktail 一詞到禁酒令"
+      },
+      "category": "history",
+      "summary": {
+        "zh-Hant": "從 1806 年的第一個書面定義，到 1862 年的酒譜書，再到 1920 年代的美國禁酒令，調酒怎麼走到今天的樣子。"
+      },
+      "body": [
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "最早的書面定義"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "目前最常被引用的 cocktail 定義，出現在 1806 年紐約州哈德遜（Hudson）的報紙 The Balance and Columbian Repository。編輯 Harry Croswell 回答讀者的提問，把 cocktail 說成由烈酒、糖、水和[苦精](term:bitters)調成的提神飲料。這個詞的來源另有很多說法，沒有定論。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "酒譜書的年代"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "1862 年，Jerry Thomas 出版 How to Mix Drinks, or The Bon Vivant's Companion，內容含有使用苦精的 cocktail 配方。他在酒吧圈有「Professor」的外號，招牌酒是點火後在兩個容器之間倒來倒去的 Blue Blazer。這類酒譜書讓配方可以被抄寫、比較和流傳，也是後來各種「經典」配方的文字來源。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "禁酒令（1920 到 1933 年）"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "美國憲法第 18 修正案在 1919 年通過，同年 10 月通過配套的 Volstead Act。禁酒令從 1920 年 1 月 17 日生效，到 1933 年 12 月 5 日由第 21 修正案廢止。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "聯邦法律限制的是酒類的製造、販賣與運送，並沒有把私下擁有或飲用定為犯罪；部分州與地方另有更嚴的規定。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "酒吧轉為地下營業，也就是 [speakeasy](term:speakeasy)。speakeasy 的數量很多，各種估計的差距很大。調酒在這段時間仍然有人做，基酒有從威士忌轉向琴酒的傾向，因為琴酒不需要陳年。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "離開美國的酒保"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Harry Craddock 在英國出生，在美國學成酒保，1920 年代在禁酒令期間離開美國，到倫敦 Savoy 飯店的 American Bar 主持酒吧。1930 年，Savoy 飯店出版他的 The Savoy Cocktail Book，收錄約 750 款酒。這本書常被拿來查 1930 年前後的配方。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "old-fashioned",
+        "manhattan",
+        "dry-martini",
+        "sazerac",
+        "sidecar",
+        "french-75"
+      ],
+      "relatedTerms": [
+        "bitters",
+        "speakeasy",
+        "prohibition",
+        "iba"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Cocktail",
+          "url": "https://en.wikipedia.org/wiki/Cocktail",
+          "note": "核對 1806 年定義、1862 年 Jerry Thomas、禁酒令 1920 到 1933 年、禁酒期間基酒轉向琴酒；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Prohibition in the United States",
+          "url": "https://en.wikipedia.org/wiki/Prohibition_in_the_United_States",
+          "note": "核對 1919 年第 18 修正案與 Volstead Act、1920 年 1 月 17 日生效、1933 年 12 月 5 日廢止、聯邦法律未禁止私人持有與飲用；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Jerry Thomas (bartender)",
+          "url": "https://en.wikipedia.org/wiki/Jerry_Thomas_(bartender)",
+          "note": "核對 1862 年書名、Professor 外號、Blue Blazer；文字未使用"
+        },
+        {
+          "title": "Wikipedia：The Savoy Cocktail Book",
+          "url": "https://en.wikipedia.org/wiki/The_Savoy_Cocktail_Book",
+          "note": "核對 1930 年出版、Harry Craddock、約 750 款、英國出生美國學成、禁酒期間赴 Savoy；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "history-tiki",
+      "title": {
+        "zh-Hant": "Tiki：南洋風酒吧與熱帶調酒"
+      },
+      "category": "history",
+      "summary": {
+        "zh-Hant": "Tiki 是 1930 年代從加州發展出來的一種酒吧風格，兩位創始人、Mai Tai 的歸屬爭議，以及 1990 年代後期的復興。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Tiki 指的是 1930 年代起在美國加州發展出來的南洋風酒吧與飲料。酒單以蘭姆酒為主，搭配果汁、糖漿與香料，杯具與裝潢走波里尼西亞風。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "兩位創始人"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "Donn Beach：1933 或 1934 年（各來源說法不一）在好萊塢開設 Don's Beachcomber，時間約在禁酒令結束前後。他本名 Ernest Raymond Beaumont-Gantt，後來在法律上改名 Donn Beach。Zombie 一般歸在他名下。"
+            },
+            {
+              "zh-Hant": "Victor Bergeron：加州奧克蘭的餐廳老闆，店原名 Hinky Dink's。造訪 Don the Beachcomber 之後，他在 1930 年代後期把店改成 Trader Vic's，確切年份各來源不同（1936 到 1938 年）。1940 年代末，第一間授權分店 Outrigger 在西雅圖開張。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "Mai Tai 歸誰"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Mai Tai 的發明權有兩個版本。Bergeron 說，他 1944 年在奧克蘭的店裡做出了第一杯；Beach 則說，自己 1933 年就有類似的酒，Bergeron 的版本是仿他的 Q.B. Cooler。兩款酒的材料不同，有人認為味道差很多，也有人認為相近。多數酒史作者採信 Bergeron 的說法，但爭議沒有定論。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "現在常見的 Mai Tai 以 Bergeron 的 1944 年版本為基礎：蘭姆酒、萊姆汁、[Orgeat](term:orgeat) 與橙皮香甜酒（多半是[庫拉索橙酒](term:curacao)）。名字據說來自大溪地語的 maitaʻi，意思是「好」。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "復興"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "1990 年代後期，Tiki 重新受到注意。1995 年，洛杉磯舉辦 Exoticon 大會。1998 年起，Jeff \"Beachbum\" Berry 開始出版 Tiki 酒譜書。2000 年，Sven Kirsten 出版 The Book of Tiki。2001 年，聖地牙哥開辦 Tiki Oasis。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Tiki 酒常見的做法有[搖盪](term:shaking)、用[果汁機](term:blender)[電動混合](term:blending)，以及用[碎冰](term:crushed-ice)搭配 [Swizzle](term:swizzling)。杯型上常用[提基杯](term:tiki-glass)。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "mai-tai",
+        "zombie",
+        "three-dots-and-a-dash",
+        "planters-punch",
+        "jungle-bird",
+        "dons-special-daiquiri"
+      ],
+      "relatedTerms": [
+        "tiki",
+        "orgeat",
+        "falernum",
+        "aged-rum",
+        "dark-rum",
+        "tiki-glass"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Tiki culture",
+          "url": "https://en.wikipedia.org/wiki/Tiki_culture",
+          "note": "核對 Donn Beach 1933 年好萊塢（Difford's 寫 1934）、Trader Vic's 改名年份各來源 1936 到 1938 不同、1949 年西雅圖分店、1995／1998／2000／2001 年復興事件；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Mai Tai",
+          "url": "https://en.wikipedia.org/wiki/Mai_Tai",
+          "note": "核對 Bergeron 1944 年與 Beach 1933 年的說法、Q.B. Cooler、現行配方材料、maitaʻi 詞源；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Trader Vic's",
+          "url": "https://en.wikipedia.org/wiki/Trader_Vic%27s",
+          "note": "核對 Hinky Dink's 與造訪 Don the Beachcomber 的年份差異；文字未使用"
+        },
+        {
+          "title": "Punch：Mapping the Mai Tai",
+          "url": "https://punchdrink.com/articles/mapping-mai-tai-tiki-cocktail/",
+          "note": "核對多數酒史作者採信 1944 年 Bergeron 版；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "history-revival",
+      "title": {
+        "zh-Hant": "雞尾酒復興：從 1980 年代到今天"
+      },
+      "category": "history",
+      "summary": {
+        "zh-Hant": "1980 年代起，一批酒保與酒吧把經典配方、精確量酒和史料研究帶回吧台；沒有單一起點，這裡列出常被提到的幾個。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "「雞尾酒復興」是對近四十年來酒吧重新重視經典配方、好材料與精確作法的稱呼。它沒有單一的起點，下面是常被提到的幾個人與地方。"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "Dick Bradsell：1980 年代倫敦酒吧圈的代表人物。Espresso Martini 與 Bramble 常被歸在他名下。"
+            },
+            {
+              "zh-Hant": "Dale DeGroff：1987 到 1999 年擔任紐約洛克斐勒中心 Rainbow Room 的首席酒保，重視經典配方與好材料，作法被許多酒吧仿效。2002 年出版 The Craft of the Cocktail，收錄 500 款配方。"
+            },
+            {
+              "zh-Hant": "Sasha Petraske：1999 年在紐約開設 Milk & Honey，2002 年開了倫敦分店。他的酒吧以堅持用[量酒器](term:jigger)量出每一杯著稱，也訂有一套顧客守則。他在 2015 年過世，當年 8 月 31 日晚上，各地酒吧用 Daiquiri 向他致意。"
+            },
+            {
+              "zh-Hant": "Pegu Club：2005 年在紐約 SoHo 開業，2020 年結束營業，常被視為帶動精緻調酒運動的酒吧之一。"
+            },
+            {
+              "zh-Hant": "David Wondrich：酒吧史學者，2007 年 11 月出版 Imbibe!，以 Jerry Thomas 1862 年那本酒譜書為出發點；2015 年出修訂版。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "與 IBA 清單的關係"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Espresso Martini 在 [IBA](term:iba) 清單裡屬於 [New Era](term:new-era) 分類。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "espresso-martini",
+        "bramble",
+        "pegu-club",
+        "daiquiri"
+      ],
+      "relatedTerms": [
+        "iba",
+        "new-era",
+        "jigger",
+        "speakeasy"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Dale DeGroff",
+          "url": "https://en.wikipedia.org/wiki/Dale_DeGroff",
+          "note": "核對 Rainbow Room 1987 到 1999 年、2002 年 The Craft of the Cocktail、500 款；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Sasha Petraske",
+          "url": "https://en.wikipedia.org/wiki/Sasha_Petraske",
+          "note": "核對 Milk & Honey 1999 年紐約、2002 年倫敦、量酒器、2015 年過世與 8 月 31 日致意；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Dick Bradsell",
+          "url": "https://en.wikipedia.org/wiki/Dick_Bradsell",
+          "note": "核對 Espresso Martini 與 Bramble 歸屬、1980 年代倫敦酒吧圈的評價；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Pegu Club",
+          "url": "https://en.wikipedia.org/wiki/Pegu_Club",
+          "note": "核對 2005 年開業、2020 年結束、SoHo；文字未使用"
+        },
+        {
+          "title": "Wikipedia：David Wondrich",
+          "url": "https://en.wikipedia.org/wiki/David_Wondrich",
+          "note": "核對 2007 年 11 月出版、2015 年修訂版、David Wondrich；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "spirit-gin",
+      "title": {
+        "zh-Hant": "琴酒：以杜松子為主角"
+      },
+      "category": "spirits",
+      "summary": {
+        "zh-Hant": "琴酒的定義、蒸餾與調和的差別、Old Tom 與倫敦干型，以及它在英國的歷史。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[琴酒](term:gin)是以[杜松子](term:juniper)為主要香氣的烈酒，通常再加上其他香料植物。歐盟規定杜松子必須是最明顯的風味，美國規定要有明確的杜松子風味。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "法規與分類"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "歐盟：琴酒酒精度至少 37.5%。美國：至少 40%（80 proof）。"
+            },
+            {
+              "zh-Hant": "蒸餾琴酒（distilled gin）是把香料植物放進酒裡重新蒸餾；調和琴酒（compound gin）是在中性酒精裡加入香料或精油，不經重新蒸餾。"
+            },
+            {
+              "zh-Hant": "[London Dry Gin](term:london-dry-gin) 在歐盟規定裡糖分上限是每公升 0.1 克，且不能添加色素。這個名稱說的是作法，與產地是不是倫敦無關。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "歷史上的幾個節點"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "杜松子風味的蒸餾酒，16 世紀的文獻已經在低地國家出現，也就是 [Genever](term:genever) 的前身。琴酒在 17 世紀初傳到英國。1688 到 1689 年的光榮革命、威廉三世即位之後，進口白蘭地的稅提高，琴酒更加普及。18 世紀上半葉，英國出現所謂的 Gin Craze，琴酒在倫敦大量流行。1751 年，Hogarth 發表版畫 Gin Lane，描繪琴酒氾濫的社會問題。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "18 世紀發展出較甜的 [Old Tom 琴酒](term:old-tom-gin)，常被加糖；20 世紀初之後逐漸少見。Plymouth 琴酒在 1793 年開始蒸餾。早期的 Tom Collins 配方用的就是 Old Tom。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "與通寧水的關係"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "常見的說法是，英國殖民地的人用琴酒掩蓋[奎寧](term:quinine)的苦味，因為奎寧當時是最主要的抗瘧藥物；奎寧溶在氣泡水裡就成了[通寧水](term:tonic-water)。現在的通寧水只含微量奎寧。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "dry-martini",
+        "negroni",
+        "gin-and-tonic",
+        "tom-collins",
+        "gin-fizz",
+        "martinez"
+      ],
+      "relatedTerms": [
+        "gin",
+        "london-dry-gin",
+        "genever",
+        "old-tom-gin",
+        "juniper",
+        "tonic-water",
+        "quinine"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Gin",
+          "url": "https://en.wikipedia.org/wiki/Gin",
+          "note": "核對歐盟 37.5%、美國 40%、London gin 糖分 0.1 g/L、1688 到 1689 年、1751 年 Gin Lane、Old Tom、Plymouth 1793 年、奎寧與通寧水；Gin Craze 只寫 18 世紀上半葉；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Tom Collins",
+          "url": "https://en.wikipedia.org/wiki/Tom_Collins",
+          "note": "核對早期 Tom Collins 配方使用 Old Tom 琴酒；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Gin Craze",
+          "url": "https://en.wikipedia.org/wiki/Gin_Craze",
+          "note": "核對 Gin Craze 屬 18 世紀上半葉；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "spirit-vodka",
+      "title": {
+        "zh-Hant": "伏特加：原料多、風味中性的基酒"
+      },
+      "category": "spirits",
+      "summary": {
+        "zh-Hant": "伏特加的原料與酒精度、起源地的爭議，以及 Moscow Mule 的由來。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[伏特加](term:vodka)可以用穀物、馬鈴薯、糖蜜、水果等發酵後蒸餾。常見的酒精度是 40%，歐盟規定至少 37.5%。美國的規定允許用或不用活性碳過濾。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "起源地說法不一"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "伏特加起源於波蘭還是俄羅斯，學者仍有爭論。波蘭的法院紀錄在 1405 年出現 wódka 一詞，但當時所指是否等同今日的伏特加，仍有疑問；俄羅斯方面也有更早的說法，出處薄弱。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "Moscow Mule"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Moscow Mule 的由來有兩個常見的版本。其一是 John G. Martin（取得 Smirnoff 的權利）與 Jack Morgan（Cock 'n' Bull 的老闆）在紐約的 Chatham 酒吧碰面，把伏特加與[薑汁啤酒](term:ginger-beer)調在一起。其二是 2007 年《華爾街日報》的說法，把功勞歸給 Cock 'n' Bull 的酒保 Wes Price。年份落在 1941 到 1946 年之間，年份與地點都沒有定論。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[銅杯](term:copper-mug)與 Moscow Mule 的連結，由來有幾種說法，沒有定論。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "風味伏特加"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "加入檸檬、香草等風味的伏特加很常見，例如[檸檬伏特加](term:citron-vodka)與[香草伏特加](term:vanilla-vodka)，酒譜裡會標明要用哪一種。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "moscow-mule",
+        "cosmopolitan",
+        "bloody-mary",
+        "screwdriver",
+        "vesper",
+        "espresso-martini"
+      ],
+      "relatedTerms": [
+        "vodka",
+        "citron-vodka",
+        "vanilla-vodka",
+        "copper-mug",
+        "ginger-beer"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Vodka",
+          "url": "https://en.wikipedia.org/wiki/Vodka",
+          "note": "核對原料、40%、歐盟 37.5%、1405 年波蘭紀錄、美國過濾規定；1386 年說法出處薄弱，未採用；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Moscow mule",
+          "url": "https://en.wikipedia.org/wiki/Moscow_mule",
+          "note": "僅作參考；人名與年份改以 Difford's 為準；文字未使用"
+        },
+        {
+          "title": "Difford's Guide：Moscow Mule",
+          "url": "https://www.diffordsguide.com/cocktails/recipe/1366/moscow-mule",
+          "note": "核對 1941 到 1946 年、Martin 取得 Smirnoff 權利、Martin 與 Morgan 在 Chatham 酒吧碰面的說法、Wes Price 與 2007 年華爾街日報說法、年份地點有爭議；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "spirit-rum",
+      "title": {
+        "zh-Hant": "蘭姆酒：糖蜜、甘蔗汁與熟成"
+      },
+      "category": "spirits",
+      "summary": {
+        "zh-Hant": "蘭姆酒的原料、各種分類、與皇家海軍的關係，以及壺式與連續式蒸餾的差別。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[蘭姆酒](term:rum)是把甘蔗製品發酵、蒸餾做成的酒。最常見的原料是製糖剩下的[糖蜜](term:molasses)；也有用現榨甘蔗汁的，例如法國系產區（如馬丁尼克）的 [Rhum agricole](term:rhum-agricole)。巴西的[卡沙夏](term:cachaca)也用現榨甘蔗汁，通常在法規上與蘭姆酒分開。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "常見的分類"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "蘭姆酒的分類沒有全球統一的標準，酒標用語各地不同。調酒常用的幾種："
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "[白蘭姆酒](term:white-rum)：顏色與風味較輕，常用在 Daiquiri、Mojito。"
+            },
+            {
+              "zh-Hant": "[金色蘭姆酒](term:gold-rum)：多半經過熟成，木桶給它顏色。"
+            },
+            {
+              "zh-Hant": "[深色蘭姆酒](term:dark-rum)：顏色深，常帶糖蜜或焦糖味，這個用語幾乎沒有規範。"
+            },
+            {
+              "zh-Hant": "[陳年蘭姆酒](term:aged-rum)：標示熟成年數，多半單喝或用在以酒為主的配方。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "歷史上的幾個節點"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "常見的說法是，蘭姆酒在 17 世紀的加勒比海甘蔗園誕生。已知最早的紀錄是 1651 年巴貝多的文件，描述一種用甘蔗蒸餾出來的烈酒。1655 年英國占領牙買加，皇家海軍從此以蘭姆酒取代法國白蘭地，當成水兵每日配給。約 1740 年，Edward Vernon 上將下令把配給的酒兌水，這種兌水的酒稱為 grog。皇家海軍在 1970 年 7 月 31 日取消這項每日配給。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "壺式與連續式"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[壺式蒸餾器](term:pot-still)一次蒸餾一批，保留較多香氣成分，酒體較厚重，英系蘭姆酒偏好用它。連續式蒸餾器效率高、酒體較輕，大多數蘭姆酒用它，西班牙系的蘭姆酒尤其如此。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "daiquiri",
+        "mojito",
+        "mai-tai",
+        "dark-n-stormy",
+        "planters-punch",
+        "caipirinha",
+        "jungle-bird"
+      ],
+      "relatedTerms": [
+        "rum",
+        "white-rum",
+        "gold-rum",
+        "dark-rum",
+        "aged-rum",
+        "rhum-agricole",
+        "cachaca",
+        "molasses",
+        "pot-still"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Rum",
+          "url": "https://en.wikipedia.org/wiki/Rum",
+          "note": "核對原料、rhum agricole、cachaça、分類、17 世紀加勒比海、1651 年巴貝多紀錄、1655 年牙買加、約 1740 年 Vernon 與 grog、1970 年 7 月 31 日取消配給、壺式與連續式；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "spirit-tequila-mezcal",
+      "title": {
+        "zh-Hant": "龍舌蘭酒與梅茲卡爾"
+      },
+      "category": "spirits",
+      "summary": {
+        "zh-Hant": "龍舌蘭酒的原料與標示、熟成等級，以及與梅茲卡爾的差別。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[龍舌蘭酒](term:tequila)只能用藍龍舌蘭（Agave tequilana Weber）製作，主要產區在哈利斯科州（Jalisco），包括同名的龍舌蘭鎮周圍與高地。產區也涵蓋瓜納華托、米卻肯、納亞里特與塔毛利帕斯的部分市鎮。龍舌蘭酒在 1974 年成為墨西哥第一個獲認定的原產地名稱，1978 年依里斯本協定在國際登記。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "100% 與 mixto"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "酒標寫「100% agave」的，全部糖分都來自藍龍舌蘭。沒有這個標示的是 mixto，只要求至少 51% 來自龍舌蘭，其餘可以是其他糖。調酒用哪一種，酒譜通常會寫明。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "熟成等級"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "Blanco（Plata）：未熟成，或熟成不到 2 個月。"
+            },
+            {
+              "zh-Hant": "Reposado：橡木桶中至少 2 個月、不到 1 年。"
+            },
+            {
+              "zh-Hant": "Añejo：小橡木桶中至少 1 年、不到 3 年。"
+            },
+            {
+              "zh-Hant": "Extra Añejo：橡木桶中至少 3 年。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "梅茲卡爾"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[梅茲卡爾](term:mezcal)是用任何一種龍舌蘭做的墨西哥烈酒，允許的品種超過 30 種，其中以 Espadín（Agave angustifolia）最常用。墨西哥約 90% 的梅茲卡爾來自瓦哈卡（Oaxaca）。龍舌蘭心（piña）常在地下窯爐以熱石烘烤約三天，煙燻味主要來自這個步驟。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "與龍舌蘭酒相比，梅茲卡爾的原料品種更多，傳統上由小型酒廠手工製作；龍舌蘭酒則多半是工業化生產。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "margarita",
+        "paloma",
+        "tequila-sunrise",
+        "tommys-margarita",
+        "naked-and-famous"
+      ],
+      "relatedTerms": [
+        "tequila",
+        "mezcal",
+        "agave"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Tequila",
+          "url": "https://en.wikipedia.org/wiki/Tequila",
+          "note": "核對藍龍舌蘭、100% agave 與 mixto 51%、四種熟成等級的月數與年數、產區、1974 年原產地名稱與 1978 年里斯本協定；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Mezcal",
+          "url": "https://en.wikipedia.org/wiki/Mezcal",
+          "note": "核對任何龍舌蘭、Espadín、瓦哈卡約 90%、地下窯烘烤約三天、與龍舌蘭酒的差異；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "spirit-whisky",
+      "title": {
+        "zh-Hant": "威士忌：穀物、橡木桶與產地規定"
+      },
+      "category": "spirits",
+      "summary": {
+        "zh-Hant": "各種威士忌的原料與法規差異，包括蘇格蘭、波本、裸麥、愛爾蘭與日本，以及拼字。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[威士忌](term:whisky)是用發酵的穀物醪液蒸餾、通常在橡木桶中熟成的酒。穀物常見的有大麥、玉米、裸麥與小麥，大麥可以先發芽。蘇格蘭、愛爾蘭與加拿大要求至少熟成 3 年；美國的威士忌沒有一般的最低年限，只有標示 straight 的才要求至少 2 年。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "拼字"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "愛爾蘭與美國多半寫 whiskey，蘇格蘭、加拿大與日本寫 whisky；也有美國品牌在酒標用 whisky。酒譜中的酒款，依各自常見的寫法標示。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "幾個重要的類型"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "[蘇格蘭威士忌](term:scotch-whisky)：必須在蘇格蘭蒸餾，並在橡木桶中熟成至少 3 年。[艾雷島單一麥芽威士忌](term:islay-single-malt)是其中以泥煤風味著名的一類。"
+            },
+            {
+              "zh-Hant": "[波本威士忌](term:bourbon)：醪液至少 51% 是玉米，並在全新的燒烤橡木桶中熟成。"
+            },
+            {
+              "zh-Hant": "[裸麥威士忌](term:rye-whiskey)：醪液至少 51% 是裸麥。"
+            },
+            {
+              "zh-Hant": "[愛爾蘭威士忌](term:irish-whiskey)：通常蒸餾三次，至少熟成 3 年，大多使用未經泥煤燻烤的麥芽。"
+            },
+            {
+              "zh-Hant": "日本威士忌：日本沒有法律定義，業界組織自 2021 年起訂有標示標準，2024 年全面適用。"
+            }
+          ]
+        }
+      ],
+      "relatedRecipes": [
+        "old-fashioned",
+        "manhattan",
+        "whiskey-sour",
+        "rob-roy",
+        "rusty-nail",
+        "mint-julep",
+        "penicillin",
+        "whisky-highball"
+      ],
+      "relatedTerms": [
+        "whisky",
+        "scotch-whisky",
+        "bourbon",
+        "rye-whiskey",
+        "irish-whiskey",
+        "islay-single-malt"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Whisky",
+          "url": "https://en.wikipedia.org/wiki/Whisky",
+          "note": "核對穀物、橡木桶、拼字、蘇格蘭 3 年、波本 51% 玉米與全新燒烤橡木桶、裸麥 51%、愛爾蘭三次蒸餾與 3 年、日本 2021 年起業界標準；美國 straight 2 年見 27 CFR 5.143；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "spirit-brandy",
+      "title": {
+        "zh-Hant": "白蘭地：從葡萄酒蒸餾而來"
+      },
+      "category": "spirits",
+      "summary": {
+        "zh-Hant": "白蘭地的定義、干邑與 Armagnac 的差別、年份標示，以及卡爾瓦多斯、皮斯可等近親。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[白蘭地](term:brandy)是把葡萄酒蒸餾後做成的酒，酒精度多半在 35% 到 60% 之間。廣義上，用果渣或其他水果蒸餾的烈酒也算在內，這類酒通稱 eau de vie。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "干邑與 Armagnac"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "[干邑](term:cognac)：產自法國干邑地區，用壺式蒸餾器蒸餾兩次。在歐盟，「Cognac」是受保護的名稱。"
+            },
+            {
+              "zh-Hant": "[Armagnac](term:armagnac)：產自法國西南部，傳統上用連續式的銅製蒸餾器蒸餾一次，也允許用壺式蒸餾器蒸餾兩次，再以橡木桶熟成。它的歷史很早，有資料指向 14 世紀，確切年份各來源不同。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "干邑的年份標示"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "VS（三星）：最年輕的原酒至少在桶中熟成 2 年。"
+            },
+            {
+              "zh-Hant": "VSOP：最年輕的原酒至少 4 年。"
+            },
+            {
+              "zh-Hant": "XO：最年輕的原酒至少 10 年，這項規定在 2018 年 4 月生效。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "近親"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "[卡爾瓦多斯](term:calvados)：諾曼第的蘋果白蘭地，用蘋果酒（部分用梨）蒸餾而成。"
+            },
+            {
+              "zh-Hant": "[皮斯可](term:pisco)：秘魯與智利的葡萄白蘭地。"
+            },
+            {
+              "zh-Hant": "[Grappa](term:grappa)：義大利北部以葡萄渣蒸餾的白蘭地，多半無色。"
+            },
+            {
+              "zh-Hant": "[蘋果傑克](term:applejack)：美國的蘋果烈酒，傳統上把蘋果酒冷凍濃縮酒精而成。"
+            }
+          ]
+        }
+      ],
+      "relatedRecipes": [
+        "sidecar",
+        "stinger",
+        "brandy-crusta",
+        "pisco-sour",
+        "french-connection",
+        "horses-neck"
+      ],
+      "relatedTerms": [
+        "brandy",
+        "cognac",
+        "armagnac",
+        "calvados",
+        "pisco",
+        "grappa",
+        "applejack"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Brandy",
+          "url": "https://en.wikipedia.org/wiki/Brandy",
+          "note": "核對 35 到 60%、果渣與水果蒸餾酒、干邑雙重蒸餾、VS 2 年／VSOP 4 年／XO 10 年（2018 年 4 月）、雅馬邑產區與蒸餾、Grappa；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Calvados (brandy)",
+          "url": "https://en.wikipedia.org/wiki/Calvados_(brandy)",
+          "note": "核對諾曼第蘋果白蘭地、蘋果酒與梨；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Pisco",
+          "url": "https://en.wikipedia.org/wiki/Pisco",
+          "note": "核對秘魯與智利葡萄白蘭地；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Applejack (drink)",
+          "url": "https://en.wikipedia.org/wiki/Applejack_(drink)",
+          "note": "核對美國蘋果烈酒、冷凍濃縮；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "family-sour",
+      "title": {
+        "zh-Hant": "酸酒家族：烈酒、柑橘與糖"
+      },
+      "category": "families",
+      "summary": {
+        "zh-Hant": "Sour 的結構、1862 年的最早記載，以及 Daiquiri、Whiskey Sour 等後代。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[酸酒](term:sour-family)（Sour）的結構是三樣東西：烈酒、檸檬或萊姆汁、甜味材料（[糖漿](term:simple-syrup)或 [Orgeat](term:orgeat) 之類）。Jerry Thomas 在 1862 年的 How to Mix Drinks 就描述了這個家族。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "同一個骨架的變化"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "Daiquiri 是用蘭姆酒做的 sour。"
+            },
+            {
+              "zh-Hant": "Whiskey Sour 把基酒換成威士忌；加[蛋白](term:egg-white)的版本常被稱為 Boston Sour。"
+            },
+            {
+              "zh-Hant": "加入汽水的變化，成了費士（Fizz）；再加冰與長杯，則接近 Collins。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "比例的起點"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Difford's Guide 引用的古典比例，是酸：甜：烈 = 3:4:8。以波本為例，就是 60 毫升酒、22.5 毫升檸檬汁、30 毫升糖漿。Difford's 的作者使用 2 份糖對 1 份水的濃糖漿，認為等量的糖漿會讓這個比例太甜。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "IBA 的 Daiquiri 則是 60 毫升蘭姆酒、20 毫升萊姆汁、2 吧匙細砂糖。兩種寫法都是合理的起點，實際做的時候，先照一種做，再一次調一個數字。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "whiskey-sour",
+        "daiquiri",
+        "margarita",
+        "sidecar",
+        "gimlet",
+        "pisco-sour",
+        "bees-knees"
+      ],
+      "relatedTerms": [
+        "sour-family",
+        "simple-syrup",
+        "rich-syrup",
+        "egg-white",
+        "lemon-juice",
+        "lime-juice",
+        "fizz-family"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Sour (cocktail)",
+          "url": "https://en.wikipedia.org/wiki/Sour_(cocktail)",
+          "note": "核對 sour 結構、1862 年 Jerry Thomas、蛋白版本稱 Boston Sour、Daiquiri 為蘭姆 sour；文字未使用"
+        },
+        {
+          "title": "Difford's Guide：Sour cocktails",
+          "url": "https://www.diffordsguide.com/g/1133/sour-co%2Acktails/ingredients",
+          "note": "核對 3:4:8 比例、60／22.5／30 ml 範例、2:1 濃糖漿 65 Brix、等量糖漿過甜；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "family-fizz-collins-highball",
+      "title": {
+        "zh-Hant": "長飲家族：費士、Collins 與 Highball"
+      },
+      "category": "families",
+      "summary": {
+        "zh-Hant": "三種加了氣泡水的長飲有什麼差別，以及 Ramos Gin Fizz、Tom Collins 的幾個年代。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "三者都用氣泡水拉長，差別在於是否有柑橘與糖、以及用什麼杯子。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "費士"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[費士](term:fizz-family)（Fizz）是 sour 的變化：烈酒、檸檬或萊姆汁與糖，搖盪後倒入杯中，再補[蘇打水](term:soda-water)。琴酒是最常見的基酒。加蛋白的版本稱為 Silver Fizz。Ramos Gin Fizz 加了蛋白、鮮奶油與[橙花水](term:orange-flower-water)；據記載，它是 Henry C. Ramos 在 1888 年於紐奧良 Gravier 街的 Imperial Cabinet Saloon 創造的，原本叫 New Orleans Fizz。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "Collins"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[Collins](term:collins-family) 是琴酒、檸檬汁、糖與蘇打水，放在高杯中。名字的由來有一個常被提到的說法：1874 年美國流行過一個惡作劇，人們互相問「你看到 Tom Collins 了嗎？」，有些歷史學者認為這是酒名的來源，沒有定論。已知較早的 Tom Collins 記載是 1882 年 Harry Johnson 的書，用的是 Old Tom 琴酒；也有更早的說法，但沒有被證實。John Collins 這個名稱更早，1860 年代就有，有人說名字來自倫敦的一位領班。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "Highball"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[Highball](term:highball-family) 的做法很單純：[高球杯](term:highball-glass)裡放冰，倒入烈酒，再補上比烈酒多的氣泡飲料，攪一下就完成。最常見的是威士忌加蘇打水，薑汁汽水也常拿來搭配。名字的由來說法很多，都沒有定論。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "gin-fizz",
+        "ramos-fizz",
+        "tom-collins",
+        "john-collins",
+        "whisky-highball",
+        "gin-rickey",
+        "moscow-mule"
+      ],
+      "relatedTerms": [
+        "fizz-family",
+        "collins-family",
+        "highball-family",
+        "soda-water",
+        "highball-glass",
+        "collins-glass"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Fizz (cocktail)",
+          "url": "https://en.wikipedia.org/wiki/Fizz_(cocktail)",
+          "note": "核對 fizz 定義、Silver Fizz、Ramos Gin Fizz 1888 年 Henry C. Ramos 與 Imperial Cabinet Saloon 與 Gravier 街、原名 New Orleans fizz；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Tom Collins",
+          "url": "https://en.wikipedia.org/wiki/Tom_Collins",
+          "note": "核對 1874 年惡作劇、1882 年 Harry Johnson 配方與 Old Tom、John Collins 1860 年代、倫敦領班說法；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Highball (cocktail)",
+          "url": "https://en.wikipedia.org/wiki/Highball_(cocktail)",
+          "note": "核對定義與「詞源說法很多」；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "family-spirit-forward",
+      "title": {
+        "zh-Hant": "以酒為主的家族：Old Fashioned、Manhattan 與 Martini"
+      },
+      "category": "families",
+      "summary": {
+        "zh-Hant": "三款幾乎只有酒、糖或香艾酒、苦精的酒，各自的名稱由來與配方年代。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "這一族的共通點是材料少、不加果汁，酒款的風味主要來自基酒本身。多半用[攪拌](term:stirring)完成，Old Fashioned 則是直接在杯中做。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "Old Fashioned"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "基本作法是糖、[苦精](term:bitters)、水與威士忌，和 1806 年那個 cocktail 的定義幾乎相同。「old-fashioned」這個詞在 1880 年的《Chicago Daily Tribune》出現，當時的客人是為了跟日益複雜的 cocktail 區隔，要求更簡單、像早期的版本。已知最早以這個名稱出版的配方，是 Theodore Proulx 在 1888 年的書。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "另一個常見的說法是它出自肯塔基州路易維爾的 Pendennis Club，由酒廠主 James E. Pepper 帶到紐約。這個說法來自 1930 年代的 Albert Stevens Crockett，歷史學者並不採信，因為更早已有書面紀錄。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "Manhattan"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Manhattan 是威士忌、[甜香艾酒](term:sweet-vermouth)與苦精。常見的說法是它於 1870 年代中期在紐約 Manhattan Club 創造，為了 Jennie Jerome 主辦、向 Samuel J. Tilden 致敬的宴會。這個故事有人指出時間對不上：Difford's 記載宴會在 1874 年 12 月 29 日，當時 Jennie Jerome 人在英國，Winston Churchill 在 11 月底才剛出生；Manhattan Club 也要到 1899 年才搬進 Jerome 家的舊宅。另一個說法把它放在 1860 年代，由百老匯一位姓 Black 的酒保創造。較早的書面配方見於 1884 年，包括 Charlie Paul 與 O.H. Byron 的書。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "把甜香艾酒換成各半的甜、不甜，稱為 Perfect Manhattan；把裸麥威士忌換成蘇格蘭威士忌，就是 Rob Roy。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "Martini"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Martini 是琴酒與[不甜香艾酒](term:dry-vermouth)，以橄欖或檸檬皮裝飾。名字的來源不明：有人認為與義大利的 Martini 香艾酒品牌有關；另一個說法是 1860 年代初在舊金山 Occidental Hotel 供應的 Martinez；加州 Martinez 市的居民則認為是當地的酒保創造的。1911 或 1912 年，Knickerbocker Hotel 的一位酒保被說是最早做出 Dry Martini 的人，這同樣只是說法。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "書面紀錄比較清楚：1887 年 Jerry Thomas 的酒保指南有 Martinez，用 Old Tom 琴酒、甜香艾酒、瑪拉斯奇諾與苦精；1888 年 Harry Johnson 的書列出琴酒與香艾酒各半的 Martini Cocktail；1907 年 William Boothby 的書有一款歸在洛杉磯 Charlie Shaw 名下的 Dry Martini 配方。起初琴酒與香艾酒的比例接近各半；後來不甜香艾酒與 London Dry 琴酒傳入，比例逐漸變乾，各年代的具體數字說法不一。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "old-fashioned",
+        "manhattan",
+        "dry-martini",
+        "martinez",
+        "rob-roy",
+        "gibson",
+        "vesper"
+      ],
+      "relatedTerms": [
+        "bitters",
+        "stirring",
+        "sweet-vermouth",
+        "dry-vermouth",
+        "old-tom-gin"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Old fashioned (cocktail)",
+          "url": "https://en.wikipedia.org/wiki/Old_fashioned_(cocktail)",
+          "note": "核對 1806 年定義、1880 年 Chicago Daily Tribune、1888 年 Proulx、Pendennis Club 與 Crockett 說法及歷史學者反駁；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Manhattan (cocktail)",
+          "url": "https://en.wikipedia.org/wiki/Manhattan_(cocktail)",
+          "note": "核對 1870 年代中期 Manhattan Club 說法、1860 年代酒保 Black 說法、1884 年 Charlie Paul 與 O.H. Byron、Perfect Manhattan、Rob Roy；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Martini (cocktail)",
+          "url": "https://en.wikipedia.org/wiki/Martini_(cocktail)",
+          "note": "核對名稱說法、1860 年代初 Occidental Hotel、1911／1912 年 Knickerbocker、1887 年 Thomas、1888 年 Harry Johnson、1907 年 Boothby 與 Charlie Shaw；比例年代未採用；文字未使用"
+        },
+        {
+          "title": "Difford's Guide：Manhattan cocktail history",
+          "url": "https://www.diffordsguide.com/g/1221/manhattan-cocktail/history",
+          "note": "核對宴會 1874 年 12 月 29 日、Jennie Jerome 人在英國、Winston 11 月 30 日出生、Manhattan Club 1899 年才遷入 Jerome 舊宅；文字未使用"
+        },
+        {
+          "title": "Difford's Guide：Martini",
+          "url": "https://www.diffordsguide.com/g/1121/martini",
+          "note": "核對比例逐漸變乾、早期配方（Boothby 1891、Newman 1904）；未給比例年代，文中不寫；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "craft-ice",
+      "title": {
+        "zh-Hant": "冰塊：從冰窖到吧台"
+      },
+      "category": "craft",
+      "summary": {
+        "zh-Hant": "冰塊進入酒吧的歷史，以及冰在搖盪、攪拌與直調裡扮演的兩個角色：降溫與稀釋。"
+      },
+      "body": [
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "冰的歷史"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "1806 年，新英格蘭的商人 Frederic Tudor 第一次把一船天然冰運到馬丁尼克，因為當地沒有儲冰的地方，冰很快融光。1810 年前後，他在哈瓦那建了冰窖，生意才站穩。1825 年，他與 Nathaniel Wyeth 合作，用馬拉的切冰機切出規格一致的冰塊，成本大幅下降。1834 年，Jacob Perkins 取得蒸氣壓縮式製冷機專利，這是後來人造冰的基礎。1914 年，美國人造冰的產量超過天然冰。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "19 世紀，Sherry Cobbler 與 Mint Julep 這類酒開始用碎冰。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "冰在酒裡做兩件事"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "降溫：冰把酒的溫度壓低，酒才喝起來清爽。"
+            },
+            {
+              "zh-Hant": "稀釋：冰融化的水會留在酒裡，是配方的一部分。[搖盪](term:shaking)與[攪拌](term:stirring)都靠這一點；酒譜給的搖盪秒數與攪拌圈數，就是在控制融化的量。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "幾個做法"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "每次搖盪或攪拌都用新的冰，不要用搖過的冰再做下一杯。"
+            },
+            {
+              "zh-Hant": "直調的酒（例如 [Highball](term:highball-family)）冰塊放滿杯，融化比較慢。"
+            },
+            {
+              "zh-Hant": "[碎冰](term:crushed-ice)表面積大，降溫快、融化也快，常用在 Julep 與 Swizzle。"
+            },
+            {
+              "zh-Hant": "杯子先[冰杯](term:chilling-glass)，酒才不會一倒進去就升溫。"
+            }
+          ]
+        }
+      ],
+      "relatedRecipes": [
+        "mint-julep",
+        "sherry-cobbler",
+        "old-fashioned",
+        "daiquiri"
+      ],
+      "relatedTerms": [
+        "shaking",
+        "stirring",
+        "crushed-ice",
+        "cracked-ice",
+        "chilling-glass",
+        "dilution"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Ice trade",
+          "url": "https://en.wikipedia.org/wiki/Ice_trade",
+          "note": "核對 Tudor 1806 年馬丁尼克、約 1810 年哈瓦那、1825 年 Wyeth、1834 年 Jacob Perkins、1914 年人造冰超過天然冰、Sherry Cobbler 與 Mint Julep 用碎冰；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "craft-garnish",
+      "title": {
+        "zh-Hant": "裝飾：杯子裡最後一個動作"
+      },
+      "category": "craft",
+      "summary": {
+        "zh-Hant": "裝飾有哪幾種、各自的作用，以及擠出皮油這個動作。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[裝飾](term:garnish)有兩種：一種是酒譜的一部分，沒有它味道就不完整；另一種只是讓酒看起來更完整。Martini 的橄欖、Manhattan 的櫻桃屬於前者。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "常見的幾種"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "皮（Twist）：柑橘皮，檸檬、柳橙、萊姆都有。"
+            },
+            {
+              "zh-Hant": "[橄欖](term:green-olive)：Martini 最常見的裝飾。"
+            },
+            {
+              "zh-Hant": "[雞尾酒櫻桃](term:cocktail-cherry)：Manhattan 等酒款使用。"
+            },
+            {
+              "zh-Hant": "果角與果片：檸檬、萊姆、柳橙、鳳梨都常見。"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "皮油"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[噴皮油](term:expressing-peel)是把柑橘皮對著酒面擠壓，讓皮上的油噴到酒的表面。有這個動作的酒款，酒譜會寫在最後一步，再決定皮要不要丟進杯裡。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "年代"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "最早有橙片的 Old Fashioned 配方見於 1905 年；多數說法認為，加橙片與櫻桃的做法在 1930 年前後、禁酒令結束後才普及。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "dry-martini",
+        "manhattan",
+        "old-fashioned",
+        "gibson",
+        "moscow-mule"
+      ],
+      "relatedTerms": [
+        "garnish",
+        "expressing-peel",
+        "green-olive",
+        "cocktail-cherry",
+        "orange-peel",
+        "lemon-peel"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Cocktail garnish",
+          "url": "https://en.wikipedia.org/wiki/Cocktail_garnish",
+          "note": "核對裝飾的目的、Martini 橄欖與 Manhattan 櫻桃、twist／olive／cherry／wedge；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Old fashioned (cocktail)",
+          "url": "https://en.wikipedia.org/wiki/Old_fashioned_(cocktail)",
+          "note": "核對 1905 年橙片配方、1930 年前後的裝飾改動；文字未使用"
+        }
+      ]
+    },
+    {
+      "id": "craft-balance",
+      "title": {
+        "zh-Hant": "甜酸平衡：酸、甜、烈與水"
+      },
+      "category": "craft",
+      "summary": {
+        "zh-Hant": "一杯酒的味道由酒、酸、甜與稀釋決定；以 sour 的比例為例，說明怎麼調整。"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "多數搖盪的酒，可以拆成四個部分：烈酒、酸（檸檬或萊姆汁）、甜（糖漿或香甜酒）與冰融化的水。調酒師說的「平衡」，是這四者互相不搶味。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "一個起點"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "Difford's Guide 的古典 sour 比例是酸：甜：烈 = 3:4:8，也就是 60 毫升酒、22.5 毫升檸檬汁、30 毫升 2:1 的[濃糖漿](term:rich-syrup)。Difford's 的作者認為把 1:1 的[糖漿](term:simple-syrup)套進這個比例會太甜，所以用濃糖漿。IBA 的 Daiquiri 則是 60 毫升蘭姆酒、20 毫升萊姆汁與 2 吧匙細砂糖。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "調整的方法"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "zh-Hant": "一次只改一個數字，每次 5 毫升以內；改完再做一杯比較。"
+            },
+            {
+              "zh-Hant": "太酸：先加 5 毫升糖漿，或減少 5 毫升柑橘汁。"
+            },
+            {
+              "zh-Hant": "太甜：減少糖漿，或多加一點柑橘汁。"
+            },
+            {
+              "zh-Hant": "柑橘汁現榨：放久的果汁酸味和香氣都會變。"
+            },
+            {
+              "zh-Hant": "水量也是平衡的一部分：搖盪時間太短，酒會偏烈。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "香甜酒本身有糖。配方裡有[橙皮香甜酒](term:triple-sec)或其他香甜酒時，糖漿的量通常要減少。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "whiskey-sour",
+        "daiquiri",
+        "margarita",
+        "gimlet",
+        "bees-knees",
+        "sidecar"
+      ],
+      "relatedTerms": [
+        "sour-family",
+        "rich-syrup",
+        "simple-syrup",
+        "lime-juice",
+        "lemon-juice",
+        "dilution",
+        "triple-sec"
+      ],
+      "sources": [
+        {
+          "title": "Difford's Guide：Sour cocktails",
+          "url": "https://www.diffordsguide.com/g/1133/sour-co%2Acktails/ingredients",
+          "note": "核對 3:4:8、60／22.5／30 ml、2:1 濃糖漿、等量糖漿過甜；文字未使用"
+        },
+        {
+          "title": "IBA 官網：Daiquiri",
+          "url": "https://iba-world.com/iba-cocktail/daiquiri/",
+          "note": "核對 60 ml 蘭姆酒、20 ml 萊姆汁、2 吧匙細砂糖"
+        }
+      ]
+    },
+    {
+      "id": "craft-modifiers",
+      "title": {
+        "zh-Hant": "配角：香甜酒、苦精、加烈酒與香艾酒"
+      },
+      "category": "craft",
+      "summary": {
+        "zh-Hant": "調酒裡用量少、卻決定風味的幾類材料，以及它們的規定與歷史。"
+      },
+      "body": [
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "香甜酒"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[香甜酒](term:liqueur)（常稱香甜酒）是烈酒加上糖與各種風味材料。歐盟規定酒精度至少 15%，多數每公升至少含 100 克糖。美國的定義是加入的風味與甜味材料至少占重量 2.5%。常見的酒精度在 15% 到 30%。許多香甜酒源自草藥配方，法國 13 世紀就有僧侶製作；Chartreuse 由法國的加爾都西會修士製作。依修道院官網，1737 年修士要求把手稿移到 Grande Chartreuse，1764 年 Elixir 的製法被寫成新的手稿，Green Chartreuse 這個名稱則是 1840 年才定下。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "苦精"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[苦精](term:bitters)是用香料植物萃取的苦味液體，調酒用量以[抖振](term:dash)計。[安格仕苦精](term:angostura-bitters)源自委內瑞拉的 Angostura 鎮（今 Ciudad Bolívar），由德國軍醫 Johann Gottlieb Benjamin Siegert 配製，最初是當成藥用的 tonic，用來緩解腸胃不適；1824 年開始販售，1830 年設立蒸餾廠；1875 年，Siegert 的兒子把工廠遷到千里達的西班牙港。[裴喬氏苦精](term:peychauds-bitters)是紐奧良的藥劑師 Antoine Amédée Peychaud 配製的；[柑橘苦精](term:orange-bitters)則以苦橙皮為主要原料。"
+          }
+        },
+        {
+          "type": "heading",
+          "text": {
+            "zh-Hant": "加烈酒與香艾酒"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[加烈酒](term:fortified-wine)是加了蒸餾酒（通常是白蘭地）的葡萄酒，酒精度約 20%。雪莉酒產自西班牙 Jerez，發酵完才加烈，所以起初是乾的；波特酒產自葡萄牙杜羅河谷，發酵到一半就加烈，所以保留甜味。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "[香艾酒](term:vermouth)是加了香料植物的加烈葡萄酒。1786 年，Antonio Benedetto Carpano 在杜林推出第一款甜香艾酒。1800 年到 1813 年之間，Joseph Noilly 在法國做出第一款淡色不甜的香艾酒，1813 年成立 Noilly Prat。Dolin 自 1815 年在法國 Chambéry 製作香艾酒。"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "zh-Hant": "香艾酒是葡萄酒的一種，開封後會變質。開瓶後放冰箱冷藏，約 1 到 3 個月內用完。"
+          }
+        }
+      ],
+      "relatedRecipes": [
+        "negroni",
+        "manhattan",
+        "dry-martini",
+        "sazerac",
+        "vieux-carre",
+        "boulevardier"
+      ],
+      "relatedTerms": [
+        "liqueur",
+        "bitters",
+        "fortified-wine",
+        "vermouth",
+        "sweet-vermouth",
+        "dry-vermouth",
+        "angostura-bitters",
+        "peychauds-bitters",
+        "orange-bitters",
+        "green-chartreuse",
+        "tawny-port",
+        "amontillado-sherry"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Liqueur",
+          "url": "https://en.wikipedia.org/wiki/Liqueur",
+          "note": "核對歐盟 15% 與每公升 100 克糖、美國 2.5%、15 到 30%、13 世紀法國僧侶；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Angostura bitters",
+          "url": "https://en.wikipedia.org/wiki/Angostura_bitters",
+          "note": "核對 1824 年開始販售、1830 年設蒸餾廠、1875 年遷西班牙港、Siegert；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Bitters",
+          "url": "https://en.wikipedia.org/wiki/Bitters",
+          "note": "核對苦精定義、Peychaud 與 Antoine Amédée Peychaud、橙皮；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Fortified wine",
+          "url": "https://en.wikipedia.org/wiki/Fortified_wine",
+          "note": "核對加烈定義、約 20%、雪莉發酵後加烈、波特發酵中加烈；文字未使用"
+        },
+        {
+          "title": "Wikipedia：Vermouth",
+          "url": "https://en.wikipedia.org/wiki/Vermouth",
+          "note": "核對 1786 年 Carpano、Noilly 與 1813 年 Noilly Prat、Dolin 1815 年、開封後冷藏 1 到 3 個月；文字未使用"
+        },
+        {
+          "title": "Chartreuse 修道院官網：History of the Chartreuse liqueurs",
+          "url": "https://www.chartreuse.fr/en/histoire/history-of-the-chartreuse-liqueurs/",
+          "note": "核對 1737、1764、1840 年的時間軸；文字未使用"
+        }
+      ]
+    }
+  ]
+}
