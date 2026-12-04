@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 21,
+  "contentVersion": 22,
   "venues": [
     {
       "id": "bar-mood-taipei",
@@ -2259,18 +2259,29 @@
         "walkMeters": 440
       },
       "tagline": {
-        "zh-Hant": "位於台北市中山區的酒吧"
+        "zh-Hant": "位於中山意舍酒店地下一樓的復古風酒吧，調酒融入台灣元素，週五、週六晚間有 DJ"
       },
       "checkedOn": "2026-11-22",
       "sources": [
         {
           "title": "胖樺食記／痞客邦（2017-11-26）",
-          "url": "https://themostugly.pixnet.net/blog/posts/12219397869"
+          "url": "https://themostugly.pixnet.net/blog/posts/12219397869",
+          "note": "2017 實訪，核對地下室、復古氛圍"
         },
         {
           "title": "Google 地圖：MUD Bar",
           "url": "https://www.google.com/maps/search/?api=1&query=MUD%20Bar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B557-1%E8%99%9F",
           "note": "2026-11-22 讀取；4.5(853)；營業中(台北中山意舍酒店內)；地址一致；3個月前"
+        },
+        {
+          "title": "官方：amba 台北中山意舍酒店 MUD 頁",
+          "url": "https://www.amba-hotels.com/en/zhongshan/dining/mud",
+          "note": "核對 B1、復古裝潢、台灣元素調酒、週五六 DJ"
+        },
+        {
+          "title": "官方：amba 中山意舍 MUD Bar 調酒優惠頁",
+          "url": "https://www.amba-hotels.com/en/zhongshan/offers/content/beautiful-mud-bar-cocktails-at-buttermilk-restaurant",
+          "note": "核對在地食材與自製苦精、糖漿（2021 年頁面）"
         }
       ],
       "links": {}
@@ -6002,7 +6013,7 @@
         "zh-Hant": "嘉義市東區民權路330-1號"
       },
       "tagline": {
-        "zh-Hant": "位於嘉義市東區民權路的酒吧"
+        "zh-Hant": "店名取自樂段之間的「過門」，供應原創調酒的小酒吧"
       },
       "checkedOn": "2026-11-20",
       "sources": [
@@ -6020,6 +6031,16 @@
           "title": "Google 地圖：Bar SKITZ 過門",
           "url": "https://www.google.com/maps/place/Bar+SKITZ+%E9%81%8E%E9%96%80/@23.4824267,120.4499307,17z/data=!3m1!4b1!4m6!3m5!1s0x346e95810acaeda7:0xce79ef71163f362e!8m2!3d23.4824267!4d120.4499307!16s%2Fg%2F11h1j2k2fl",
           "note": "2026-11-20 讀取；評論時間含「1 個月前（約 2026-10）」；未標停業；地址 600嘉義市東區中央里民權路330-1號"
+        },
+        {
+          "title": "部落客實訪：Leo Huang（forgottendreams）",
+          "url": "https://forgottendreamsweb.wordpress.com/2021/02/10/bar-skitz-%E9%81%8E%E9%96%80-%E5%85%A7%E5%9C%A8%E8%88%87%E5%A4%96%E5%9C%A8%E5%90%8C%E6%A8%A3%E5%84%AA%E9%9B%85%E7%9A%84%E8%B3%AA%E6%84%9F%E9%85%92%E5%90%A7-%E9%85%92%E5%90%A7%E6%8E%A8%E8%96%A6/",
+          "note": "2021 實訪，核對店名「過門」由來、原創調酒"
+        },
+        {
+          "title": "部落客：瑪格。圖寫生活",
+          "url": "https://margaret.tw/20240809-2/",
+          "note": "2025 回訪，核對店名源自過場音樂 SKIT、創意調酒"
         }
       ],
       "links": {}
@@ -6192,7 +6213,7 @@
         "zh-Hant": "屏東縣內埔鄉東片村科大北路157之1號"
       },
       "tagline": {
-        "zh-Hant": "位於屏東縣內埔鄉的酒吧"
+        "zh-Hant": "內埔科大北路的深夜調酒吧，室內禁菸，戶外設有吸菸座位"
       },
       "links": {},
       "checkedOn": "2026-11-22",
@@ -6201,6 +6222,11 @@
           "title": "官方 Threads @bar.hygge（最新貼文 2026-09-01）",
           "url": "https://www.threads.com/@bar.hygge",
           "note": "2026-11-22 讀取；未找到個人實訪文"
+        },
+        {
+          "title": "官方 Instagram",
+          "url": "https://www.instagram.com/bar.hygge/",
+          "note": "簡介：室內禁菸、室外設有吸菸座位"
         }
       ]
     },
@@ -6224,7 +6250,7 @@
         "zh-Hant": "嘉義市東區成仁街82號"
       },
       "tagline": {
-        "zh-Hant": "位於嘉義市東區的酒吧"
+        "zh-Hant": "前身是 70 年藤椅家具店的老屋酒吧，供應經典與創意調酒，對寵物友善"
       },
       "links": {},
       "checkedOn": "2026-11-22",
@@ -6232,12 +6258,22 @@
         {
           "title": "痞客邦 peihsuan0729（2023-04-27）",
           "url": "https://peihsuan0729.pixnet.net/blog/posts/9570610268",
-          "note": "作者記不清點了什麼"
+          "note": "2022 實訪，核對 70 年以上藤椅店老屋、經典與特調"
         },
         {
           "title": "鏡週刊（2024-03-14，媒體補充，不計入實訪）",
           "url": "https://www.mirrormedia.mg/story/20240314wine001",
-          "note": "只佐證酒款與地址"
+          "note": "核對前身為 70 年老藤具店"
+        },
+        {
+          "title": "官方 Instagram",
+          "url": "https://www.instagram.com/doujiou_bar/",
+          "note": "簡介：寵物極度友善、室內禁菸"
+        },
+        {
+          "title": "島內散步 Walk in Taiwan：二通圈故事（採訪）",
+          "url": "https://walkin.tw/blog-1413/",
+          "note": "核對藤椅店前身、經典與創意調酒"
         }
       ]
     },
@@ -6261,7 +6297,7 @@
         "zh-Hant": "嘉義市西區書院里光彩街605號"
       },
       "tagline": {
-        "zh-Hant": "位於嘉義市西區的酒吧"
+        "zh-Hant": "嘉義市立美術館對面的 Tiki 風格調酒吧，也供應手工披薩、古巴三明治等餐點"
       },
       "links": {
         "instagram": "https://www.instagram.com/hot_chiayi/"
@@ -6271,12 +6307,17 @@
         {
           "title": "官方 Instagram @hot_chiayi（貼文至 2026-11-21）",
           "url": "https://www.instagram.com/hot_chiayi/",
-          "note": "2026-11-22 讀取；未找到合格個人實訪文"
+          "note": "簡介：各式調酒、手工披薩、古巴三明治"
         },
         {
           "title": "Google 地圖：BAR HOT．Hi-end of Tiki",
           "url": "https://www.google.com/maps/place/x/data=!4m2!3m1!1s0x346e957a78cd6a83:0x7e85314c77e967ac?hl=zh-TW",
           "note": "2026-11-22 讀取；4.9(194)；營業中；地址一致；5個月前"
+        },
+        {
+          "title": "Taipei Times 實訪（Thomas Bird, 2024-08-23）",
+          "url": "https://www.taipeitimes.com/News/feat/archives/2024/08/23/2003822633",
+          "note": "核對美術館對面、Tiki 熱帶動物外牆"
         }
       ]
     },
@@ -6371,7 +6412,7 @@
         "zh-Hant": "嘉義市西區西榮里西榮街164-3號"
       },
       "tagline": {
-        "zh-Hant": "位於嘉義市西區的酒吧"
+        "zh-Hant": "以琴酒為主的小型日式酒吧，可客製調酒，供應手作小食，也可攜帶外食"
       },
       "links": {},
       "checkedOn": "2026-11-22",
@@ -6379,7 +6420,12 @@
         {
           "title": "瑪格。圖寫生活（2025-01-17）",
           "url": "https://margaret.tw/1643/",
-          "note": "文中說店面從蘭井街搬到西榮街；點酒描述不明確"
+          "note": "2025 實訪，核對以琴酒為主調的日式酒吧、手作小食、可帶外食"
+        },
+        {
+          "title": "官方 Instagram",
+          "url": "https://www.instagram.com/bar_door_to_dream/",
+          "note": "簡介：以琴酒為主的小型日式酒吧、客製化調酒、手作小食、可攜帶外食"
         }
       ]
     },
@@ -6403,7 +6449,7 @@
         "zh-Hant": "苗栗縣頭份市育樂街6號2樓"
       },
       "tagline": {
-        "zh-Hant": "位於苗栗縣頭份市的酒吧"
+        "zh-Hant": "位於尚順君樂飯店二樓的小酒吧，結合甜點、調酒與咖啡，也供應現烤披薩"
       },
       "links": {},
       "checkedOn": "2026-11-22",
@@ -6411,7 +6457,7 @@
         {
           "title": "官方 Threads @regaloasis（2026-11-11 貼文提夜間供調酒）",
           "url": "https://www.threads.com/@regaloasis",
-          "note": "2026-11-22 讀取；未找到可讀的實訪文"
+          "note": "簡介與貼文：尚順君樂飯店2F、甜點調酒咖啡複合空間、現烤 PIZZA"
         }
       ]
     },
@@ -6435,19 +6481,30 @@
         "zh-Hant": "彰化縣彰化市萬壽里吉祥街3號"
       },
       "tagline": {
-        "zh-Hant": "位於彰化縣彰化市的酒吧"
+        "zh-Hant": "2017 年創立、由傳統台式老宅改建的調酒吧"
       },
       "links": {},
       "checkedOn": "2026-11-22",
       "sources": [
         {
           "title": "Alcocoholic／痞客邦（2021-09-22）",
-          "url": "https://alcocoholic.pixnet.net/blog/posts/16049233010"
+          "url": "https://alcocoholic.pixnet.net/blog/posts/16049233010",
+          "note": "2021 實訪，核對吉祥街 3 號的調酒吧"
         },
         {
           "title": "Google 地圖：Guts Cocktail Bar 蓋茲",
           "url": "https://www.google.com/maps/place/x/data=!4m2!3m1!1s0x3469389abff5b6d3:0xebba4e2bbbb84f88?hl=zh-TW",
           "note": "2026-11-22 讀取；4.9(836)；營業中；地址一致；3個月前"
+        },
+        {
+          "title": "官方 Threads",
+          "url": "https://www.threads.com/@gutscafe.tw",
+          "note": "簡介：創立於 2017 年、傳統台式老宅"
+        },
+        {
+          "title": "官方 Instagram",
+          "url": "https://www.instagram.com/gutscafe.tw/",
+          "note": "簡介：創於 2017 年、傳統台式老宅"
         }
       ]
     },
@@ -6471,7 +6528,7 @@
         "zh-Hant": "連江縣北竿鄉坂里村北竿大道49號"
       },
       "tagline": {
-        "zh-Hant": "位於連江縣北竿鄉的酒吧"
+        "zh-Hant": "坂里大宅旁由閩東石頭屋改建的小酒吧，供應加入馬祖老酒的調酒"
       },
       "links": {},
       "checkedOn": "2026-11-22",
@@ -6479,7 +6536,17 @@
         {
           "title": "Work Hard Play Harder（2024-10-04）",
           "url": "https://work-hard-play-harder.blog/9395/matsu/",
-          "note": "沒寫具體品項"
+          "note": "2024 實訪，核對加入馬祖老酒的調酒"
+        },
+        {
+          "title": "官方 Instagram",
+          "url": "https://www.instagram.com/housebar0301/",
+          "note": "官方帳號，佐證店名與仍在經營；「坂里大宅旁」「閩東石頭屋改建」不在官方簡介，出處見旅宿帳號貼文"
+        },
+        {
+          "title": "旅宿帳號實訪：馬祖北竿舒漫活海景旅宿（@solohasmatsu，2026-06-07，標記 @housebar0301）",
+          "url": "https://www.instagram.com/solohasmatsu/p/DZR0WKqCfCT/",
+          "note": "核對「坂里大宅旁」「由傳統閩東式石頭屋改建」；作者點了以馬祖老酒為基底的調酒"
         }
       ]
     },

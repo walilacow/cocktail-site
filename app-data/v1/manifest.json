@@ -1,5 +1,5 @@
 {
-  "contentVersion" : 21,
+  "contentVersion" : 22,
   "files" : [
     {
       "bytes" : 693719,
@@ -32,10 +32,10 @@
       "sha256" : "6dada82bb5ba75d49267d4fc22325820b598ca8412645d10761394e15308d8a2"
     },
     {
-      "bytes" : 391998,
-      "contentVersion" : 21,
+      "bytes" : 396061,
+      "contentVersion" : 22,
       "name" : "venues.json",
-      "sha256" : "0375f179f787c389904eb7e97916f08ef569a5c27a592bdd56ee9de9b0df0e82"
+      "sha256" : "3aa823fe64f2ec54b256517d18f2cfe8d5462a899c62dcf4b0312ceb0f4f971f"
     },
     {
       "bytes" : 50250,
