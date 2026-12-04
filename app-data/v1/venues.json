@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 22,
+  "contentVersion": 23,
   "venues": [
     {
       "id": "bar-mood-taipei",
@@ -471,6 +471,12 @@
       },
       "address": {
         "zh-Hant": "台北市中山區中山北路四段1號"
+      },
+      "transit": {
+        "stationIDs": [
+          "taipei-R15"
+        ],
+        "walkMeters": 740
       },
       "tagline": {
         "zh-Hant": "圓山大飯店與吧沐合作的酒吧，以台灣在地酒材搭配西式調酒技法，每日18:00至01:00營業"
@@ -1712,6 +1718,12 @@
       "address": {
         "zh-Hant": "台北市信義區基隆路二段12號"
       },
+      "transit": {
+        "stationIDs": [
+          "taipei-R03"
+        ],
+        "walkMeters": 390
+      },
       "tagline": {
         "zh-Hant": "位於台北市信義區的酒吧"
       },
@@ -1991,6 +2003,13 @@
       },
       "address": {
         "zh-Hant": "台北市中正區羅斯福路一段1-2號"
+      },
+      "transit": {
+        "stationIDs": [
+          "taipei-R08",
+          "taipei-G10"
+        ],
+        "walkMeters": 130
       },
       "tagline": {
         "zh-Hant": "結合酒吧與現場音樂演出的場地，週間另有素描課、電影夜等活動"
@@ -10428,6 +10447,12 @@
       "address": {
         "zh-Hant": "台中市西屯區文心路二段558-1號"
       },
+      "transit": {
+        "stationIDs": [
+          "taichung-111"
+        ],
+        "walkMeters": 400
+      },
       "tagline": {
         "zh-Hant": "位於台中市西屯區的餐酒館，供應調酒"
       },
@@ -10588,6 +10613,12 @@
       },
       "address": {
         "zh-Hant": "新北市板橋區中山路一段35號2樓"
+      },
+      "transit": {
+        "stationIDs": [
+          "taipei-BL06"
+        ],
+        "walkMeters": 150
       },
       "tagline": {
         "zh-Hant": "位於新北市板橋區的餐酒館，供應調酒"
@@ -10946,6 +10977,12 @@
       },
       "address": {
         "zh-Hant": "台北市萬華區三水街70號"
+      },
+      "transit": {
+        "stationIDs": [
+          "taipei-BL10"
+        ],
+        "walkMeters": 70
       },
       "tagline": {
         "zh-Hant": "位於台北市萬華區的酒吧"
@@ -13782,6 +13819,12 @@
       },
       "address": {
         "zh-Hant": "高雄市苓雅區仁義街2-3號"
+      },
+      "transit": {
+        "stationIDs": [
+          "kaohsiung-R8"
+        ],
+        "walkMeters": 80
       },
       "tagline": {
         "zh-Hant": "位於高雄市苓雅區的酒吧"
