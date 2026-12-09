@@ -1,5 +1,5 @@
 {
-  "contentVersion" : 23,
+  "contentVersion" : 25,
   "files" : [
     {
       "bytes" : 693719,
@@ -32,16 +32,16 @@
       "sha256" : "6dada82bb5ba75d49267d4fc22325820b598ca8412645d10761394e15308d8a2"
     },
     {
-      "bytes" : 396873,
-      "contentVersion" : 23,
+      "bytes" : 397444,
+      "contentVersion" : 24,
       "name" : "venues.json",
-      "sha256" : "08f0203963f9d1e750d9211397ec95afdbaf8330d4a6c728db3159f854339d4e"
+      "sha256" : "16fd9f8c4ad6d5303b02878227e9b41182f51715b4a1ebdcf607b5d6a9b0141c"
     },
     {
-      "bytes" : 50250,
-      "contentVersion" : 1,
+      "bytes" : 68255,
+      "contentVersion" : 2,
       "name" : "transit.json",
-      "sha256" : "41e3c54dd359cfae5fd156754baf54a9c0766c0c17cddccfd33d3a01cbc078a4"
+      "sha256" : "d609f1dc3dcb2f0b4c7af9009ea4dcd542e92a8c4b0b392fda341e799bab2587"
     }
   ],
   "minSchemaVersion" : 1,

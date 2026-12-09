@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 23,
+  "contentVersion": 24,
   "venues": [
     {
       "id": "bar-mood-taipei",
@@ -2778,6 +2778,12 @@
       "address": {
         "zh-Hant": "新北市淡水區北新路182巷21號b1"
       },
+      "transit": {
+        "stationIDs": [
+          "taipei-V05"
+        ],
+        "walkMeters": 650
+      },
       "tagline": {
         "zh-Hant": "淡江大學旁約100坪地下室酒吧，以自製茶酒入調酒，有飛鏢機台與週末駐唱"
       },
@@ -3402,6 +3408,12 @@
       "address": {
         "zh-Hant": "高雄市青年二路148號"
       },
+      "transit": {
+        "stationIDs": [
+          "kaohsiung-C10"
+        ],
+        "walkMeters": 600
+      },
       "tagline": {
         "zh-Hant": "以台語「講古」說故事為概念，每季更換主題酒單的調酒吧"
       },
@@ -3620,9 +3632,9 @@
       },
       "transit": {
         "stationIDs": [
-          "kaohsiung-O2"
+          "kaohsiung-C12"
         ],
-        "walkMeters": 550
+        "walkMeters": 270
       },
       "tagline": {
         "zh-Hant": "無酒單、由老闆依客人口味與故事現場客製調酒，不禁外食的酒吧"
@@ -3941,6 +3953,12 @@
       "address": {
         "zh-Hant": "新北市淡水區淡金路39號"
       },
+      "transit": {
+        "stationIDs": [
+          "taipei-V02"
+        ],
+        "walkMeters": 250
+      },
       "tagline": {
         "zh-Hant": "全台連鎖洋酒店，經營威士忌、葡萄酒與禮盒，設有實體門市"
       },
@@ -4213,9 +4231,9 @@
       },
       "transit": {
         "stationIDs": [
-          "kaohsiung-O8"
+          "kaohsiung-C31"
         ],
-        "walkMeters": 410
+        "walkMeters": 120
       },
       "tagline": {
         "zh-Hant": "全台連鎖洋酒店，經營威士忌、葡萄酒與禮盒，設有實體門市"
@@ -8448,9 +8466,9 @@
       },
       "transit": {
         "stationIDs": [
-          "kaohsiung-O2"
+          "kaohsiung-C12"
         ],
-        "walkMeters": 700
+        "walkMeters": 90
       },
       "tagline": {
         "zh-Hant": "位於高雄駁二大義倉庫群的餐酒館，供應調酒"
@@ -9623,6 +9641,12 @@
       "address": {
         "zh-Hant": "高雄市苓雅區成功一路230號"
       },
+      "transit": {
+        "stationIDs": [
+          "kaohsiung-C10"
+        ],
+        "walkMeters": 470
+      },
       "tagline": {
         "zh-Hant": "位於高雄市苓雅區的酒吧，供應客製調酒、氣態酒與中東水煙"
       },
@@ -9792,9 +9816,9 @@
       },
       "transit": {
         "stationIDs": [
-          "kaohsiung-R8"
+          "kaohsiung-C8"
         ],
-        "walkMeters": 630
+        "walkMeters": 550
       },
       "tagline": {
         "zh-Hant": "位於高雄市前鎮區的泰式餐酒館"
@@ -9838,6 +9862,12 @@
       },
       "address": {
         "zh-Hant": "高雄市三民區大順二路733號"
+      },
+      "transit": {
+        "stationIDs": [
+          "kaohsiung-C27"
+        ],
+        "walkMeters": 400
       },
       "tagline": {
         "zh-Hant": "位於高雄三民區的調酒吧，以高雄在地意象設計酒單，調酒結合臺灣在地食材與酒品"
@@ -12939,7 +12969,7 @@
         "stationIDs": [
           "kaohsiung-O1"
         ],
-        "walkMeters": 170
+        "walkMeters": 130
       },
       "tagline": {
         "zh-Hant": "位於高雄市鼓山區的酒吧"

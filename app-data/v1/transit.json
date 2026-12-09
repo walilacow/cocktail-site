@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "systems": [
     {
       "id": "taipei",
       "name": {
         "zh-Hant": "台北捷運"
       },
+      "shortName": {
+        "zh-Hant": "雙北"
+      },
+      "cities": [
+        "台北市",
+        "新北市"
+      ],
       "lines": [
         {
           "id": "taipei-BR",
@@ -15,6 +22,7 @@
             "zh-Hant": "文湖線"
           },
           "color": "#C48C31",
+          "mode": "metro",
           "stations": [
             {
               "id": "taipei-BR01",
@@ -221,6 +229,7 @@
             "zh-Hant": "淡水信義線"
           },
           "color": "#E3002C",
+          "mode": "metro",
           "stations": [
             {
               "id": "taipei-R01",
@@ -451,7 +460,8 @@
               "name": {
                 "zh-Hant": "紅樹林",
                 "en": "Hongshulin"
-              }
+              },
+              "interchangeGroup": "taipei-hongshulin"
             },
             {
               "id": "taipei-R28",
@@ -470,6 +480,7 @@
             "zh-Hant": "松山新店線"
           },
           "color": "#008659",
+          "mode": "metro",
           "stations": [
             {
               "id": "taipei-G01",
@@ -648,6 +659,7 @@
             "zh-Hant": "中和新蘆線"
           },
           "color": "#F8B61C",
+          "mode": "metro",
           "stations": [
             {
               "id": "taipei-O01",
@@ -878,6 +890,7 @@
             "zh-Hant": "板南線"
           },
           "color": "#0070BD",
+          "mode": "metro",
           "stations": [
             {
               "id": "taipei-BL01",
@@ -885,7 +898,8 @@
               "name": {
                 "zh-Hant": "頂埔",
                 "en": "Dingpu"
-              }
+              },
+              "interchangeGroup": "taipei-dingpu"
             },
             {
               "id": "taipei-BL02",
@@ -1078,6 +1092,7 @@
             "zh-Hant": "環狀線"
           },
           "color": "#FFDB00",
+          "mode": "metro",
           "stations": [
             {
               "id": "taipei-Y07",
@@ -1094,7 +1109,8 @@
               "name": {
                 "zh-Hant": "十四張",
                 "en": "Shisizhang"
-              }
+              },
+              "interchangeGroup": "taipei-shisizhang"
             },
             {
               "id": "taipei-Y09",
@@ -1196,6 +1212,325 @@
               }
             }
           ]
+        },
+        {
+          "id": "taipei-LB",
+          "code": "LB",
+          "name": {
+            "zh-Hant": "三鶯線"
+          },
+          "color": "#6BC4E8",
+          "mode": "metro",
+          "stations": [
+            {
+              "id": "taipei-LB01",
+              "code": "LB01",
+              "name": {
+                "zh-Hant": "頂埔",
+                "en": "Dingpu"
+              },
+              "interchangeGroup": "taipei-dingpu"
+            },
+            {
+              "id": "taipei-LB02",
+              "code": "LB02",
+              "name": {
+                "zh-Hant": "媽祖田",
+                "en": "Mazutian"
+              }
+            },
+            {
+              "id": "taipei-LB03",
+              "code": "LB03",
+              "name": {
+                "zh-Hant": "長壽山",
+                "en": "Changshoushan"
+              }
+            },
+            {
+              "id": "taipei-LB04",
+              "code": "LB04",
+              "name": {
+                "zh-Hant": "橫溪",
+                "en": "Hengxi"
+              }
+            },
+            {
+              "id": "taipei-LB05",
+              "code": "LB05",
+              "name": {
+                "zh-Hant": "龍埔",
+                "en": "Longpu"
+              }
+            },
+            {
+              "id": "taipei-LB06",
+              "code": "LB06",
+              "name": {
+                "zh-Hant": "三峽",
+                "en": "Sanxia"
+              }
+            },
+            {
+              "id": "taipei-LB07",
+              "code": "LB07",
+              "name": {
+                "zh-Hant": "台北大學",
+                "en": "National Taipei University"
+              }
+            },
+            {
+              "id": "taipei-LB08",
+              "code": "LB08",
+              "name": {
+                "zh-Hant": "鶯歌車站",
+                "en": "Yingge Station"
+              }
+            },
+            {
+              "id": "taipei-LB09",
+              "code": "LB09",
+              "name": {
+                "zh-Hant": "陶瓷老街",
+                "en": "Ceramics Old Street"
+              }
+            },
+            {
+              "id": "taipei-LB10",
+              "code": "LB10",
+              "name": {
+                "zh-Hant": "國華",
+                "en": "Guohua"
+              }
+            },
+            {
+              "id": "taipei-LB11",
+              "code": "LB11",
+              "name": {
+                "zh-Hant": "永吉公園",
+                "en": "Yongji Park"
+              }
+            },
+            {
+              "id": "taipei-LB12",
+              "code": "LB12",
+              "name": {
+                "zh-Hant": "鶯桃福德",
+                "en": "Yingtao Fude"
+              }
+            }
+          ]
+        },
+        {
+          "id": "taipei-V",
+          "code": "V",
+          "name": {
+            "zh-Hant": "淡海輕軌"
+          },
+          "color": "#C5D22B",
+          "mode": "lightRail",
+          "stations": [
+            {
+              "id": "taipei-V01",
+              "code": "V01",
+              "name": {
+                "zh-Hant": "紅樹林",
+                "en": "Hongshulin"
+              },
+              "interchangeGroup": "taipei-hongshulin"
+            },
+            {
+              "id": "taipei-V02",
+              "code": "V02",
+              "name": {
+                "zh-Hant": "竿蓁林",
+                "en": "Ganzhenlin"
+              }
+            },
+            {
+              "id": "taipei-V03",
+              "code": "V03",
+              "name": {
+                "zh-Hant": "淡金鄧公",
+                "en": "Danjin Denggong"
+              }
+            },
+            {
+              "id": "taipei-V04",
+              "code": "V04",
+              "name": {
+                "zh-Hant": "淡江大學",
+                "en": "Tamkang University"
+              }
+            },
+            {
+              "id": "taipei-V05",
+              "code": "V05",
+              "name": {
+                "zh-Hant": "淡金北新",
+                "en": "Danjin Beixin"
+              }
+            },
+            {
+              "id": "taipei-V06",
+              "code": "V06",
+              "name": {
+                "zh-Hant": "新市一路",
+                "en": "Xinshi 1st Rd."
+              }
+            },
+            {
+              "id": "taipei-V07",
+              "code": "V07",
+              "name": {
+                "zh-Hant": "淡水行政中心",
+                "en": "Tamsui District Office"
+              }
+            },
+            {
+              "id": "taipei-V08",
+              "code": "V08",
+              "name": {
+                "zh-Hant": "濱海義山",
+                "en": "Binhai Yishan"
+              }
+            },
+            {
+              "id": "taipei-V09",
+              "code": "V09",
+              "name": {
+                "zh-Hant": "濱海沙崙",
+                "en": "Binhai Shalun"
+              }
+            },
+            {
+              "id": "taipei-V28",
+              "code": "V28",
+              "name": {
+                "zh-Hant": "台北海洋大學",
+                "en": "Taipei University of Marine Technology"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-V27",
+              "code": "V27",
+              "name": {
+                "zh-Hant": "沙崙",
+                "en": "Shalun"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-V26",
+              "code": "V26",
+              "name": {
+                "zh-Hant": "淡水漁人碼頭",
+                "en": "Tamsui Fisherman's Wharf"
+              },
+              "branch": true
+            },
+            {
+              "id": "taipei-V10",
+              "code": "V10",
+              "name": {
+                "zh-Hant": "淡海新市鎮",
+                "en": "Danhai New Town"
+              }
+            },
+            {
+              "id": "taipei-V11",
+              "code": "V11",
+              "name": {
+                "zh-Hant": "崁頂",
+                "en": "Kanding"
+              }
+            }
+          ]
+        },
+        {
+          "id": "taipei-K",
+          "code": "K",
+          "name": {
+            "zh-Hant": "安坑輕軌"
+          },
+          "color": "#C3A46B",
+          "mode": "lightRail",
+          "stations": [
+            {
+              "id": "taipei-K01",
+              "code": "K01",
+              "name": {
+                "zh-Hant": "雙城",
+                "en": "Shuangcheng"
+              }
+            },
+            {
+              "id": "taipei-K02",
+              "code": "K02",
+              "name": {
+                "zh-Hant": "玫瑰中國城",
+                "en": "Rose China Town"
+              }
+            },
+            {
+              "id": "taipei-K03",
+              "code": "K03",
+              "name": {
+                "zh-Hant": "台北小城",
+                "en": "Taipei Xiaocheng"
+              }
+            },
+            {
+              "id": "taipei-K04",
+              "code": "K04",
+              "name": {
+                "zh-Hant": "耕莘安康院區",
+                "en": "Cardinal Tien Hospital An Kang Branch"
+              }
+            },
+            {
+              "id": "taipei-K05",
+              "code": "K05",
+              "name": {
+                "zh-Hant": "景文科大",
+                "en": "Jinwen University of Science and Technology"
+              }
+            },
+            {
+              "id": "taipei-K06",
+              "code": "K06",
+              "name": {
+                "zh-Hant": "安康",
+                "en": "Ankang"
+              }
+            },
+            {
+              "id": "taipei-K07",
+              "code": "K07",
+              "name": {
+                "zh-Hant": "陽光運動公園",
+                "en": "Sunshine Sports Park"
+              }
+            },
+            {
+              "id": "taipei-K08",
+              "code": "K08",
+              "name": {
+                "zh-Hant": "新和國小",
+                "en": "Xinhe Elementary School"
+              }
+            },
+            {
+              "id": "taipei-K09",
+              "code": "K09",
+              "name": {
+                "zh-Hant": "十四張",
+                "en": "Shisizhang"
+              },
+              "interchangeGroup": "taipei-shisizhang"
+            }
+          ]
         }
       ]
     },
@@ -1204,6 +1539,14 @@
       "name": {
         "zh-Hant": "桃園機場捷運"
       },
+      "shortName": {
+        "zh-Hant": "桃園"
+      },
+      "cities": [
+        "台北市",
+        "新北市",
+        "桃園市"
+      ],
       "lines": [
         {
           "id": "tymetro-A",
@@ -1212,6 +1555,7 @@
             "zh-Hant": "機場線"
           },
           "color": "#8246AF",
+          "mode": "metro",
           "stations": [
             {
               "id": "tymetro-A1",
@@ -1398,6 +1742,12 @@
       "name": {
         "zh-Hant": "台中捷運"
       },
+      "shortName": {
+        "zh-Hant": "台中"
+      },
+      "cities": [
+        "台中市"
+      ],
       "lines": [
         {
           "id": "taichung-G",
@@ -1406,6 +1756,7 @@
             "zh-Hant": "綠線"
           },
           "color": "#8EC31F",
+          "mode": "metro",
           "stations": [
             {
               "id": "taichung-103a",
@@ -1560,6 +1911,12 @@
       "name": {
         "zh-Hant": "高雄捷運"
       },
+      "shortName": {
+        "zh-Hant": "高雄"
+      },
+      "cities": [
+        "高雄市"
+      ],
       "lines": [
         {
           "id": "kaohsiung-R",
@@ -1568,6 +1925,7 @@
             "zh-Hant": "紅線"
           },
           "color": "#E20B65",
+          "mode": "metro",
           "stations": [
             {
               "id": "kaohsiung-R3",
@@ -1779,6 +2137,7 @@
             "zh-Hant": "橘線"
           },
           "color": "#FAA73F",
+          "mode": "metro",
           "stations": [
             {
               "id": "kaohsiung-O1",
@@ -1891,6 +2250,321 @@
               "name": {
                 "zh-Hant": "大寮",
                 "en": "Daliao"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-C",
+          "code": "C",
+          "name": {
+            "zh-Hant": "環狀輕軌"
+          },
+          "color": "#7CBD52",
+          "mode": "lightRail",
+          "stations": [
+            {
+              "id": "kaohsiung-C1",
+              "code": "C1",
+              "name": {
+                "zh-Hant": "籬仔內",
+                "en": "Lizihnei"
+              }
+            },
+            {
+              "id": "kaohsiung-C2",
+              "code": "C2",
+              "name": {
+                "zh-Hant": "凱旋瑞田",
+                "en": "Kaisyuan Rueitian"
+              }
+            },
+            {
+              "id": "kaohsiung-C3",
+              "code": "C3",
+              "name": {
+                "zh-Hant": "前鎮之星",
+                "en": "Cianjhen Star"
+              }
+            },
+            {
+              "id": "kaohsiung-C4",
+              "code": "C4",
+              "name": {
+                "zh-Hant": "凱旋中華",
+                "en": "Kaisyuan Jhonghua"
+              }
+            },
+            {
+              "id": "kaohsiung-C5",
+              "code": "C5",
+              "name": {
+                "zh-Hant": "夢時代",
+                "en": "Dream Mall"
+              }
+            },
+            {
+              "id": "kaohsiung-C6",
+              "code": "C6",
+              "name": {
+                "zh-Hant": "經貿園區",
+                "en": "Commerce and Trade Park"
+              }
+            },
+            {
+              "id": "kaohsiung-C7",
+              "code": "C7",
+              "name": {
+                "zh-Hant": "軟體園區",
+                "en": "Software Technology Park"
+              }
+            },
+            {
+              "id": "kaohsiung-C8",
+              "code": "C8",
+              "name": {
+                "zh-Hant": "高雄展覽館",
+                "en": "Kaohsiung Exhibition Center"
+              }
+            },
+            {
+              "id": "kaohsiung-C9",
+              "code": "C9",
+              "name": {
+                "zh-Hant": "旅運中心",
+                "en": "Cruise Terminal"
+              }
+            },
+            {
+              "id": "kaohsiung-C10",
+              "code": "C10",
+              "name": {
+                "zh-Hant": "光榮碼頭",
+                "en": "Glory Pier"
+              }
+            },
+            {
+              "id": "kaohsiung-C11",
+              "code": "C11",
+              "name": {
+                "zh-Hant": "真愛碼頭",
+                "en": "Love Pier"
+              }
+            },
+            {
+              "id": "kaohsiung-C12",
+              "code": "C12",
+              "name": {
+                "zh-Hant": "駁二大義",
+                "en": "Dayi Pier-2"
+              }
+            },
+            {
+              "id": "kaohsiung-C13",
+              "code": "C13",
+              "name": {
+                "zh-Hant": "駁二蓬萊",
+                "en": "Penglai Pier-2"
+              }
+            },
+            {
+              "id": "kaohsiung-C14",
+              "code": "C14",
+              "name": {
+                "zh-Hant": "哈瑪星",
+                "en": "Hamasen"
+              }
+            },
+            {
+              "id": "kaohsiung-C15",
+              "code": "C15",
+              "name": {
+                "zh-Hant": "壽山公園",
+                "en": "Shoushan Park"
+              }
+            },
+            {
+              "id": "kaohsiung-C16",
+              "code": "C16",
+              "name": {
+                "zh-Hant": "文武聖殿",
+                "en": "Wenwu Temple"
+              }
+            },
+            {
+              "id": "kaohsiung-C17",
+              "code": "C17",
+              "name": {
+                "zh-Hant": "鼓山區公所",
+                "en": "Gushan District Office"
+              }
+            },
+            {
+              "id": "kaohsiung-C18",
+              "code": "C18",
+              "name": {
+                "zh-Hant": "鼓山",
+                "en": "Gushan"
+              }
+            },
+            {
+              "id": "kaohsiung-C19",
+              "code": "C19",
+              "name": {
+                "zh-Hant": "馬卡道",
+                "en": "Makatao"
+              }
+            },
+            {
+              "id": "kaohsiung-C20",
+              "code": "C20",
+              "name": {
+                "zh-Hant": "台鐵美術館",
+                "en": "TRA Museum of Fine Arts"
+              }
+            },
+            {
+              "id": "kaohsiung-C21A",
+              "code": "C21A",
+              "name": {
+                "zh-Hant": "內惟藝術中心",
+                "en": "Neiwei Arts Center"
+              }
+            },
+            {
+              "id": "kaohsiung-C21",
+              "code": "C21",
+              "name": {
+                "zh-Hant": "美術館",
+                "en": "Museum of Fine Arts"
+              }
+            },
+            {
+              "id": "kaohsiung-C22",
+              "code": "C22",
+              "name": {
+                "zh-Hant": "聯合醫院",
+                "en": "Kaohsiung Municipal United Hospital"
+              }
+            },
+            {
+              "id": "kaohsiung-C23",
+              "code": "C23",
+              "name": {
+                "zh-Hant": "龍華國小",
+                "en": "Longhua Elementary School"
+              }
+            },
+            {
+              "id": "kaohsiung-C24",
+              "code": "C24",
+              "name": {
+                "zh-Hant": "愛河之心",
+                "en": "Heart of Love River"
+              }
+            },
+            {
+              "id": "kaohsiung-C25",
+              "code": "C25",
+              "name": {
+                "zh-Hant": "新上國小",
+                "en": "Sinshang Elementary School"
+              }
+            },
+            {
+              "id": "kaohsiung-C26",
+              "code": "C26",
+              "name": {
+                "zh-Hant": "大順民族",
+                "en": "Dashun Minzu"
+              }
+            },
+            {
+              "id": "kaohsiung-C27",
+              "code": "C27",
+              "name": {
+                "zh-Hant": "灣仔內",
+                "en": "Wanzihnei"
+              }
+            },
+            {
+              "id": "kaohsiung-C28",
+              "code": "C28",
+              "name": {
+                "zh-Hant": "高雄高工",
+                "en": "Kaohsiung Industrial High School"
+              }
+            },
+            {
+              "id": "kaohsiung-C29",
+              "code": "C29",
+              "name": {
+                "zh-Hant": "樹德家商",
+                "en": "Shu-Te Home Economics and Commercial High School"
+              }
+            },
+            {
+              "id": "kaohsiung-C30",
+              "code": "C30",
+              "name": {
+                "zh-Hant": "科工館",
+                "en": "Science and Technology Museum"
+              }
+            },
+            {
+              "id": "kaohsiung-C31",
+              "code": "C31",
+              "name": {
+                "zh-Hant": "聖功醫院",
+                "en": "Saint Joseph Hospital"
+              }
+            },
+            {
+              "id": "kaohsiung-C32",
+              "code": "C32",
+              "name": {
+                "zh-Hant": "凱旋公園",
+                "en": "Kaisyuan Park"
+              }
+            },
+            {
+              "id": "kaohsiung-C33",
+              "code": "C33",
+              "name": {
+                "zh-Hant": "衛生局",
+                "en": "Department of Health"
+              }
+            },
+            {
+              "id": "kaohsiung-C34",
+              "code": "C34",
+              "name": {
+                "zh-Hant": "五權國小",
+                "en": "Wucyuan Elementary School"
+              }
+            },
+            {
+              "id": "kaohsiung-C35",
+              "code": "C35",
+              "name": {
+                "zh-Hant": "凱旋武昌",
+                "en": "Kaisyuan Wuchang"
+              }
+            },
+            {
+              "id": "kaohsiung-C36",
+              "code": "C36",
+              "name": {
+                "zh-Hant": "凱旋二聖",
+                "en": "Kaisyuan Ersheng"
+              }
+            },
+            {
+              "id": "kaohsiung-C37",
+              "code": "C37",
+              "name": {
+                "zh-Hant": "輕軌機廠",
+                "en": "LRT Depot"
               }
             }
           ]
